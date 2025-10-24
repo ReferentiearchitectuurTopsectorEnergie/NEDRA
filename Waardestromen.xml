@@ -1,0 +1,458 @@
+<?xml version="1.0" encoding="windows-1252" standalone="no" ?>
+<model identifier="EAPK_89F2A50F_7ECC_2885_8536_E27086F0EC0C" xmlns="http://www.opengroup.org/xsd/archimate/3.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.opengroup.org/xsd/archimate/3.0/ http://www.opengroup.org/xsd/archimate/3.0/archimate3_Model.xsd">
+	<name>Value Streams</name>
+	<elements>
+		<element identifier="EAID_805DAA53_A08C_2E3C_B3DC_83507C2B4459" xsi:type="ValueStream">
+			<name>Flexible Energy-capacity Services</name>
+			<documentation>Enable trading, activation and settlement of energy flexibility (adjustable generation/consumption).</documentation>
+		</element>
+		<element identifier="EAID_AA086F8A_84DF_7FD7_9B77_EA7667143419" xsi:type="ValueStream">
+			<name>Contracting energy flexibility services</name>
+		</element>
+		<element identifier="EAID_80E00B31_B878_AED5_88F5_2682BA2C7824" xsi:type="ValueStream">
+			<name>Dispatch of energy flexibility</name>
+		</element>
+		<element identifier="EAID_B23F67A2_604F_2FF4_9B8E_A53BF44BEFDD" xsi:type="ValueStream">
+			<name>Identification of flexibility potential</name>
+		</element>
+		<element identifier="EAID_8B9645C6_A90A_94B3_950B_B5CC71CB148B" xsi:type="ValueStream">
+			<name>Monitoring execution</name>
+		</element>
+		<element identifier="EAID_B61DDF09_BC01_2518_BDCD_4323B0BF26B0" xsi:type="ValueStream">
+			<name>Planning flexibility availability and bids</name>
+		</element>
+		<element identifier="EAID_BFEC6D10_2BBE_E753_A00F_4BE1C509BC3F" xsi:type="ValueStream">
+			<name>Settlement and compensation</name>
+		</element>
+		<element identifier="EAID_83CF3797_1EE6_7208_B9CA_C50592BC4F73" xsi:type="ValueStream">
+			<name>Validation and verification of delivered flexibility</name>
+		</element>
+		<element identifier="EAID_BB9A798A_B2B5_876E_83D2_A7F28D92BB06" xsi:type="ValueStream">
+			<name>Flexible Transport Capacity Services</name>
+			<documentation>Enable dynamic management of transport capacity rights (connection capacity, reserved transport capacity).</documentation>
+		</element>
+		<element identifier="EAID_955A157D_1535_ECF9_AF7A_D7BDF6259989" xsi:type="ValueStream">
+			<name>	Identification of flexibility potential</name>
+		</element>
+		<element identifier="EAID_9E26E827_F6CE_B19F_ADDE_B9D22346BBF0" xsi:type="ValueStream">
+			<name>Contracting transport flexibility services</name>
+		</element>
+		<element identifier="EAID_B1B3AB18_35FA_F8C1_8527_CE79D13FBF7F" xsi:type="ValueStream">
+			<name>Dispatch of transport capacity flexibility</name>
+		</element>
+		<element identifier="EAID_9D5CEDCF_85ED_1ABF_B87A_ADC091F89DA5" xsi:type="ValueStream">
+			<name>Monitoring execution and grid impact</name>
+		</element>
+		<element identifier="EAID_B1EFF41E_263C_F32A_818A_D705FA6BC7C5" xsi:type="ValueStream">
+			<name>Planning transport capacity flexibility</name>
+		</element>
+		<element identifier="EAID_95990134_A58F_579E_B7B6_877ECC8D9BFA" xsi:type="ValueStream">
+			<name>Settlement and compensation</name>
+		</element>
+		<element identifier="EAID_AC7C7A20_C3A9_BAB3_B862_3AB21E1E4BF9" xsi:type="ValueStream">
+			<name>Validation and verification of transport flexibility</name>
+		</element>
+		<element identifier="EAID_A3C2FD0A_0437_3A9D_953C_689C9CEB5825" xsi:type="ValueStream">
+			<name>Smart EV Charging</name>
+			<documentation>Enable coordinated and flexible EV charging in alignment with grid status &amp; market signals.</documentation>
+		</element>
+		<element identifier="EAID_967D2F2D_54C7_2602_9886_60D444948E2A" xsi:type="ValueStream">
+			<name>Contracting flexible charging services</name>
+		</element>
+		<element identifier="EAID_9A334DBD_435A_0174_B07F_27D13D2CBCE0" xsi:type="ValueStream">
+			<name>Dispatch of flexible charging</name>
+		</element>
+		<element identifier="EAID_9E93A962_9163_2C0D_BC42_A92DF1DED7CD" xsi:type="ValueStream">
+			<name>Monitoring execution and grid impact</name>
+		</element>
+		<element identifier="EAID_B6C3E9FA_E5A4_EA39_B97C_A0AEFEE106B1" xsi:type="ValueStream">
+			<name>Planning charging sessions and flexibility availability</name>
+		</element>
+		<element identifier="EAID_AC9E7189_F288_1EB3_B88E_1BF2FEFB2AF8" xsi:type="ValueStream">
+			<name>Registration and onboarding of EV, driver and charging services</name>
+		</element>
+		<element identifier="EAID_993D009B_2EB3_DECE_AE2B_7DB27C5E54A8" xsi:type="ValueStream">
+			<name>Settlement and compensation</name>
+		</element>
+		<element identifier="EAID_B57B2BBB_C8DB_5906_B683_E4DB81465DAC" xsi:type="ValueStream">
+			<name>Validation and verification of delivered charging flexibility</name>
+		</element>
+		<element identifier="EAID_822FE2CB_4AD0_F621_AF85_8B120B3B7A3D" xsi:type="ValueStream">
+			<name>Local Energy Management</name>
+			<documentation>Support peer-to-peer energy exchange, local optimization, community-based flexibility.</documentation>
+		</element>
+		<element identifier="EAID_8B9DF326_68C6_C26C_B2BE_FBE1ABC71A82" xsi:type="ValueStream">
+			<name>Contracting between community members and external parties</name>
+		</element>
+		<element identifier="EAID_ADA1E0A6_0DDA_BC9C_B957_54E093457C63" xsi:type="ValueStream">
+			<name>Initiation of energy community</name>
+		</element>
+		<element identifier="EAID_BEA62F99_5629_0855_9E32_C2B7632F3A2F" xsi:type="ValueStream">
+			<name>Inventory of local generation and consumption</name>
+		</element>
+		<element identifier="EAID_841410C1_6862_8B6D_8359_F1B33CF95C0F" xsi:type="ValueStream">
+			<name>Local balancing and dispatch </name>
+		</element>
+		<element identifier="EAID_AEE1038A_9371_432F_887E_523DBBB6D118" xsi:type="ValueStream">
+			<name>Monitoring and transparency</name>
+		</element>
+		<element identifier="EAID_97638F55_793A_7111_A6A6_4B8AFC6E9BDE" xsi:type="ValueStream">
+			<name>Settlement and compensation</name>
+		</element>
+		<element identifier="EAID_98B9A2BF_D9B8_42BA_8EF0_13599419B662" xsi:type="ValueStream">
+			<name>Validation and verification of local energy flows</name>
+		</element>
+		<element identifier="EAID_8B29208B_58AA_A86A_BBC3_B4004D8B793A" xsi:type="ValueStream">
+			<name>Industrial Electrification</name>
+			<documentation>Support planning, implementation, and grid integration of industrial electrification.</documentation>
+		</element>
+		<element identifier="EAID_A16E32A4_EB8F_97D9_A31E_96CFCCB5ABB8" xsi:type="ValueStream">
+			<name>	Integration of electrification with flexibility and capacity services</name>
+		</element>
+		<element identifier="EAID_8079EFB9_222E_A59D_8EA4_1939053CF6D4" xsi:type="ValueStream">
+			<name>Development of electrification roadmap</name>
+		</element>
+		<element identifier="EAID_9F1C79C3_330A_6EB9_8C8A_F1956CA54532" xsi:type="ValueStream">
+			<name>Grid capacity request and connection planning</name>
+		</element>
+		<element identifier="EAID_9B02E968_BB5A_717A_ABB0_F7BDFB582E47" xsi:type="ValueStream">
+			<name>Monitoring industrial load and grid impact</name>
+		</element>
+		<element identifier="EAID_BBAE165F_09CF_1C2C_BDCA_68E67F506D69" xsi:type="ValueStream">
+			<name>Realization of connection and grid integration</name>
+		</element>
+		<element identifier="EAID_9B513247_C892_901C_A03E_5A4B0094963F" xsi:type="ValueStream">
+			<name>Settlement and compensation</name>
+		</element>
+		<element identifier="EAID_9719055F_F1DC_5315_841B_0A5BE9507C9E" xsi:type="ValueStream">
+			<name>Validation and verification of flexible behavior</name>
+		</element>
+	</elements>
+	<relationships>
+		<relationship identifier="EAID_BB280664_1557_EB73_9D3C_01ABD96D374E" source="EAID_B23F67A2_604F_2FF4_9B8E_A53BF44BEFDD" target="EAID_AA086F8A_84DF_7FD7_9B77_EA7667143419" xsi:type="Flow"/>
+		<relationship identifier="EAID_AD0E5B60_CD0B_5DE7_9E33_3477A04D7853" source="EAID_AA086F8A_84DF_7FD7_9B77_EA7667143419" target="EAID_B61DDF09_BC01_2518_BDCD_4323B0BF26B0" xsi:type="Flow"/>
+		<relationship identifier="EAID_B3A595FE_C523_7E92_8416_4439F35E47E8" source="EAID_B61DDF09_BC01_2518_BDCD_4323B0BF26B0" target="EAID_80E00B31_B878_AED5_88F5_2682BA2C7824" xsi:type="Flow"/>
+		<relationship identifier="EAID_93BE0AE9_72E7_E8E0_A943_AD472C6C50DA" source="EAID_80E00B31_B878_AED5_88F5_2682BA2C7824" target="EAID_8B9645C6_A90A_94B3_950B_B5CC71CB148B" xsi:type="Flow"/>
+		<relationship identifier="EAID_992616EC_8C4F_CF75_86A1_94CDC7B80E28" source="EAID_955A157D_1535_ECF9_AF7A_D7BDF6259989" target="EAID_9E26E827_F6CE_B19F_ADDE_B9D22346BBF0" xsi:type="Flow"/>
+		<relationship identifier="EAID_87DC9493_DE6A_840A_B173_1B467E1049A9" source="EAID_8B9645C6_A90A_94B3_950B_B5CC71CB148B" target="EAID_83CF3797_1EE6_7208_B9CA_C50592BC4F73" xsi:type="Flow"/>
+		<relationship identifier="EAID_85ABEA60_A9C1_B88A_BEFF_F12F1396F3AB" source="EAID_9E26E827_F6CE_B19F_ADDE_B9D22346BBF0" target="EAID_B1EFF41E_263C_F32A_818A_D705FA6BC7C5" xsi:type="Flow"/>
+		<relationship identifier="EAID_9C690654_595B_773B_A29D_FE611EB28609" source="EAID_B1EFF41E_263C_F32A_818A_D705FA6BC7C5" target="EAID_B1B3AB18_35FA_F8C1_8527_CE79D13FBF7F" xsi:type="Flow"/>
+		<relationship identifier="EAID_A7D2FA46_5C42_2FA0_A7A9_3AA6FD12CB0A" source="EAID_B1B3AB18_35FA_F8C1_8527_CE79D13FBF7F" target="EAID_9D5CEDCF_85ED_1ABF_B87A_ADC091F89DA5" xsi:type="Flow"/>
+		<relationship identifier="EAID_A6FC4F7C_E6B5_F345_858E_D115F3190DDC" source="EAID_83CF3797_1EE6_7208_B9CA_C50592BC4F73" target="EAID_BFEC6D10_2BBE_E753_A00F_4BE1C509BC3F" xsi:type="Flow"/>
+		<relationship identifier="EAID_90DE2234_0A05_507C_8A9F_94A4A5E712C9" source="EAID_AC7C7A20_C3A9_BAB3_B862_3AB21E1E4BF9" target="EAID_95990134_A58F_579E_B7B6_877ECC8D9BFA" xsi:type="Flow"/>
+		<relationship identifier="EAID_8CD2F688_149D_CC97_87E2_67841723680F" source="EAID_9D5CEDCF_85ED_1ABF_B87A_ADC091F89DA5" target="EAID_AC7C7A20_C3A9_BAB3_B862_3AB21E1E4BF9" xsi:type="Flow"/>
+		<relationship identifier="EAID_B124C91E_CD93_DC0E_A290_D9232AD21981" source="EAID_ADA1E0A6_0DDA_BC9C_B957_54E093457C63" target="EAID_BEA62F99_5629_0855_9E32_C2B7632F3A2F" xsi:type="Flow"/>
+		<relationship identifier="EAID_9233FDE6_555D_4A62_95D2_FAA0F27D4272" source="EAID_BEA62F99_5629_0855_9E32_C2B7632F3A2F" target="EAID_8B9DF326_68C6_C26C_B2BE_FBE1ABC71A82" xsi:type="Flow"/>
+		<relationship identifier="EAID_BCCED078_4733_9B37_B28C_1EC71263C608" source="EAID_8B9DF326_68C6_C26C_B2BE_FBE1ABC71A82" target="EAID_841410C1_6862_8B6D_8359_F1B33CF95C0F" xsi:type="Flow"/>
+		<relationship identifier="EAID_81787F79_468A_581D_8A09_54DEF9D23357" source="EAID_AEE1038A_9371_432F_887E_523DBBB6D118" target="EAID_98B9A2BF_D9B8_42BA_8EF0_13599419B662" xsi:type="Flow"/>
+		<relationship identifier="EAID_BE51524B_C405_9CA2_91B0_C688847D6610" source="EAID_841410C1_6862_8B6D_8359_F1B33CF95C0F" target="EAID_AEE1038A_9371_432F_887E_523DBBB6D118" xsi:type="Flow"/>
+		<relationship identifier="EAID_9F3CA077_709D_EC93_A054_D845A3AC80F5" source="EAID_98B9A2BF_D9B8_42BA_8EF0_13599419B662" target="EAID_97638F55_793A_7111_A6A6_4B8AFC6E9BDE" xsi:type="Flow"/>
+		<relationship identifier="EAID_9D002558_B8B3_30C6_8B1F_ED2C27E59BEE" source="EAID_AC9E7189_F288_1EB3_B88E_1BF2FEFB2AF8" target="EAID_967D2F2D_54C7_2602_9886_60D444948E2A" xsi:type="Flow"/>
+		<relationship identifier="EAID_9AB3B521_C191_18D8_A937_4F7B60C39848" source="EAID_967D2F2D_54C7_2602_9886_60D444948E2A" target="EAID_B6C3E9FA_E5A4_EA39_B97C_A0AEFEE106B1" xsi:type="Flow"/>
+		<relationship identifier="EAID_B1B6B286_63B7_F1FF_AA6E_C4BED7EC22C7" source="EAID_B6C3E9FA_E5A4_EA39_B97C_A0AEFEE106B1" target="EAID_9A334DBD_435A_0174_B07F_27D13D2CBCE0" xsi:type="Flow"/>
+		<relationship identifier="EAID_86C2F7D4_A032_5FB8_89B0_68882E0392E1" source="EAID_B57B2BBB_C8DB_5906_B683_E4DB81465DAC" target="EAID_993D009B_2EB3_DECE_AE2B_7DB27C5E54A8" xsi:type="Flow"/>
+		<relationship identifier="EAID_A600E061_63EA_745F_9B49_9C8225E4D06B" source="EAID_9E93A962_9163_2C0D_BC42_A92DF1DED7CD" target="EAID_B57B2BBB_C8DB_5906_B683_E4DB81465DAC" xsi:type="Flow"/>
+		<relationship identifier="EAID_B5121749_C098_1890_810F_F25A441E7DD1" source="EAID_9A334DBD_435A_0174_B07F_27D13D2CBCE0" target="EAID_9E93A962_9163_2C0D_BC42_A92DF1DED7CD" xsi:type="Flow"/>
+		<relationship identifier="EAID_9DCD0EC6_2ECF_B1B4_A098_4D4BB2549884" source="EAID_BBAE165F_09CF_1C2C_BDCA_68E67F506D69" target="EAID_A16E32A4_EB8F_97D9_A31E_96CFCCB5ABB8" xsi:type="Flow"/>
+		<relationship identifier="EAID_B2B80835_25AB_F110_BD19_9EEEA677633C" source="EAID_8079EFB9_222E_A59D_8EA4_1939053CF6D4" target="EAID_9F1C79C3_330A_6EB9_8C8A_F1956CA54532" xsi:type="Flow"/>
+		<relationship identifier="EAID_8DD8C078_5483_EA71_B14B_01EB927BC988" source="EAID_A16E32A4_EB8F_97D9_A31E_96CFCCB5ABB8" target="EAID_9B02E968_BB5A_717A_ABB0_F7BDFB582E47" xsi:type="Flow"/>
+		<relationship identifier="EAID_A994115A_4BD5_8383_BB64_4C456A838331" source="EAID_9719055F_F1DC_5315_841B_0A5BE9507C9E" target="EAID_9B513247_C892_901C_A03E_5A4B0094963F" xsi:type="Flow"/>
+		<relationship identifier="EAID_90BE25B0_1A94_AB3B_A737_10C911C38B47" source="EAID_9B02E968_BB5A_717A_ABB0_F7BDFB582E47" target="EAID_9719055F_F1DC_5315_841B_0A5BE9507C9E" xsi:type="Flow"/>
+		<relationship identifier="EAID_A761252E_D675_089A_ABB2_7660D820D958" source="EAID_9F1C79C3_330A_6EB9_8C8A_F1956CA54532" target="EAID_BBAE165F_09CF_1C2C_BDCA_68E67F506D69" xsi:type="Flow"/>
+	</relationships>
+	<organizations>
+		<item identifierRef="EAID_BFA0DDA6_76C9_0C52_8232_EE3C7057F687"/>
+		<item identifierRef="EAID_805DAA53_A08C_2E3C_B3DC_83507C2B4459">
+			<item identifierRef="EAID_AA086F8A_84DF_7FD7_9B77_EA7667143419"/>
+			<item identifierRef="EAID_80E00B31_B878_AED5_88F5_2682BA2C7824"/>
+			<item identifierRef="EAID_B23F67A2_604F_2FF4_9B8E_A53BF44BEFDD"/>
+			<item identifierRef="EAID_8B9645C6_A90A_94B3_950B_B5CC71CB148B"/>
+			<item identifierRef="EAID_B61DDF09_BC01_2518_BDCD_4323B0BF26B0"/>
+			<item identifierRef="EAID_BFEC6D10_2BBE_E753_A00F_4BE1C509BC3F"/>
+			<item identifierRef="EAID_83CF3797_1EE6_7208_B9CA_C50592BC4F73"/>
+		</item>
+		<item identifierRef="EAID_BB9A798A_B2B5_876E_83D2_A7F28D92BB06">
+			<item identifierRef="EAID_955A157D_1535_ECF9_AF7A_D7BDF6259989"/>
+			<item identifierRef="EAID_9E26E827_F6CE_B19F_ADDE_B9D22346BBF0"/>
+			<item identifierRef="EAID_B1B3AB18_35FA_F8C1_8527_CE79D13FBF7F"/>
+			<item identifierRef="EAID_9D5CEDCF_85ED_1ABF_B87A_ADC091F89DA5"/>
+			<item identifierRef="EAID_B1EFF41E_263C_F32A_818A_D705FA6BC7C5"/>
+			<item identifierRef="EAID_95990134_A58F_579E_B7B6_877ECC8D9BFA"/>
+			<item identifierRef="EAID_AC7C7A20_C3A9_BAB3_B862_3AB21E1E4BF9"/>
+		</item>
+		<item identifierRef="EAID_A3C2FD0A_0437_3A9D_953C_689C9CEB5825">
+			<item identifierRef="EAID_967D2F2D_54C7_2602_9886_60D444948E2A"/>
+			<item identifierRef="EAID_9A334DBD_435A_0174_B07F_27D13D2CBCE0"/>
+			<item identifierRef="EAID_9E93A962_9163_2C0D_BC42_A92DF1DED7CD"/>
+			<item identifierRef="EAID_B6C3E9FA_E5A4_EA39_B97C_A0AEFEE106B1"/>
+			<item identifierRef="EAID_AC9E7189_F288_1EB3_B88E_1BF2FEFB2AF8"/>
+			<item identifierRef="EAID_993D009B_2EB3_DECE_AE2B_7DB27C5E54A8"/>
+			<item identifierRef="EAID_B57B2BBB_C8DB_5906_B683_E4DB81465DAC"/>
+		</item>
+		<item identifierRef="EAID_822FE2CB_4AD0_F621_AF85_8B120B3B7A3D">
+			<item identifierRef="EAID_8B9DF326_68C6_C26C_B2BE_FBE1ABC71A82"/>
+			<item identifierRef="EAID_ADA1E0A6_0DDA_BC9C_B957_54E093457C63"/>
+			<item identifierRef="EAID_BEA62F99_5629_0855_9E32_C2B7632F3A2F"/>
+			<item identifierRef="EAID_841410C1_6862_8B6D_8359_F1B33CF95C0F"/>
+			<item identifierRef="EAID_AEE1038A_9371_432F_887E_523DBBB6D118"/>
+			<item identifierRef="EAID_97638F55_793A_7111_A6A6_4B8AFC6E9BDE"/>
+			<item identifierRef="EAID_98B9A2BF_D9B8_42BA_8EF0_13599419B662"/>
+		</item>
+		<item identifierRef="EAID_8B29208B_58AA_A86A_BBC3_B4004D8B793A">
+			<item identifierRef="EAID_A16E32A4_EB8F_97D9_A31E_96CFCCB5ABB8"/>
+			<item identifierRef="EAID_8079EFB9_222E_A59D_8EA4_1939053CF6D4"/>
+			<item identifierRef="EAID_9F1C79C3_330A_6EB9_8C8A_F1956CA54532"/>
+			<item identifierRef="EAID_9B02E968_BB5A_717A_ABB0_F7BDFB582E47"/>
+			<item identifierRef="EAID_BBAE165F_09CF_1C2C_BDCA_68E67F506D69"/>
+			<item identifierRef="EAID_9B513247_C892_901C_A03E_5A4B0094963F"/>
+			<item identifierRef="EAID_9719055F_F1DC_5315_841B_0A5BE9507C9E"/>
+		</item>
+	</organizations>
+	<views>
+		<diagrams>
+			<view identifier="EAID_BFA0DDA6_76C9_0C52_8232_EE3C7057F687" xsi:type="Diagram">
+				<name>Model</name>
+				<node identifier="EAID_DN000000_A08C_2E3C_B3DC_83507C2B4459" xsi:type="Element" elementRef="EAID_805DAA53_A08C_2E3C_B3DC_83507C2B4459" x="16" y="21" w="926" h="114">
+					<style>
+						<fillColor r="255" g="230" b="205"/>
+					</style>
+					<node identifier="EAID_DN000000_604F_2FF4_9B8E_A53BF44BEFDD" xsi:type="Element" elementRef="EAID_B23F67A2_604F_2FF4_9B8E_A53BF44BEFDD" x="43" y="71" w="89" h="52"/>
+					<node identifier="EAID_DN000000_84DF_7FD7_9B77_EA7667143419" xsi:type="Element" elementRef="EAID_AA086F8A_84DF_7FD7_9B77_EA7667143419" x="171" y="71" w="89" h="52"/>
+					<node identifier="EAID_DN000000_BC01_2518_BDCD_4323B0BF26B0" xsi:type="Element" elementRef="EAID_B61DDF09_BC01_2518_BDCD_4323B0BF26B0" x="299" y="71" w="98" h="52"/>
+					<node identifier="EAID_DN000000_B878_AED5_88F5_2682BA2C7824" xsi:type="Element" elementRef="EAID_80E00B31_B878_AED5_88F5_2682BA2C7824" x="436" y="71" w="89" h="52"/>
+					<node identifier="EAID_DN000000_A90A_94B3_950B_B5CC71CB148B" xsi:type="Element" elementRef="EAID_8B9645C6_A90A_94B3_950B_B5CC71CB148B" x="564" y="71" w="70" h="52"/>
+					<node identifier="EAID_DN000000_1EE6_7208_B9CA_C50592BC4F73" xsi:type="Element" elementRef="EAID_83CF3797_1EE6_7208_B9CA_C50592BC4F73" x="673" y="71" w="114" h="52"/>
+					<node identifier="EAID_DN000000_2BBE_E753_A00F_4BE1C509BC3F" xsi:type="Element" elementRef="EAID_BFEC6D10_2BBE_E753_A00F_4BE1C509BC3F" x="830" y="71" w="78" h="52"/>
+				</node>
+				<node identifier="EAID_DN000000_B2B5_876E_83D2_A7F28D92BB06" xsi:type="Element" elementRef="EAID_BB9A798A_B2B5_876E_83D2_A7F28D92BB06" x="16" y="159" w="926" h="114">
+					<style>
+						<fillColor r="255" g="230" b="205"/>
+					</style>
+					<node identifier="EAID_DN000000_1535_ECF9_AF7A_D7BDF6259989" xsi:type="Element" elementRef="EAID_955A157D_1535_ECF9_AF7A_D7BDF6259989" x="43" y="209" w="89" h="52"/>
+					<node identifier="EAID_DN000000_F6CE_B19F_ADDE_B9D22346BBF0" xsi:type="Element" elementRef="EAID_9E26E827_F6CE_B19F_ADDE_B9D22346BBF0" x="168" y="209" w="89" h="52"/>
+					<node identifier="EAID_DN000000_263C_F32A_818A_D705FA6BC7C5" xsi:type="Element" elementRef="EAID_B1EFF41E_263C_F32A_818A_D705FA6BC7C5" x="293" y="209" w="98" h="52"/>
+					<node identifier="EAID_DN000000_35FA_F8C1_8527_CE79D13FBF7F" xsi:type="Element" elementRef="EAID_B1B3AB18_35FA_F8C1_8527_CE79D13FBF7F" x="427" y="209" w="89" h="52"/>
+					<node identifier="EAID_DN000000_85ED_1ABF_B87A_ADC091F89DA5" xsi:type="Element" elementRef="EAID_9D5CEDCF_85ED_1ABF_B87A_ADC091F89DA5" x="552" y="209" w="89" h="52"/>
+					<node identifier="EAID_DN000000_C3A9_BAB3_B862_3AB21E1E4BF9" xsi:type="Element" elementRef="EAID_AC7C7A20_C3A9_BAB3_B862_3AB21E1E4BF9" x="677" y="209" w="114" h="52"/>
+					<node identifier="EAID_DN000000_A58F_579E_B7B6_877ECC8D9BFA" xsi:type="Element" elementRef="EAID_95990134_A58F_579E_B7B6_877ECC8D9BFA" x="830" y="209" w="78" h="52"/>
+				</node>
+				<node identifier="EAID_DN000000_4AD0_F621_AF85_8B120B3B7A3D" xsi:type="Element" elementRef="EAID_822FE2CB_4AD0_F621_AF85_8B120B3B7A3D" x="16" y="297" w="926" h="114">
+					<style>
+						<fillColor r="255" g="230" b="205"/>
+					</style>
+					<node identifier="EAID_DN000000_0DDA_BC9C_B957_54E093457C63" xsi:type="Element" elementRef="EAID_ADA1E0A6_0DDA_BC9C_B957_54E093457C63" x="43" y="347" w="78" h="52"/>
+					<node identifier="EAID_DN000000_5629_0855_9E32_C2B7632F3A2F" xsi:type="Element" elementRef="EAID_BEA62F99_5629_0855_9E32_C2B7632F3A2F" x="154" y="347" w="112" h="52"/>
+					<node identifier="EAID_DN000000_68C6_C26C_B2BE_FBE1ABC71A82" xsi:type="Element" elementRef="EAID_8B9DF326_68C6_C26C_B2BE_FBE1ABC71A82" x="299" y="347" w="136" h="52"/>
+					<node identifier="EAID_DN000000_6862_8B6D_8359_F1B33CF95C0F" xsi:type="Element" elementRef="EAID_841410C1_6862_8B6D_8359_F1B33CF95C0F" x="468" y="347" w="70" h="52"/>
+					<node identifier="EAID_DN000000_9371_432F_887E_523DBBB6D118" xsi:type="Element" elementRef="EAID_AEE1038A_9371_432F_887E_523DBBB6D118" x="571" y="347" w="70" h="52"/>
+					<node identifier="EAID_DN000000_D9B8_42BA_8EF0_13599419B662" xsi:type="Element" elementRef="EAID_98B9A2BF_D9B8_42BA_8EF0_13599419B662" x="674" y="347" w="120" h="52"/>
+					<node identifier="EAID_DN000000_793A_7111_A6A6_4B8AFC6E9BDE" xsi:type="Element" elementRef="EAID_97638F55_793A_7111_A6A6_4B8AFC6E9BDE" x="830" y="347" w="78" h="52"/>
+				</node>
+				<node identifier="EAID_DN000000_58AA_A86A_BBC3_B4004D8B793A" xsi:type="Element" elementRef="EAID_8B29208B_58AA_A86A_BBC3_B4004D8B793A" x="16" y="573" w="926" h="114">
+					<style>
+						<fillColor r="255" g="230" b="205"/>
+					</style>
+					<node identifier="EAID_DN000000_222E_A59D_8EA4_1939053CF6D4" xsi:type="Element" elementRef="EAID_8079EFB9_222E_A59D_8EA4_1939053CF6D4" x="43" y="621" w="95" h="52"/>
+					<node identifier="EAID_DN000000_330A_6EB9_8C8A_F1956CA54532" xsi:type="Element" elementRef="EAID_9F1C79C3_330A_6EB9_8C8A_F1956CA54532" x="163" y="621" w="98" h="52"/>
+					<node identifier="EAID_DN000000_09CF_1C2C_BDCA_68E67F506D69" xsi:type="Element" elementRef="EAID_BBAE165F_09CF_1C2C_BDCA_68E67F506D69" x="286" y="621" w="98" h="52"/>
+					<node identifier="EAID_DN000000_EB8F_97D9_A31E_96CFCCB5ABB8" xsi:type="Element" elementRef="EAID_A16E32A4_EB8F_97D9_A31E_96CFCCB5ABB8" x="409" y="621" w="145" h="52"/>
+					<node identifier="EAID_DN000000_BB5A_717A_ABB0_F7BDFB582E47" xsi:type="Element" elementRef="EAID_9B02E968_BB5A_717A_ABB0_F7BDFB582E47" x="579" y="621" w="89" h="52"/>
+					<node identifier="EAID_DN000000_F1DC_5315_841B_0A5BE9507C9E" xsi:type="Element" elementRef="EAID_9719055F_F1DC_5315_841B_0A5BE9507C9E" x="693" y="621" w="112" h="52"/>
+					<node identifier="EAID_DN000000_C892_901C_A03E_5A4B0094963F" xsi:type="Element" elementRef="EAID_9B513247_C892_901C_A03E_5A4B0094963F" x="830" y="621" w="78" h="52"/>
+				</node>
+				<node identifier="EAID_DN000000_0437_3A9D_953C_689C9CEB5825" xsi:type="Element" elementRef="EAID_A3C2FD0A_0437_3A9D_953C_689C9CEB5825" x="16" y="435" w="926" h="114">
+					<style>
+						<fillColor r="255" g="230" b="205"/>
+					</style>
+					<node identifier="EAID_DN000000_F288_1EB3_B88E_1BF2FEFB2AF8" xsi:type="Element" elementRef="EAID_AC9E7189_F288_1EB3_B88E_1BF2FEFB2AF8" x="43" y="485" w="136" h="52"/>
+					<node identifier="EAID_DN000000_54C7_2602_9886_60D444948E2A" xsi:type="Element" elementRef="EAID_967D2F2D_54C7_2602_9886_60D444948E2A" x="203" y="485" w="78" h="52"/>
+					<node identifier="EAID_DN000000_E5A4_EA39_B97C_A0AEFEE106B1" xsi:type="Element" elementRef="EAID_B6C3E9FA_E5A4_EA39_B97C_A0AEFEE106B1" x="312" y="485" w="114" h="52"/>
+					<node identifier="EAID_DN000000_435A_0174_B07F_27D13D2CBCE0" xsi:type="Element" elementRef="EAID_9A334DBD_435A_0174_B07F_27D13D2CBCE0" x="457" y="485" w="70" h="52"/>
+					<node identifier="EAID_DN000000_9163_2C0D_BC42_A92DF1DED7CD" xsi:type="Element" elementRef="EAID_9E93A962_9163_2C0D_BC42_A92DF1DED7CD" x="558" y="485" w="89" h="52"/>
+					<node identifier="EAID_DN000000_C8DB_5906_B683_E4DB81465DAC" xsi:type="Element" elementRef="EAID_B57B2BBB_C8DB_5906_B683_E4DB81465DAC" x="678" y="485" w="120" h="52"/>
+					<node identifier="EAID_DN000000_2EB3_DECE_AE2B_7DB27C5E54A8" xsi:type="Element" elementRef="EAID_993D009B_2EB3_DECE_AE2B_7DB27C5E54A8" x="830" y="485" w="78" h="52"/>
+				</node>
+				<connection identifier="EAID_DC000000_709D_EC93_A054_D845A3AC80F5" xsi:type="Relationship" relationshipRef="EAID_9F3CA077_709D_EC93_A054_D845A3AC80F5" source="EAID_DN000000_D9B8_42BA_8EF0_13599419B662" target="EAID_DN000000_793A_7111_A6A6_4B8AFC6E9BDE">
+					<style>
+						<fillColor r="105" g="115" b="140"/>
+						<lineColor r="105" g="115" b="140"/>
+					</style>
+				</connection>
+				<connection identifier="EAID_DC000000_25AB_F110_BD19_9EEEA677633C" xsi:type="Relationship" relationshipRef="EAID_B2B80835_25AB_F110_BD19_9EEEA677633C" source="EAID_DN000000_222E_A59D_8EA4_1939053CF6D4" target="EAID_DN000000_330A_6EB9_8C8A_F1956CA54532">
+					<style>
+						<fillColor r="105" g="115" b="140"/>
+						<lineColor r="105" g="115" b="140"/>
+					</style>
+				</connection>
+				<connection identifier="EAID_DC000000_C191_18D8_A937_4F7B60C39848" xsi:type="Relationship" relationshipRef="EAID_9AB3B521_C191_18D8_A937_4F7B60C39848" source="EAID_DN000000_54C7_2602_9886_60D444948E2A" target="EAID_DN000000_E5A4_EA39_B97C_A0AEFEE106B1">
+					<style>
+						<fillColor r="105" g="115" b="140"/>
+						<lineColor r="105" g="115" b="140"/>
+					</style>
+				</connection>
+				<connection identifier="EAID_DC000000_4BD5_8383_BB64_4C456A838331" xsi:type="Relationship" relationshipRef="EAID_A994115A_4BD5_8383_BB64_4C456A838331" source="EAID_DN000000_F1DC_5315_841B_0A5BE9507C9E" target="EAID_DN000000_C892_901C_A03E_5A4B0094963F">
+					<style>
+						<fillColor r="105" g="115" b="140"/>
+						<lineColor r="105" g="115" b="140"/>
+					</style>
+				</connection>
+				<connection identifier="EAID_DC000000_5483_EA71_B14B_01EB927BC988" xsi:type="Relationship" relationshipRef="EAID_8DD8C078_5483_EA71_B14B_01EB927BC988" source="EAID_DN000000_EB8F_97D9_A31E_96CFCCB5ABB8" target="EAID_DN000000_BB5A_717A_ABB0_F7BDFB582E47">
+					<style>
+						<fillColor r="105" g="115" b="140"/>
+						<lineColor r="105" g="115" b="140"/>
+					</style>
+				</connection>
+				<connection identifier="EAID_DC000000_C405_9CA2_91B0_C688847D6610" xsi:type="Relationship" relationshipRef="EAID_BE51524B_C405_9CA2_91B0_C688847D6610" source="EAID_DN000000_6862_8B6D_8359_F1B33CF95C0F" target="EAID_DN000000_9371_432F_887E_523DBBB6D118">
+					<style>
+						<fillColor r="105" g="115" b="140"/>
+						<lineColor r="105" g="115" b="140"/>
+					</style>
+				</connection>
+				<connection identifier="EAID_DC000000_B8B3_30C6_8B1F_ED2C27E59BEE" xsi:type="Relationship" relationshipRef="EAID_9D002558_B8B3_30C6_8B1F_ED2C27E59BEE" source="EAID_DN000000_F288_1EB3_B88E_1BF2FEFB2AF8" target="EAID_DN000000_54C7_2602_9886_60D444948E2A">
+					<style>
+						<fillColor r="105" g="115" b="140"/>
+						<lineColor r="105" g="115" b="140"/>
+					</style>
+				</connection>
+				<connection identifier="EAID_DC000000_468A_581D_8A09_54DEF9D23357" xsi:type="Relationship" relationshipRef="EAID_81787F79_468A_581D_8A09_54DEF9D23357" source="EAID_DN000000_9371_432F_887E_523DBBB6D118" target="EAID_DN000000_D9B8_42BA_8EF0_13599419B662">
+					<style>
+						<fillColor r="105" g="115" b="140"/>
+						<lineColor r="105" g="115" b="140"/>
+					</style>
+				</connection>
+				<connection identifier="EAID_DC000000_2ECF_B1B4_A098_4D4BB2549884" xsi:type="Relationship" relationshipRef="EAID_9DCD0EC6_2ECF_B1B4_A098_4D4BB2549884" source="EAID_DN000000_09CF_1C2C_BDCA_68E67F506D69" target="EAID_DN000000_EB8F_97D9_A31E_96CFCCB5ABB8">
+					<style>
+						<fillColor r="105" g="115" b="140"/>
+						<lineColor r="105" g="115" b="140"/>
+					</style>
+				</connection>
+				<connection identifier="EAID_DC000000_C098_1890_810F_F25A441E7DD1" xsi:type="Relationship" relationshipRef="EAID_B5121749_C098_1890_810F_F25A441E7DD1" source="EAID_DN000000_435A_0174_B07F_27D13D2CBCE0" target="EAID_DN000000_9163_2C0D_BC42_A92DF1DED7CD">
+					<style>
+						<fillColor r="105" g="115" b="140"/>
+						<lineColor r="105" g="115" b="140"/>
+					</style>
+				</connection>
+				<connection identifier="EAID_DC000000_D675_089A_ABB2_7660D820D958" xsi:type="Relationship" relationshipRef="EAID_A761252E_D675_089A_ABB2_7660D820D958" source="EAID_DN000000_330A_6EB9_8C8A_F1956CA54532" target="EAID_DN000000_09CF_1C2C_BDCA_68E67F506D69">
+					<style>
+						<fillColor r="105" g="115" b="140"/>
+						<lineColor r="105" g="115" b="140"/>
+					</style>
+				</connection>
+				<connection identifier="EAID_DC000000_1A94_AB3B_A737_10C911C38B47" xsi:type="Relationship" relationshipRef="EAID_90BE25B0_1A94_AB3B_A737_10C911C38B47" source="EAID_DN000000_BB5A_717A_ABB0_F7BDFB582E47" target="EAID_DN000000_F1DC_5315_841B_0A5BE9507C9E">
+					<style>
+						<fillColor r="105" g="115" b="140"/>
+						<lineColor r="105" g="115" b="140"/>
+					</style>
+				</connection>
+				<connection identifier="EAID_DC000000_63B7_F1FF_AA6E_C4BED7EC22C7" xsi:type="Relationship" relationshipRef="EAID_B1B6B286_63B7_F1FF_AA6E_C4BED7EC22C7" source="EAID_DN000000_E5A4_EA39_B97C_A0AEFEE106B1" target="EAID_DN000000_435A_0174_B07F_27D13D2CBCE0">
+					<style>
+						<fillColor r="105" g="115" b="140"/>
+						<lineColor r="105" g="115" b="140"/>
+					</style>
+				</connection>
+				<connection identifier="EAID_DC000000_63EA_745F_9B49_9C8225E4D06B" xsi:type="Relationship" relationshipRef="EAID_A600E061_63EA_745F_9B49_9C8225E4D06B" source="EAID_DN000000_9163_2C0D_BC42_A92DF1DED7CD" target="EAID_DN000000_C8DB_5906_B683_E4DB81465DAC">
+					<style>
+						<fillColor r="105" g="115" b="140"/>
+						<lineColor r="105" g="115" b="140"/>
+					</style>
+				</connection>
+				<connection identifier="EAID_DC000000_A032_5FB8_89B0_68882E0392E1" xsi:type="Relationship" relationshipRef="EAID_86C2F7D4_A032_5FB8_89B0_68882E0392E1" source="EAID_DN000000_C8DB_5906_B683_E4DB81465DAC" target="EAID_DN000000_2EB3_DECE_AE2B_7DB27C5E54A8">
+					<style>
+						<fillColor r="105" g="115" b="140"/>
+						<lineColor r="105" g="115" b="140"/>
+					</style>
+				</connection>
+				<connection identifier="EAID_DC000000_1557_EB73_9D3C_01ABD96D374E" xsi:type="Relationship" relationshipRef="EAID_BB280664_1557_EB73_9D3C_01ABD96D374E" source="EAID_DN000000_604F_2FF4_9B8E_A53BF44BEFDD" target="EAID_DN000000_84DF_7FD7_9B77_EA7667143419">
+					<style>
+						<fillColor r="105" g="115" b="140"/>
+						<lineColor r="105" g="115" b="140"/>
+					</style>
+				</connection>
+				<connection identifier="EAID_DC000000_4733_9B37_B28C_1EC71263C608" xsi:type="Relationship" relationshipRef="EAID_BCCED078_4733_9B37_B28C_1EC71263C608" source="EAID_DN000000_68C6_C26C_B2BE_FBE1ABC71A82" target="EAID_DN000000_6862_8B6D_8359_F1B33CF95C0F">
+					<style>
+						<fillColor r="105" g="115" b="140"/>
+						<lineColor r="105" g="115" b="140"/>
+					</style>
+				</connection>
+				<connection identifier="EAID_DC000000_555D_4A62_95D2_FAA0F27D4272" xsi:type="Relationship" relationshipRef="EAID_9233FDE6_555D_4A62_95D2_FAA0F27D4272" source="EAID_DN000000_5629_0855_9E32_C2B7632F3A2F" target="EAID_DN000000_68C6_C26C_B2BE_FBE1ABC71A82">
+					<style>
+						<fillColor r="105" g="115" b="140"/>
+						<lineColor r="105" g="115" b="140"/>
+					</style>
+				</connection>
+				<connection identifier="EAID_DC000000_CD93_DC0E_A290_D9232AD21981" xsi:type="Relationship" relationshipRef="EAID_B124C91E_CD93_DC0E_A290_D9232AD21981" source="EAID_DN000000_0DDA_BC9C_B957_54E093457C63" target="EAID_DN000000_5629_0855_9E32_C2B7632F3A2F">
+					<style>
+						<fillColor r="105" g="115" b="140"/>
+						<lineColor r="105" g="115" b="140"/>
+					</style>
+				</connection>
+				<connection identifier="EAID_DC000000_0A05_507C_8A9F_94A4A5E712C9" xsi:type="Relationship" relationshipRef="EAID_90DE2234_0A05_507C_8A9F_94A4A5E712C9" source="EAID_DN000000_C3A9_BAB3_B862_3AB21E1E4BF9" target="EAID_DN000000_A58F_579E_B7B6_877ECC8D9BFA">
+					<style>
+						<fillColor r="105" g="115" b="140"/>
+						<lineColor r="105" g="115" b="140"/>
+					</style>
+				</connection>
+				<connection identifier="EAID_DC000000_149D_CC97_87E2_67841723680F" xsi:type="Relationship" relationshipRef="EAID_8CD2F688_149D_CC97_87E2_67841723680F" source="EAID_DN000000_85ED_1ABF_B87A_ADC091F89DA5" target="EAID_DN000000_C3A9_BAB3_B862_3AB21E1E4BF9">
+					<style>
+						<fillColor r="105" g="115" b="140"/>
+						<lineColor r="105" g="115" b="140"/>
+					</style>
+				</connection>
+				<connection identifier="EAID_DC000000_5C42_2FA0_A7A9_3AA6FD12CB0A" xsi:type="Relationship" relationshipRef="EAID_A7D2FA46_5C42_2FA0_A7A9_3AA6FD12CB0A" source="EAID_DN000000_35FA_F8C1_8527_CE79D13FBF7F" target="EAID_DN000000_85ED_1ABF_B87A_ADC091F89DA5">
+					<style>
+						<fillColor r="105" g="115" b="140"/>
+						<lineColor r="105" g="115" b="140"/>
+					</style>
+				</connection>
+				<connection identifier="EAID_DC000000_E6B5_F345_858E_D115F3190DDC" xsi:type="Relationship" relationshipRef="EAID_A6FC4F7C_E6B5_F345_858E_D115F3190DDC" source="EAID_DN000000_1EE6_7208_B9CA_C50592BC4F73" target="EAID_DN000000_2BBE_E753_A00F_4BE1C509BC3F">
+					<style>
+						<fillColor r="105" g="115" b="140"/>
+						<lineColor r="105" g="115" b="140"/>
+					</style>
+				</connection>
+				<connection identifier="EAID_DC000000_595B_773B_A29D_FE611EB28609" xsi:type="Relationship" relationshipRef="EAID_9C690654_595B_773B_A29D_FE611EB28609" source="EAID_DN000000_263C_F32A_818A_D705FA6BC7C5" target="EAID_DN000000_35FA_F8C1_8527_CE79D13FBF7F">
+					<style>
+						<fillColor r="105" g="115" b="140"/>
+						<lineColor r="105" g="115" b="140"/>
+					</style>
+				</connection>
+				<connection identifier="EAID_DC000000_DE6A_840A_B173_1B467E1049A9" xsi:type="Relationship" relationshipRef="EAID_87DC9493_DE6A_840A_B173_1B467E1049A9" source="EAID_DN000000_A90A_94B3_950B_B5CC71CB148B" target="EAID_DN000000_1EE6_7208_B9CA_C50592BC4F73">
+					<style>
+						<fillColor r="105" g="115" b="140"/>
+						<lineColor r="105" g="115" b="140"/>
+					</style>
+				</connection>
+				<connection identifier="EAID_DC000000_8C4F_CF75_86A1_94CDC7B80E28" xsi:type="Relationship" relationshipRef="EAID_992616EC_8C4F_CF75_86A1_94CDC7B80E28" source="EAID_DN000000_1535_ECF9_AF7A_D7BDF6259989" target="EAID_DN000000_F6CE_B19F_ADDE_B9D22346BBF0">
+					<style>
+						<fillColor r="105" g="115" b="140"/>
+						<lineColor r="105" g="115" b="140"/>
+					</style>
+				</connection>
+				<connection identifier="EAID_DC000000_A9C1_B88A_BEFF_F12F1396F3AB" xsi:type="Relationship" relationshipRef="EAID_85ABEA60_A9C1_B88A_BEFF_F12F1396F3AB" source="EAID_DN000000_F6CE_B19F_ADDE_B9D22346BBF0" target="EAID_DN000000_263C_F32A_818A_D705FA6BC7C5">
+					<style>
+						<fillColor r="105" g="115" b="140"/>
+						<lineColor r="105" g="115" b="140"/>
+					</style>
+				</connection>
+				<connection identifier="EAID_DC000000_C523_7E92_8416_4439F35E47E8" xsi:type="Relationship" relationshipRef="EAID_B3A595FE_C523_7E92_8416_4439F35E47E8" source="EAID_DN000000_BC01_2518_BDCD_4323B0BF26B0" target="EAID_DN000000_B878_AED5_88F5_2682BA2C7824">
+					<style>
+						<fillColor r="105" g="115" b="140"/>
+						<lineColor r="105" g="115" b="140"/>
+					</style>
+				</connection>
+				<connection identifier="EAID_DC000000_72E7_E8E0_A943_AD472C6C50DA" xsi:type="Relationship" relationshipRef="EAID_93BE0AE9_72E7_E8E0_A943_AD472C6C50DA" source="EAID_DN000000_B878_AED5_88F5_2682BA2C7824" target="EAID_DN000000_A90A_94B3_950B_B5CC71CB148B">
+					<style>
+						<fillColor r="105" g="115" b="140"/>
+						<lineColor r="105" g="115" b="140"/>
+					</style>
+				</connection>
+				<connection identifier="EAID_DC000000_CD0B_5DE7_9E33_3477A04D7853" xsi:type="Relationship" relationshipRef="EAID_AD0E5B60_CD0B_5DE7_9E33_3477A04D7853" source="EAID_DN000000_84DF_7FD7_9B77_EA7667143419" target="EAID_DN000000_BC01_2518_BDCD_4323B0BF26B0">
+					<style>
+						<fillColor r="105" g="115" b="140"/>
+						<lineColor r="105" g="115" b="140"/>
+					</style>
+				</connection>
+			</view>
+		</diagrams>
+	</views>
+</model>

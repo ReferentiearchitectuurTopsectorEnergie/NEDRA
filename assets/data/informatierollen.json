@@ -1,0 +1,205 @@
+{
+  "package": "Informatierollen",
+  "diagrams": [
+    {
+      "Name": "Bronhouders en gegevenseigenaren",
+      "Notes": ""
+    },
+    {
+      "Name": "Gegevensaanbieders",
+      "Notes": ""
+    },
+    {
+      "Name": "Gegevensafnemers",
+      "Notes": ""
+    },
+    {
+      "Name": "Gegevensaggregators",
+      "Notes": ""
+    },
+    {
+      "Name": "Gegevensauditors",
+      "Notes": ""
+    },
+    {
+      "Name": "Gegevensbeheerders",
+      "Notes": ""
+    },
+    {
+      "Name": "Gegevensbemiddelaars",
+      "Notes": ""
+    },
+    {
+      "Name": "Gegevensproducenten",
+      "Notes": ""
+    },
+    {
+      "Name": "Gegevensregisseurs",
+      "Notes": ""
+    },
+    {
+      "Name": "Informatierollen hiearchie",
+      "Notes": "Dit is een beperkte en expliciete specialisatiehi&#235;rarchie binnen de NEDRA-informatierollen. Alleen relaties die goed als “is een specifiekere vorm van” te verdedigen zijn, zijn opgenomen. D\r\nDe kleuren uit de legenda maken daarbij zichtbaar of het gaat om een informatierol, informatiefunctie, governance-rol of voorzieningsrol.\r\nDe view laat vijf specialisatielijnen zien:\r\n\r\n<b>Scenario-optimalisator → Voorspeller</b>\r\nEen voorspeller maakt verwachtingen over toekomstige situaties. Een scenario-optimalisator is een specifiekere functie die voorspellingen gebruikt om alternatieven door te rekenen en een optimale keuze of inzet te bepalen.\r\n<b>Gegevensbemiddelaar → Toegangsbeheerder, Vertrouwenscontroleur, Semantisch vertaler, Gegevensadapter</b>\r\nDe gegevensbemiddelaar faciliteert gegevensuitwisseling tussen aanbieders en afnemers. De onderliggende rollen vullen specifieke bemiddelingsaspecten in: toegang regelen, vertrouwen controleren, betekenis vertalen en technische of syntactische aansluiting verzorgen.\r\n<b>Toegangsbeheerder → Toestemmingsbeheerder</b>\r\nDe toestemmingsbeheerder is een specifieke vorm van toegangsbeheer. Toegang kan meerdere grondslagen hebben; toestemming is vooral relevant bij persoonsgegevens, meetdata en data achter de meter.\r\n<b>Gebeurtenisverwerker → Gebeurtenispublicist en Gebeurtenisabonnee</b>\r\nDe gebeurtenisverwerker is de generieke rol voor eventgebaseerde informatieverwerking. De publicist publiceert gebeurtenissen; de abonnee neemt gebeurtenissen af en reageert daarop.\r\n<b>Gegevensaanbieder → Gegevenscurator</b>\r\nEen gegevensaanbieder stelt gegevens beschikbaar. Een gegevenscurator is een specifiekere vorm daarvan, waarbij extra aandacht ligt op selectie, verrijking, kwaliteitsbewaking en bruikbaarheid van de aangeboden gegevens."
+    },
+    {
+      "Name": "Informatierollen overzicht",
+      "Notes": "Dit zijn de NEDRA-informatierollen: generieke rollen die partijen, voorzieningen of functies kunnen vervullen bij het beheren, uitwisselen, interpreteren en verantwoorden van informatie.\r\nDe rollen zijn niet bedoeld als vervanging van energiemarktrollen zoals netbeheerder, leverancier of meetverantwoordelijke. Ze beschrijven juist welke verantwoordelijkheid iemand of iets heeft ten opzichte van informatie.\r\nDe legenda onderscheidt vier typen:\r\n\r\n<b>Informatierol</b>\r\nRollen die direct gaan over het produceren, beheren, aanbieden, afnemen of cureren van gegevens. Voorbeelden zijn Bronhouder / gegevenseigenaar, Gegevensproducent, Gegevensaanbieder, Gegevensafnemer, Metadatabeheerder en Gegevensbeheerder / datasteward.\r\n\r\n<b>Informatiefunctie</b>\r\nFuncties die gegevens bewerken, interpreteren of toepasbaar maken. Voorbeelden zijn Semantisch vertaler, Gegevensadapter, Gegevenssynchronisator, Gegevensorkestrator, Voorspeller, Afwijkingsdetectie en Scenarioplanner.\r\n\r\n<b>Governance-rol</b>\r\nRollen die sturen op beleid, kwaliteit, naleving en verantwoording. Voorbeelden zijn Gegevensregisseur, Gegevensauditor en Gegevensmanager.\r\n\r\n<b>Voorzieningsrol</b>\r\nRollen die horen bij generieke voorzieningen voor vertrouwen, toegang, toestemming, logging of bemiddeling. Voorbeelden zijn Toegangsbeheerder, Toestemmingsbeheerder, Auditlogbeheerder, Vertrouwenscontroleur en Gegevensbemiddelaar.\r\n\r\nDeze informatierollen helpen om binnen NEDRA expliciet te maken wie of wat verantwoordelijk is voor informatie: wie is bronhouder, wie levert gegevens aan, wie gebruikt ze, wie beheert metadata, wie borgt toegang en toestemming, en wie controleert kwaliteit en naleving. Daarmee vormen ze een brug tussen sectorrollen, informatieobjecten, capabilities en ketenafspraken."
+    },
+    {
+      "Name": "Metadatabeheerders",
+      "Notes": ""
+    },
+    {
+      "Name": "Positionering informatierollen",
+      "Notes": "Deze positionering maakt onderscheid tussen vier soorten informatierollen binnen NEDRA. Het doel is om duidelijk te maken of een rol vooral een verantwoordelijkheid, een uitvoerende functie, een governancefunctie of een voorzieningsrol beschrijft.\r\n\r\n<b>Informatierol</b>\r\nEen informatierol beschrijft de verantwoordelijkheid van een partij ten opzichte van gegevens. Het gaat bijvoorbeeld om het produceren, beheren, aanbieden, afnemen of cureren van informatie. Voorbeelden zijn Bronhouder / gegevenseigenaar, Gegevensproducent, Gegevensaanbieder, Gegevensafnemer en Metadatabeheerder.\r\n\r\n<b>Informatiefunctie</b>\r\nEen informatiefunctie beschrijft wat er met gegevens gebeurt om ze bruikbaar te maken. Het gaat meer om verwerking, verrijking, interpretatie, analyse of technische vertaling dan om formele verantwoordelijkheid. Voorbeelden zijn Semantisch vertaler, Gegevensadapter, Gegevenssynchronisator, Voorspeller en Scenario-optimalisator.\r\n\r\n<b>Governance-rol</b>\r\nEen governance-rol stuurt op kwaliteit, naleving, beleid, toezicht en verantwoording rond informatie. Deze rollen zorgen dat gegevens betrouwbaar, controleerbaar en volgens afspraken worden beheerd en gebruikt. Voorbeelden zijn Gegevensregisseur, Gegevensmanager en Gegevensauditor.\r\n\r\n<b>Voorzieningsrol</b>\r\nEen voorzieningsrol hoort bij een generieke voorziening die gegevensuitwisseling mogelijk maakt of borgt. Het gaat bijvoorbeeld om toegang, toestemming, vertrouwen, logging of bemiddeling. Voorbeelden zijn Toegangsbeheerder, Toestemmingsbeheerder, Vertrouwenscontroleur, Auditlogbeheerder en Gegevensbemiddelaar.\r\n\r\nSamengevat: informatierollen gaan over verantwoordelijkheid voor gegevens, informatiefuncties over bewerking van gegevens, governance-rollen over sturing en controle, en voorzieningsrollen over gedeelde voorzieningen die datadeling ondersteunen."
+    },
+    {
+      "Name": "Stelselrollen",
+      "Notes": ""
+    },
+    {
+      "Name": "Stelselrollen gegevensdeling",
+      "Notes": ""
+    }
+  ],
+  "counts": [
+    {
+      "type": "ArchiMate_BusinessRole",
+      "count": 110
+    },
+    {
+      "type": "Text",
+      "count": 4
+    },
+    {
+      "type": "Package",
+      "count": 3
+    },
+    {
+      "type": "ArchiMate_BusinessCollaboration",
+      "count": 1
+    }
+  ],
+  "objects": [
+    {
+      "name": "Aangeslotene",
+      "type": "ArchiMate_BusinessRole",
+      "note": "Aangeslotene is een sectorrol waarop informatie over aansluiting, verbruik, productie, contracten of gegevensdeling betrekking kan hebben. Binnen NEDRA wordt deze rol primair gepositioneerd als specialisatie van Gegevensafnemer, omdat deze partij informatie ontvangt of laat gebruiken voor een vastgesteld doel. Bron: En"
+    },
+    {
+      "name": "Aannemer / Installateur",
+      "type": "ArchiMate_BusinessRole",
+      "note": "Aannemer / Installateur is een sectorrol die gegevens kan veroorzaken, meten, registreren of beschikbaar maken over productie, verbruik, flexibiliteit, assets of installaties. Binnen NEDRA wordt deze rol primair gepositioneerd als specialisatie van Gegevensproducent. Meerdere NEDRA-informatierollen: Ja. Aanvullende NED"
+    },
+    {
+      "name": "Aanvrager van collectievorm",
+      "type": "ArchiMate_BusinessRole",
+      "note": ""
+    },
+    {
+      "name": "Actieve afnemer",
+      "type": "ArchiMate_BusinessRole",
+      "note": "Actieve afnemer is een sectorrol die gegevens kan veroorzaken, meten, registreren of beschikbaar maken over productie, verbruik, flexibiliteit, assets of installaties. Binnen NEDRA wordt deze rol primair gepositioneerd als specialisatie van Gegevensproducent. Meerdere NEDRA-informatierollen: Ja. Aanvullende NEDRA-infor"
+    },
+    {
+      "name": "Afnemer of collectief",
+      "type": "ArchiMate_BusinessRole",
+      "note": "Groepering voor rollen waarop informatie betrekking heeft of die informatie gebruiken vanuit een individuele, collectieve of gebiedsgerichte informatiebehoefte. Dit betreft onder meer afnemers, aangeslotenen, energiegemeenschappen, energiehubs en vastgoedpartijen."
+    },
+    {
+      "name": "Afwijkingsdetectie",
+      "type": "ArchiMate_BusinessRole",
+      "note": "Detecteert afwijkingen, fouten, manipulatie of mogelijke cyberincidenten in gegevens of energiesystemen door patronen te vergelijken met verwacht gedrag. Positionering binnen NEDRA: Analysefunctie. Deze rol is een generieke informatierol en geen vervanging van een formele sectorrol. Een sectorrol, zoals netbeheerder, l"
+    },
+    {
+      "name": "Aggregator / flex aanbieder of CSP",
+      "type": "ArchiMate_BusinessRole",
+      "note": "Aggregator / Flex aanbieder of CSP is een sectorrol uit het energiedomein of uit het bredere datadeel-ecosysteem. Binnen NEDRA wordt deze rol primair gepositioneerd als specialisatie van Gegevensaggregator, zodat duidelijk wordt welke generieke informatierol deze partij in ketensamenwerking kan vervullen. Meerdere NEDR"
+    },
+    {
+      "name": "Asset, installatie of uitvoerder",
+      "type": "ArchiMate_BusinessRole",
+      "note": "Groepering voor rollen rond fysieke assets, installaties, meetinrichting, laadpunten, technologie, tooling en realisatie. Deze rollen zijn relevant voor objectinformatie over installaties, meetpunten, DER-assets, technische configuraties en uitvoeringsinformatie."
+    },
+    {
+      "name": "Auditlogbeheerder",
+      "type": "ArchiMate_BusinessRole",
+      "note": "Legt toegang, wijzigingen, verstrekkingen en verwerkingen van gegevens vast zodat gebruik van informatie controleerbaar en herleidbaar is. Positionering binnen NEDRA: Voorzieningsrol / verantwoordingsfunctie. Deze rol is een generieke informatierol en geen vervanging van een formele sectorrol. Een sectorrol, zoals netb"
+    },
+    {
+      "name": "Autoriteit Consument en Markt (ACM)",
+      "type": "ArchiMate_BusinessRole",
+      "note": "Autoriteit Consument en Markt is een publieke of bestuurlijke rol die kaders stelt, toezicht houdt, beleid maakt of gebiedsgerichte afwegingen organiseert. Binnen NEDRA wordt deze rol primair gepositioneerd als specialisatie van Gegevensauditor. Meerdere NEDRA-informatierollen: Ja. Aanvullende NEDRA-informatierollen: G"
+    },
+    {
+      "name": "Balanceringsverantwoordelijke",
+      "type": "ArchiMate_BusinessRole",
+      "note": "Balanceringsverantwoordelijke is een marktrol die informatie gebruikt en/of produceert voor marktprocessen, contracten, allocatie, balancering, levering of verrekening. Binnen NEDRA wordt deze rol primair gepositioneerd als specialisatie van Gegevensproducent. Meerdere NEDRA-informatierollen: Ja. Aanvullende NEDRA-info"
+    },
+    {
+      "name": "Balanceringsverantwoordelijke voor elektriciteit",
+      "type": "ArchiMate_BusinessRole",
+      "note": "Balanceringsverantwoordelijke voor elektriciteit is een marktrol die informatie gebruikt en/of produceert voor marktprocessen, contracten, allocatie, balancering, levering of verrekening. Binnen NEDRA wordt deze rol primair gepositioneerd als specialisatie van Gegevensproducent. Meerdere NEDRA-informatierollen: Ja. Aan"
+    },
+    {
+      "name": "Balanceringsverantwoordelijke voor gas",
+      "type": "ArchiMate_BusinessRole",
+      "note": "Balanceringsverantwoordelijke voor gas is een marktrol die informatie gebruikt en/of produceert voor marktprocessen, contracten, allocatie, balancering, levering of verrekening. Binnen NEDRA wordt deze rol primair gepositioneerd als specialisatie van Gegevensproducent. Meerdere NEDRA-informatierollen: Ja. Aanvullende N"
+    },
+    {
+      "name": "Beheerder van een gesloten systeem",
+      "type": "ArchiMate_BusinessRole",
+      "note": "Beheerder van een gesloten systeem is een sectorrol die objectinformatie over netten, systemen, aansluitingen, capaciteit, congestie, assets of operationele toestand kan beheren of leveren. Binnen NEDRA wordt deze rol primair gepositioneerd als specialisatie van Bronhouder / gegevenseigenaar, omdat deze partij vaak bro"
+    },
+    {
+      "name": "Bronhouder (gegevenseigenaar)",
+      "type": "ArchiMate_BusinessRole",
+      "note": "Is verantwoordelijk voor de inhoudelijke juistheid, herkomst, beschikbaarheid en toegangscondities van gegevens over een bepaald informatieobject of gegevensdomein. Positionering binnen NEDRA: Informatierol. Deze rol is een generieke informatierol en geen vervanging van een formele sectorrol. Een sectorrol, zoals netbe"
+    },
+    {
+      "name": "Buitenlandse transmissiesysteembeheerder",
+      "type": "ArchiMate_BusinessRole",
+      "note": "Buitenlandse transmissiesysteembeheerder is een sectorrol die objectinformatie over netten, systemen, aansluitingen, capaciteit, congestie, assets of operationele toestand kan beheren of leveren. Binnen NEDRA wordt deze rol primair gepositioneerd als specialisatie van Bronhouder / gegevenseigenaar, omdat deze partij va"
+    },
+    {
+      "name": "Contexten",
+      "type": "Package",
+      "note": "Overkoepelende bedrijfsrol-groep voor informatierolcontexten binnen NEDRA. De groep ordent per referentieketen welke generieke informatierollen en specifieke stelselrollen relevant zijn voor informatieverantwoordelijkheden. De oorsprong: NEDRA-ketencontexten, afgeleid van de referentieketens, informatiecontexten en gen"
+    },
+    {
+      "name": "Data service consumer",
+      "type": "ArchiMate_BusinessRole",
+      "note": "Data service consumer is een rol in het datadeel- of marktmechanisme die gegevens vindbaar, toegankelijk, uitwisselbaar of toepasbaar maakt. Binnen NEDRA wordt deze rol primair gepositioneerd als specialisatie van Gegevensafnemer. Bron: Inventarisatie data governance en data delen in het energiedomein, pagina 53. Toepa"
+    },
+    {
+      "name": "Data service provider",
+      "type": "ArchiMate_BusinessRole",
+      "note": "Data service provider is een rol in het datadeel- of marktmechanisme die gegevens vindbaar, toegankelijk, uitwisselbaar of toepasbaar maakt. Binnen NEDRA wordt deze rol primair gepositioneerd als specialisatie van Gegevensaanbieder. Meerdere NEDRA-informatierollen: Ja. Aanvullende NEDRA-informatierollen: Gegevensbemidd"
+    },
+    {
+      "name": "Data steward",
+      "type": "ArchiMate_BusinessRole",
+      "note": "Data steward is een datagovernance-rol die verantwoordelijkheid draagt voor gegevens, kwaliteit, betekenis, beheer of toepassing binnen een domein. Binnen NEDRA wordt deze rol primair gepositioneerd als specialisatie van Gegevensbeheerder / datasteward. Meerdere NEDRA-informatierollen: Ja. Aanvullende NEDRA-informatier"
+    },
+    {
+      "name": "Data-eigenaar",
+      "type": "ArchiMate_BusinessRole",
+      "note": "Data-eigenaar is een datagovernance-rol die verantwoordelijkheid draagt voor gegevens, kwaliteit, betekenis, beheer of toepassing binnen een domein. Binnen NEDRA wordt deze rol primair gepositioneerd als specialisatie van Bronhouder / gegevenseigenaar. Meerdere NEDRA-informatierollen: Ja. Aanvullende NEDRA-informatiero"
+    },
+    {
+      "name": "Datacatalogusbeheerder",
+      "type": "ArchiMate_BusinessRole",
+      "note": "Datacatalogusbeheerder is een rol in het datadeel- of marktmechanisme die gegevens vindbaar, toegankelijk, uitwisselbaar of toepasbaar maakt. Binnen NEDRA wordt deze rol primair gepositioneerd als specialisatie van Metadatabeheerder. Meerdere NEDRA-informatierollen: Ja. Aanvullende NEDRA-informatierollen: Gegevensbemid"
+    },
+    {
+      "name": "Dataruimtebeheerder",
+      "type": "ArchiMate_BusinessRole",
+      "note": "Dataruimtebeheerder is een rol in het datadeel- of marktmechanisme die gegevens vindbaar, toegankelijk, uitwisselbaar of toepasbaar maakt. Binnen NEDRA wordt deze rol primair gepositioneerd als specialisatie van Gegevensbemiddelaar. Meerdere NEDRA-informatierollen: Ja. Aanvullende NEDRA-informatierollen: Gegevensregiss"
+    },
+    {
+      "name": "Dienstaanbieder / Prijsvergelijker",
+      "type": "ArchiMate_BusinessRole",
+      "note": "Dienstaanbieder / Prijsvergelijker is een sectorrol uit het energiedomein of uit het bredere datadeel-ecosysteem. Binnen NEDRA wordt deze rol primair gepositioneerd als specialisatie van Gegevensafnemer, zodat duidelijk wordt welke generieke informatierol deze partij in ketensamenwerking kan vervullen. Bron: Inventaris"
+    }
+  ]
+}

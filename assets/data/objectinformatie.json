@@ -1,0 +1,165 @@
+{
+  "package": "Objectinformatie",
+  "diagrams": [
+    {
+      "Name": "Collectievormen",
+      "Notes": ""
+    },
+    {
+      "Name": "Informatie over aansluiting, gebruik en uitwisseling",
+      "Notes": ""
+    },
+    {
+      "Name": "Informatie over datadeling en betekenis",
+      "Notes": ""
+    },
+    {
+      "Name": "Informatie over energiepotentieel en realisatie",
+      "Notes": ""
+    },
+    {
+      "Name": "Informatie over systeemsturing en flexibiliteit",
+      "Notes": ""
+    },
+    {
+      "Name": "Informatiegroepen",
+      "Notes": "Dit zijn de vier informatiegroepen waarmee NEDRA bedrijfsobjecten ordent rond de referentieketens.\r\n\r\nDe groepen beschrijven welke informatie nodig is over:\r\n&nbsp;\r\n<ol>\r\n\t<li>Energiepotentieel en realisatie — bronnen, assets, installaties, gebieden en realisatie.</li>\r\n\t<li>Aansluiting, gebruik en uitwisseling — aansluitingen, rollen, contracten, levering, gebruik en allocatie.</li>\r\n\t<li>Systeemsturing en flexibiliteit — capaciteit, congestie, balans, flexibiliteit en operationele inzet.</li>\r\n\t<li>Datadeling en betekenis — datasets, registers, metadata, toegang, semantiek, kwaliteit en governance.</li>\r\n</ol>\r\n\r\nSamen vormen deze groepen de objectgerichte informatiecontext waarmee NEDRA referentieketens, capabilities, rollen en afspraken aan herkenbare bedrijfsobjecten koppelt."
+    },
+    {
+      "Name": "Informatiegroepen en clusters",
+      "Notes": "Hier zijn de vier NEDRA-informatiegroepen verder uitgewerkt in herkenbare clusters van bedrijfsobjecten.\r\n&nbsp;\r\n<ul>\r\n\t<li>De eerste groep, informatie over energiepotentieel en realisatie, bevat objecten rond context, beleid, energiebronnen, energiedragers, fysieke assets, ontwerp en uitvoering.</li>\r\n\t<li>De tweede groep, informatie over aansluiting, gebruik en uitwisseling, ordent objecten rond klanten, partijen, rollen, contracten, rechten, afspraken, aansluitingen en allocatie.</li>\r\n\t<li>De derde groep, informatie over systeemsturing en flexibiliteit, bundelt objecten rond transport, capaciteit, netkwaliteit, markt, handel en flexibiliteit.</li>\r\n\t<li>De vierde groep, informatie over datadeling en betekenis, bevat objecten rond meting, metadata, datadeling, catalogi en governance.</li>\r\n</ul>\r\n\r\nSamen vormen deze groepen en clusters een objectgerichte informatiecontext voor NEDRA: ze maken zichtbaar over welke re&#235;le objecten informatie nodig is om referentieketens, ketenstadia, capabilities, rollen en afspraken met elkaar te verbinden."
+    }
+  ],
+  "counts": [
+    {
+      "type": "ArchiMate_BusinessObject",
+      "count": 286
+    },
+    {
+      "type": "Text",
+      "count": 5
+    }
+  ],
+  "objects": [
+    {
+      "name": "Aangeslotene",
+      "type": "ArchiMate_BusinessObject",
+      "note": "Informatie over Aangeslotene Degene die de beschikking heeft over een aansluiting en daarmee bron is voor klant-, contract-, aansluit- en toestemmingsinformatie. Oorsprong Afgeleid uit Energiewet BWBR0050714, ge&#239;ntegreerd informatiemodel, NEDRA objectgerichte datalaag, datagovernance-inventarisatie en leidraad Dat"
+    },
+    {
+      "name": "Aansluitcapaciteit",
+      "type": "ArchiMate_BusinessObject",
+      "note": "Informatie over Aansluitcapaciteit Capaciteit of doorlaatwaarde die aan een aansluiting is toegekend, aangevraagd of gecontracteerd. Oorsprong Afgeleid uit Energiewet BWBR0050714, ge&#239;ntegreerd informatiemodel, NEDRA objectgerichte datalaag, datagovernance-inventarisatie en leidraad Data voor Energie-Arrangementen."
+    },
+    {
+      "name": "Aansluitcategorie",
+      "type": "ArchiMate_BusinessObject",
+      "note": "Informatie over Aansluitcategorie Classificatie van een aansluiting voor processturing, tarieven, meetregime of marktprocessen. Oorsprong Afgeleid uit Energiewet BWBR0050714, ge&#239;ntegreerd informatiemodel, NEDRA objectgerichte datalaag, datagovernance-inventarisatie en leidraad Data voor Energie-Arrangementen. Rela"
+    },
+    {
+      "name": "Aansluiting",
+      "type": "ArchiMate_BusinessObject",
+      "note": "Informatie over Aansluiting Fysiek en administratief punt waarmee een installatie, onroerende zaak of systeem met een transmissie- of distributiesysteem is verbonden. Oorsprong Afgeleid uit Energiewet BWBR0050714, ge&#239;ntegreerd informatiemodel, NEDRA objectgerichte datalaag, datagovernance-inventarisatie en leidraa"
+    },
+    {
+      "name": "Aansluiting en allocatie",
+      "type": "ArchiMate_BusinessObject",
+      "note": "Informatie over Aansluiting en allocatie Administratieve en fysieke aanknopingspunten waarop invoeding, onttrekking, transportcapaciteit, levering, meting en verrekening worden gekoppeld. Oorsprong NEDRA clustering op basis van referentieketens, Energiewet, NBility-bedrijfsobjecten en het ge&#239;ntegreerd informatiemo"
+    },
+    {
+      "name": "Aansluitlocatie",
+      "type": "ArchiMate_BusinessObject",
+      "note": "Informatie over Aansluitlocatie Geografische en administratieve locatie waarop een aansluiting of installatie is gepositioneerd. Oorsprong Afgeleid uit Energiewet BWBR0050714, ge&#239;ntegreerd informatiemodel, NEDRA objectgerichte datalaag, datagovernance-inventarisatie en leidraad Data voor Energie-Arrangementen. Rel"
+    },
+    {
+      "name": "Aansluitovereenkomst",
+      "type": "ArchiMate_BusinessObject",
+      "note": "Informatie over Aansluitovereenkomst Overeenkomst over het realiseren, wijzigen of beschikbaar houden van een aansluiting en bijbehorende voorwaarden. Oorsprong Afgeleid uit Energiewet BWBR0050714, ge&#239;ntegreerd informatiemodel, NEDRA objectgerichte datalaag, datagovernance-inventarisatie en leidraad Data voor Ener"
+    },
+    {
+      "name": "Actieve afnemer",
+      "type": "ArchiMate_BusinessObject",
+      "note": "Informatie over Actieve afnemer Eindafnemer of groep eindafnemers die elektriciteit verbruikt, opslaat, verkoopt, deelt of flexibiliteitsdiensten gebruikt. Oorsprong Afgeleid uit Energiewet BWBR0050714, ge&#239;ntegreerd informatiemodel, NEDRA objectgerichte datalaag, datagovernance-inventarisatie en leidraad Data voor"
+    },
+    {
+      "name": "Additioneel allocatiepunt",
+      "type": "ArchiMate_BusinessObject",
+      "note": "Informatie over Additioneel allocatiepunt Extra allocatiepunt waarmee specifieke invoeding, onttrekking of deelgebruik apart kan worden toegerekend. Oorsprong Afgeleid uit Energiewet BWBR0050714, ge&#239;ntegreerd informatiemodel, NEDRA objectgerichte datalaag, datagovernance-inventarisatie en leidraad Data voor Energi"
+    },
+    {
+      "name": "Administratieve collectie",
+      "type": "ArchiMate_BusinessObject",
+      "note": "Een administratieve collectie groepeert objecten op basis van een administratief kenmerk of registratie, zoals aansluitingen van &#233;&#233;n klant, objecten onder &#233;&#233;n contract, objecten binnen &#233;&#233;n organisatie, EAN-codes in &#233;&#233;n portfolio of meetpunten onder &#233;&#233;n machtiging. De co"
+    },
+    {
+      "name": "Administratieve status aansluiting",
+      "type": "ArchiMate_BusinessObject",
+      "note": "Informatie over Administratieve status aansluiting Status die aangeeft of een aansluiting administratief actief, inactief, in wijziging of be&#235;indigd is. Oorsprong Afgeleid uit Energiewet BWBR0050714, ge&#239;ntegreerd informatiemodel, NEDRA objectgerichte datalaag, datagovernance-inventarisatie en leidraad Data vo"
+    },
+    {
+      "name": "Adres",
+      "type": "ArchiMate_BusinessObject",
+      "note": "Informatie over Adres Locatie-identificatie voor klant, aansluiting, gebouw, correspondentie of uitvoering. Oorsprong Afgeleid uit Energiewet BWBR0050714, ge&#239;ntegreerd informatiemodel, NEDRA objectgerichte datalaag, datagovernance-inventarisatie en leidraad Data voor Energie-Arrangementen. Relatie met referentieke"
+    },
+    {
+      "name": "Afname",
+      "type": "ArchiMate_BusinessObject",
+      "note": "Informatie over Afname Afgenomen energievolume voor levering, allocatie of facturatie. Oorsprong Afgeleid uit Energiewet BWBR0050714, ge&#239;ntegreerd informatiemodel, NEDRA objectgerichte datalaag, datagovernance-inventarisatie en leidraad Data voor Energie-Arrangementen. Relatie met referentieketen en stadium Energi"
+    },
+    {
+      "name": "Afregelvolume",
+      "type": "ArchiMate_BusinessObject",
+      "note": "Informatie over Afregelvolume Hoeveelheid vermogen of energie die omlaag kan of is geregeld. Oorsprong Afgeleid uit Energiewet BWBR0050714, ge&#239;ntegreerd informatiemodel, NEDRA objectgerichte datalaag, datagovernance-inventarisatie en leidraad Data voor Energie-Arrangementen. Relatie met referentieketen en stadium "
+    },
+    {
+      "name": "Afsprakenstelsel",
+      "type": "ArchiMate_BusinessObject",
+      "note": "Informatie over Afsprakenstelsel Gezamenlijke set zakelijke, juridische, operationele, functionele en technische afspraken voor betrouwbare datadeling. Oorsprong Afgeleid uit Energiewet BWBR0050714, ge&#239;ntegreerd informatiemodel, NEDRA objectgerichte datalaag, datagovernance-inventarisatie en leidraad Data voor Ene"
+    },
+    {
+      "name": "Aggregatieovereenkomst",
+      "type": "ArchiMate_BusinessObject",
+      "note": "Informatie over Aggregatieovereenkomst Overeenkomst voor vraagrespons, teruglevering, peer-to-peer-handel of andere vormen van aggregeren. Oorsprong Afgeleid uit Energiewet BWBR0050714, ge&#239;ntegreerd informatiemodel, NEDRA objectgerichte datalaag, datagovernance-inventarisatie en leidraad Data voor Energie-Arrangem"
+    },
+    {
+      "name": "Aggregator",
+      "type": "ArchiMate_BusinessObject",
+      "note": "Informatie over Aggregator Partij die vraagrespons of ingevoede elektriciteit van actieve afnemers combineert voor wederverkoop of flexibiliteitsdiensten. Oorsprong Afgeleid uit Energiewet BWBR0050714, ge&#239;ntegreerd informatiemodel, NEDRA objectgerichte datalaag, datagovernance-inventarisatie en leidraad Data voor "
+    },
+    {
+      "name": "Allocatie",
+      "type": "ArchiMate_BusinessObject",
+      "note": "Informatie over Allocatie Toerekening van gemeten of berekende volumes aan marktrollen, contracten, allocatiepunten of profielen. Oorsprong Afgeleid uit Energiewet BWBR0050714, ge&#239;ntegreerd informatiemodel, NEDRA objectgerichte datalaag, datagovernance-inventarisatie en leidraad Data voor Energie-Arrangementen. Re"
+    },
+    {
+      "name": "Allocatiegroep",
+      "type": "ArchiMate_BusinessObject",
+      "note": "Informatie over Allocatiegroep Groepering van allocatiepunten of volumes voor allocatie, profielering of verrekening. Oorsprong Afgeleid uit Energiewet BWBR0050714, ge&#239;ntegreerd informatiemodel, NEDRA objectgerichte datalaag, datagovernance-inventarisatie en leidraad Data voor Energie-Arrangementen. Relatie met re"
+    },
+    {
+      "name": "Allocatiemethode",
+      "type": "ArchiMate_BusinessObject",
+      "note": "Informatie over Allocatiemethode Methode waarmee volumes worden toegerekend in marktprocessen. Oorsprong Afgeleid uit Energiewet BWBR0050714, ge&#239;ntegreerd informatiemodel, NEDRA objectgerichte datalaag, datagovernance-inventarisatie en leidraad Data voor Energie-Arrangementen. Relatie met referentieketen en stadiu"
+    },
+    {
+      "name": "Allocatiepunt",
+      "type": "ArchiMate_BusinessObject",
+      "note": "Informatie over Allocatiepunt Administratief punt waar invoeding, onttrekking of verbruik wordt toegerekend aan een marktdeelnemer. Oorsprong Afgeleid uit Energiewet BWBR0050714, ge&#239;ntegreerd informatiemodel, NEDRA objectgerichte datalaag, datagovernance-inventarisatie en leidraad Data voor Energie-Arrangementen. "
+    },
+    {
+      "name": "Allocatievolume",
+      "type": "ArchiMate_BusinessObject",
+      "note": "Informatie over Allocatievolume Volume dat aan een allocatiegroep, marktpartij of periode is toegewezen. Oorsprong Afgeleid uit Energiewet BWBR0050714, ge&#239;ntegreerd informatiemodel, NEDRA objectgerichte datalaag, datagovernance-inventarisatie en leidraad Data voor Energie-Arrangementen. Relatie met referentieketen"
+    },
+    {
+      "name": "API",
+      "type": "ArchiMate_BusinessObject",
+      "note": "Informatie over API Gestandaardiseerde interface waarmee systemen data of functionaliteit gecontroleerd kunnen uitwisselen. Oorsprong Afgeleid uit Energiewet BWBR0050714, ge&#239;ntegreerd informatiemodel, NEDRA objectgerichte datalaag, datagovernance-inventarisatie en leidraad Data voor Energie-Arrangementen. Relatie "
+    },
+    {
+      "name": "Asset- en installatiecollectie",
+      "type": "ArchiMate_BusinessObject",
+      "note": "Een asset- en installatiecollectie groepeert fysieke assets en installaties die relevant zijn voor opwek, verbruik, opslag, conversie, transport of sturing. Voorbeelden zijn batterijen, laadpleinen, PV-installaties, warmtepompen, transformatoren, meters, regelbare assets en lokale meetinfrastructuur. Deze collectievorm"
+    }
+  ]
+}

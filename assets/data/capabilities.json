@@ -1,0 +1,157 @@
+{
+  "package": "Capabilities",
+  "diagrams": [
+    {
+      "Name": "Capability clusters",
+      "Notes": "Dit zijn de capabilityclusters die NEDRA gebruikt om te ordenen wat het energiestelsel moet kunnen. Waar de referentieketens de volgorde en samenhang van waardecreatie laten zien, beschrijven deze clusters de herbruikbare vermogens (capabilities) die nodig zijn om die ketens te laten functioneren.\r\n\r\nDe clusters zijn:\r\n\r\n<b>Markt, levering en actieve afnemers</b>\r\nCapabilities rond marktdeelname, levering, actieve afnemers, energiedelen en flexibiliteitsproposities.\r\n\r\n<b>Meten, alloceren en garanties</b>\r\nCapabilities rond meetprocessen, allocatie, verrekening, garanties van oorsprong en verantwoordingsinformatie.\r\n\r\n<b>Systeembeheer, infrastructuur en aansluitingen</b>\r\nCapabilities rond netbeheer, aansluiting, transport, infrastructuur, netkwaliteit en systeemtoestand.\r\n\r\n<b>Bijzondere systemen en infrastructuren</b>\r\nCapabilities rond energiehubs, gesloten distributiesystemen, directe lijnen, opslag, lokale systemen en andere specifieke configuraties.\r\n\r\n<b>Gegevens, registers en gegevensuitwisseling</b>\r\nCapabilities rond registers, identificatie, datadeling, informatie-uitwisseling, semantiek, catalogi en toegang.\r\n\r\n<b>Tarieven, voorwaarden en regulering</b>\r\nCapabilities rond tarieven, voorwaarden, rechten, contracten, regulering en juridische kaders.\r\n\r\n<b>Toezicht, handhaving, beleid en governance</b>\r\nOverkoepelende capabilities voor toezicht, naleving, beleidsvorming, stelselgovernance, beveiliging en verantwoording.\r\n\r\nIn relatie tot de referentieketens vormen deze capabilities de functionele ondersteuning per ketenstadium. Bijvoorbeeld: bij Aansluiten en toegang verzorgen zijn capabilities uit “Systeembeheer, infrastructuur en aansluitingen” nodig; bij Meten en verrekenen vooral “Meten, alloceren en garanties”; bij Gegevens ontsluiten en verstrekken vooral “Gegevens, registers en gegevensuitwisseling”.\r\n\r\nIn relatie tot de objectinformatie geven de capabilityclusters aan welke informatieobjecten relevant zijn en waarom. \r\n<ul>\r\n\t<li>Een capability rond aansluiting werkt bijvoorbeeld met objecten zoals Aansluiting, Allocatiepunt, Meetpunt en Aangeslotene.</li>\r\n\t<li>Een capability rond flexibiliteit werkt met objecten zoals Flexibiliteitsaanbod, Transportcapaciteit, Congestiegebied en Dispatch-instructie.</li>\r\n\t<li>Een capability rond gegevensuitwisseling werkt met objecten zoals Dataset, Databron, Toestemming, Metadata en Gegevenscatalogus.</li>\r\n</ul>\r\n\r\nSamengevat beschrijven referentieketens wanneer iets nodig is, capabilityclusters beschrijven wat er moet kunnen, en objectinformatie beschrijft waarover informatie wordt vastgelegd, gedeeld en bestuurd."
+    },
+    {
+      "Name": "Capability clusters deel I",
+      "Notes": ""
+    },
+    {
+      "Name": "Capability clusters deel II",
+      "Notes": ""
+    },
+    {
+      "Name": "Capabilitycontexten",
+      "Notes": "Dit overzicht laat zien hoe capabilityclusters worden gepositioneerd binnen de capabilitycontexten van de NEDRA-referentieketens. De capabilitycontexten geven per referentieketen aan welke vermogens primair nodig zijn om ketensamenwerking mogelijk te maken, te ondersteunen, te besturen en te verantwoorden.\r\n&nbsp;\r\n<ul>\r\n\t<li><b>Systeembeheer, infrastructuur en aansluitingen</b> loopt over meerdere capabilitycontexten heen. Dit maakt zichtbaar dat systeembeheer, infrastructuur en aansluitingen niet alleen relevant zijn voor het beschikbaar krijgen van energie, maar ook voor gebruik, transport, uitwisseling en systeemsturing.</li>\r\n\t<li><b>Markt, levering en actieve afnemers</b> is primair gepositioneerd binnen de context van aansluiting, gebruik, levering en uitwisseling. Dit cluster ondersteunt markttoegang, contractering, levering, actieve deelname en interactie tussen marktrollen.</li>\r\n\t<li><b>Meten, alloceren en garanties</b> is ketenoverstijgend gepositioneerd. Meetgegevens, allocatie, garanties en verantwoording zijn relevant voor transport, levering, verrekening, systeemsturing en gegevensuitwisseling.</li>\r\n\t<li><b>Bijzondere systemen en infrastructuren</b> is vooral verbonden met systeemsturing, flexibiliteit en inpassing. Dit cluster past bij energiehubs, opslag, flexibiliteitsvoorzieningen, lokale energiesystemen en andere voorzieningen die nodig zijn om het energiesysteem flexibel en toekomstvast in te passen.</li>\r\n\t<li><b>Gegevens, registers en gegevensuitwisseling</b> is nu expliciet binnen de vierde capabilitycontext geplaatst. Daarmee wordt zichtbaar dat de informatieketen eigen capabilities nodig heeft voor gegevensbeheer, registers, identificatie, toegang, gegevensdeling, interoperabiliteit en verantwoording. Tegelijkertijd ondersteunt deze capabilitycontext de andere ketens, omdat zij de informatiebasis levert voor samenwerking, sturing en uitvoering.</li>\r\n\t<li><b>Toezicht, handhaving, beleid en governance </b>en <b>Tarieven, voorwaarden en regulering</b> zijn overkoepelend gepositioneerd. Zij vormen randvoorwaarden voor meerdere referentieketens en ondersteunen stelselgovernance, naleving, regulering en verantwoording.</li>\r\n</ul>"
+    }
+  ],
+  "counts": [
+    {
+      "type": "ArchiMate_Capability",
+      "count": 155
+    },
+    {
+      "type": "Text",
+      "count": 3
+    },
+    {
+      "type": "Package",
+      "count": 2
+    }
+  ],
+  "objects": [
+    {
+      "name": "Aansluitgebieden bepalen",
+      "type": "ArchiMate_Capability",
+      "note": "Vermogen om aansluitgebieden bepalen als herbruikbaar onderdeel van ketensamenwerking in het energiedomein te realiseren en te besturen. De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterl"
+    },
+    {
+      "name": "Aansluiting afsluiten of verwijderen",
+      "type": "ArchiMate_Capability",
+      "note": "Vermogen om aansluiting afsluiten of verwijderen als herbruikbaar onderdeel van ketensamenwerking in het energiedomein te realiseren en te besturen. De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet"
+    },
+    {
+      "name": "Aansluiting beheren en onderhouden",
+      "type": "ArchiMate_Capability",
+      "note": "Vermogen om aansluiting beheren en onderhouden op een beheerste, traceerbare en voor de keten bruikbare manier in te richten, bij te houden en te verantwoorden. De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel verm"
+    },
+    {
+      "name": "Aansluiting in werking stellen",
+      "type": "ArchiMate_Capability",
+      "note": "Vermogen om aansluiting in werking stellen als herbruikbaar onderdeel van ketensamenwerking in het energiedomein te realiseren en te besturen. De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als l"
+    },
+    {
+      "name": "Aggregatie organiseren",
+      "type": "ArchiMate_Capability",
+      "note": "Vermogen om aggregatie organiseren door verantwoordelijkheden, procesafspraken en informatie-uitwisseling samenhangend te co&#246;rdineren. De oorsprong: Afgeleid uit Appendix A — Markt, levering en actieve afnemers van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke art"
+    },
+    {
+      "name": "Algemene voorwaarden beheren",
+      "type": "ArchiMate_Capability",
+      "note": "Vermogen om algemene voorwaarden beheren op een beheerste, traceerbare en voor de keten bruikbare manier in te richten, bij te houden en te verantwoorden. De oorsprong: Afgeleid uit Appendix E — Tarieven, voorwaarden en regulering van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als "
+    },
+    {
+      "name": "Allocatiepunten beheren",
+      "type": "ArchiMate_Capability",
+      "note": "Vermogen om allocatiepunten beheren op een beheerste, traceerbare en voor de keten bruikbare manier in te richten, bij te houden en te verantwoorden. De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en nie"
+    },
+    {
+      "name": "Balanceren elektriciteit",
+      "type": "ArchiMate_Capability",
+      "note": "Vermogen om balanceren elektriciteit als herbruikbaar onderdeel van ketensamenwerking in het energiedomein te realiseren en te besturen. De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterl"
+    },
+    {
+      "name": "Balanceren gas",
+      "type": "ArchiMate_Capability",
+      "note": "Vermogen om balanceren gas als herbruikbaar onderdeel van ketensamenwerking in het energiedomein te realiseren en te besturen. De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artik"
+    },
+    {
+      "name": "Beschermingsmaatregelen energiemarkt nemen",
+      "type": "ArchiMate_Capability",
+      "note": "Vermogen om beschermingsmaatregelen energiemarkt nemen als herbruikbaar onderdeel van ketensamenwerking in het energiedomein te realiseren en te besturen. De oorsprong: Afgeleid uit Appendix G — Toezicht, handhaving, beleid en governance van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en ni"
+    },
+    {
+      "name": "Bijzondere systemen en infrastructuren",
+      "type": "ArchiMate_Capability",
+      "note": "Capability-groep voor Bijzondere systemen en infrastructuren. De oorsprong: Appendix D — Bijzondere systemen en infrastructuren uit de Energiewet-capability-uitwerking. Relatie met referentieketen en een specifiek stadium (indien van toepassing): Energie beschikbaar krijgen / Energiesysteem sturen en inpassen — Bron / "
+    },
+    {
+      "name": "Capabilities voor aansluiting, gebruik, levering en uitwisseling",
+      "type": "ArchiMate_Capability",
+      "note": "Duidt capabilities die nodig zijn voor markttoegang, contractering, aansluiting, transport, levering, gebruik, meting, verrekening en wijziging of be&#235;indiging. De oorsprong: Afgeleid uit de NEDRA-referentieketen Energie transporteren, gebruiken en uitwisselen en de bijbehorende capabilityclusters uit de capability"
+    },
+    {
+      "name": "Capabilities voor energiepotentieel, infrastructuur en realisatie",
+      "type": "ArchiMate_Capability",
+      "note": "Duidt capabilities die nodig zijn om energiebronnen, infrastructuur, aansluitingen, beschikbaarheid en realisatie in de keten te verkennen, kwalificeren, realiseren en borgen. De oorsprong: Afgeleid uit de NEDRA-referentieketen Energie beschikbaar krijgen en de bijbehorende capabilityclusters uit de capabilitycatalogus"
+    },
+    {
+      "name": "Capabilities voor gegevens, registers en gegevensuitwisseling",
+      "type": "ArchiMate_Capability",
+      "note": "Duidt capabilities die nodig zijn voor gegevensbehoefte, registratie, identiteit, dataverzameling, validatie, ontsluiting, toegang, beveiliging, verstrekking en verantwoording. De oorsprong: Afgeleid uit de NEDRA-referentieketen Informatie beschikbaar krijgen en delen en de bijbehorende capabilityclusters uit de capabi"
+    },
+    {
+      "name": "Capabilities voor systeemsturing, flexibiliteit en inpassing",
+      "type": "ArchiMate_Capability",
+      "note": "Duidt capabilities die nodig zijn om systeemtoestand te bepalen, flexibiliteit te organiseren, balans en congestie te beheersen, structureel in te passen en operationeel te herstellen. De oorsprong: Afgeleid uit de NEDRA-referentieketen Energiesysteem sturen en inpassen en de bijbehorende capabilityclusters uit de capa"
+    },
+    {
+      "name": "Capaciteit en kwaliteit bewaken",
+      "type": "ArchiMate_Capability",
+      "note": "Vermogen om capaciteit en kwaliteit bewaken als herbruikbaar onderdeel van ketensamenwerking in het energiedomein te realiseren en te besturen. De oorsprong: Afgeleid uit Appendix G — Toezicht, handhaving, beleid en governance van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als lett"
+    },
+    {
+      "name": "Clusters",
+      "type": "Package",
+      "note": ""
+    },
+    {
+      "name": "Communicatiefunctionaliteit beheren",
+      "type": "ArchiMate_Capability",
+      "note": "Vermogen om communicatiefunctionaliteit beheren op een beheerste, traceerbare en voor de keten bruikbare manier in te richten, bij te houden en te verantwoorden. De oorsprong: Afgeleid uit Appendix B — Meten, alloceren en garanties van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als"
+    },
+    {
+      "name": "Congestie voorkomen en oplossen",
+      "type": "ArchiMate_Capability",
+      "note": "Vermogen om congestie voorkomen en oplossen als herbruikbaar onderdeel van ketensamenwerking in het energiedomein te realiseren en te besturen. De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als "
+    },
+    {
+      "name": "Congestiebeheersdiensten inkopen",
+      "type": "ArchiMate_Capability",
+      "note": "Vermogen om congestiebeheersdiensten inkopen als herbruikbaar onderdeel van ketensamenwerking in het energiedomein te realiseren en te besturen. De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als"
+    },
+    {
+      "name": "Consumenten- en micro-ondernemersbescherming toepassen",
+      "type": "ArchiMate_Capability",
+      "note": "Vermogen om consumenten- en micro-ondernemersbescherming toepassen als herbruikbaar onderdeel van ketensamenwerking in het energiedomein te realiseren en te besturen. De oorsprong: Afgeleid uit Appendix A — Markt, levering en actieve afnemers van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen "
+    },
+    {
+      "name": "Contexten",
+      "type": "Package",
+      "note": ""
+    },
+    {
+      "name": "Decentrale overheden betrekken",
+      "type": "ArchiMate_Capability",
+      "note": "Vermogen om decentrale overheden betrekken als herbruikbaar onderdeel van ketensamenwerking in het energiedomein te realiseren en te besturen. De oorsprong: Afgeleid uit Appendix G — Toezicht, handhaving, beleid en governance van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als lette"
+    },
+    {
+      "name": "Delen van systeem verplaatsen of verkabelen",
+      "type": "ArchiMate_Capability",
+      "note": "Vermogen om delen van systeem verplaatsen of verkabelen als herbruikbaar onderdeel van ketensamenwerking in het energiedomein te realiseren en te besturen. De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen "
+    }
+  ]
+}

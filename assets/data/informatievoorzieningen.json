@@ -1,0 +1,204 @@
+{
+  "package": "Informatievoorzieningen",
+  "diagrams": [
+    {
+      "id": 195,
+      "name": "Informatievoorzieningen",
+      "notes": "Informatiesystemen zijn de herkenbare informatievoorziening die een ketenproces of informatiebehoefte ondersteunt. Denk aan voorzieningen voor registratie, gegevensbeheer, uitwisseling, analyse, toegang, toestemming of verantwoording.\n\nApplicatiecomponenten zijn de softwarematige onderdelen waaruit zo’n informatiesysteem kan bestaan. Zij leveren concrete functionaliteit, zoals opslag, validatie, ontsluiting, autorisatie, logging, berichtenverwerking of presentatie.\n\nDe relatie “kan voorkomen in” geeft aan dat applicatiecomponenten kunnen worden toegepast binnen één of meerdere informatiesystemen. De relatie is bewust niet exclusief: een component kan herbruikbaar zijn en in verschillende informatiesystemen terugkomen."
+    },
+    {
+      "id": 198,
+      "name": "Informatiestystemen",
+      "notes": ""
+    },
+    {
+      "id": 199,
+      "name": "Applicatiecomponenten",
+      "notes": ""
+    }
+  ],
+  "objects": [
+    {
+      "id": 6878,
+      "name": "Beheersysteem voor gedistribueerde energiebronnen (DERMS)",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_ApplicationCollaboration",
+      "note": "Beschrijving\n\nInformatiesysteem voor het beheren, coördineren en optimaliseren van gedistribueerde energiebronnen, zoals zonnepanelen, batterijen, laadpunten, warmtepompen en andere flexibele assets.\n\nRelatie met componenten en informatiesystemen\n\nGebruikt componenten voor DER-coördinatie, energiestroombeheer, opslagcoördinatie, prognose, optimalisatie, monitoring en integratie met markt-, net- en sturingssystemen.\n\nRelatie met onderliggende besturingslaag\n\nOntvangt operationele informatie uit de besturingslaag over beschikbaarheid, status, metingen en beperkingen. Levert besturingsinformatie terug, zoals dispatch, activatieverzoeken, setpoints of optimalisatiekaders.\n\nOorsprong en positionering\n\nAfgeleid uit de eerdere grondlaag en gepositioneerd als informatievoorziening binnen de NEDRA-voorzieningenlaag. Koppelvlakken en protocollen zijn niet als voorziening opgenomen en kunnen later worden uitgewerkt bij technische afspraken of componenten."
+    },
+    {
+      "id": 6872,
+      "name": "Belastingsprognose- en planningssysteem (LFSS)",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_ApplicationCollaboration",
+      "note": "Beschrijving\n\nInformatiesysteem voor het maken van belastingsprognoses, productieprognoses en planningen voor capaciteit, transport, levering, flexibiliteit of systeeminpassing.\n\nRelatie met componenten en informatiesystemen\n\nCombineert componenten voor prognose en planning, optimalisatie, gegevensanalyse en integratie. Kan invoer leveren aan EMS, DERMS, VPP, marktsystemen of operationele planningssystemen.\n\nRelatie met onderliggende besturingslaag\n\nGebruikt historische en actuele meetwaarden uit de besturingslaag en levert planningen, prognoses en randvoorwaarden als besturingsinformatie aan sturingsvoorzieningen.\n\nOorsprong en positionering\n\nAfgeleid uit de eerdere grondlaag en gepositioneerd als informatievoorziening binnen de NEDRA-voorzieningenlaag. Koppelvlakken en protocollen zijn niet als voorziening opgenomen en kunnen later worden uitgewerkt bij technische afspraken of componenten."
+    },
+    {
+      "id": 6879,
+      "name": "Energiemanagementsysteem (EMS)",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_ApplicationCollaboration",
+      "note": "Beschrijving\n\nInformatiesysteem voor het plannen, bewaken en optimaliseren van energiestromen binnen een organisatie, locatie, installatie, microgrid of energiehub.\n\nRelatie met componenten en informatiesystemen\n\nCombineert componenten voor energiestroombeheer, prognose en planning, monitoring, optimalisatie, opslagcoördinatie en integratie met andere informatie- en sturingssystemen.\n\nRelatie met onderliggende besturingslaag\n\nGebruikt operationele informatie uit de besturingslaag en levert planningen, optimalisaties, setpoints en randvoorwaarden terug aan sturingsvoorzieningen voor fysieke assets en installaties.\n\nOorsprong en positionering\n\nAfgeleid uit de eerdere grondlaag en gepositioneerd als informatievoorziening binnen de NEDRA-voorzieningenlaag. Koppelvlakken en protocollen zijn niet als voorziening opgenomen en kunnen later worden uitgewerkt bij technische afspraken of componenten."
+    },
+    {
+      "id": 6874,
+      "name": "Facturering- en verrekeningssysteem (BSS)",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_ApplicationCollaboration",
+      "note": "Beschrijving\n\nInformatiesysteem voor facturering, verrekening, allocatie, settlement en financiële verantwoording van energiegebruik, levering, transport, flexibiliteit of diensten.\n\nRelatie met componenten en informatiesystemen\n\nMaakt gebruik van componenten voor gegevensverwerking, validatie, rapportage, integratie en eventueel contract- of marktgegevensbeheer. Heeft een sterke relatie met meetdatamanagement, klant- en marktprocessen.\n\nRelatie met onderliggende besturingslaag\n\nOntvangt gevalideerde meet- en gebruiksinformatie die uiteindelijk uit de besturings- en meetlaag afkomstig is. Levert doorgaans geen directe stuurinformatie, maar kan wel financiële of contractuele randvoorwaarden beschikbaar maken voor planning en marktsturing.\n\nOorsprong en positionering\n\nAfgeleid uit de eerdere grondlaag en gepositioneerd als informatievoorziening binnen de NEDRA-voorzieningenlaag. Koppelvlakken en protocollen zijn niet als voorziening opgenomen en kunnen later worden uitgewerkt bij technische afspraken of componenten."
+    },
+    {
+      "id": 6875,
+      "name": "Gebouwbeheersysteem (BMS)",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_ApplicationCollaboration",
+      "note": "Beschrijving\n\nInformatiesysteem voor het beheren en optimaliseren van gebouwgebonden installaties, comfort, energiegebruik, bezetting en lokale flexibiliteit.\n\nRelatie met componenten en informatiesystemen\n\nCombineert componenten voor gebouw- en bezettingssturing, thermische regeling, monitoring, optimalisatie en integratie met EMS, HEMS of flexibiliteitsvoorzieningen.\n\nRelatie met onderliggende besturingslaag\n\nHeeft een directe relatie met de besturingslaag van gebouwinstallaties, zoals HVAC, warmtepompen, laadpunten, sensoren en lokale regelingen. Ontvangt toestand en metingen en levert setpoints, planningen of comfort- en energiekaders terug.\n\nOorsprong en positionering\n\nAfgeleid uit de eerdere grondlaag en gepositioneerd als informatievoorziening binnen de NEDRA-voorzieningenlaag. Koppelvlakken en protocollen zijn niet als voorziening opgenomen en kunnen later worden uitgewerkt bij technische afspraken of componenten."
+    },
+    {
+      "id": 6927,
+      "name": "Informatiesystemen",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_ApplicationCollaboration",
+      "note": "Beschrijving\n\nCluster voor applicaties en applicatiesamenwerkingen die informatie verzamelen, beheren, analyseren, ontsluiten of delen voor ketensamenwerking in het energiedomein.\n\nRelatie met componenten en informatiesystemen\n\nInformatiesystemen gebruiken applicatiecomponenten voor functies zoals prognose, monitoring, optimalisatie, integratie en gegevensbeheer. Zij kunnen meerdere componenten combineren tot een samenhangende voorziening voor registratie, besluitvorming, uitwisseling of verantwoording.\n\nRelatie met onderliggende besturingslaag\n\nInformatiesystemen ontvangen operationele informatie uit de besturingslaag, zoals meetwaarden, status, gebeurtenissen en storingen. Omgekeerd leveren zij besturingsinformatie terug, zoals planningen, prognoses, marktuitkomsten, contractgegevens en beleidskaders.\n\nOorsprong en positionering\n\nAfgeleid uit de eerdere grondlaag en gepositioneerd als informatievoorziening binnen de NEDRA-voorzieningenlaag. Koppelvlakken en protocollen zijn niet als voorziening opgenomen en kunnen later worden uitgewerkt bij technische afspraken of componenten."
+    },
+    {
+      "id": 6877,
+      "name": "Meetdatamanagementsysteem (MDMS)",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_ApplicationCollaboration",
+      "note": "Beschrijving\n\nInformatiesysteem voor het ontvangen, valideren, beheren, verrijken, aggregeren en beschikbaar stellen van meetdata.\n\nRelatie met componenten en informatiesystemen\n\nWerkt samen met componenten voor gegevensverwerking, validatie, integratie, monitoring en rapportage. Levert meetinformatie aan facturering, settlement, planning, monitoring en gegevensuitwisseling.\n\nRelatie met onderliggende besturingslaag\n\nOntvangt meetwaarden uit de onderliggende meet- en besturingslaag, bijvoorbeeld slimme meters, datacollectoren en meetinrichtingen. Levert gevalideerde meetdata terug als informatiebasis voor planning, sturing, verrekening en verantwoording.\n\nOorsprong en positionering\n\nAfgeleid uit de eerdere grondlaag en gepositioneerd als informatievoorziening binnen de NEDRA-voorzieningenlaag. Koppelvlakken en protocollen zijn niet als voorziening opgenomen en kunnen later worden uitgewerkt bij technische afspraken of componenten."
+    },
+    {
+      "id": 6871,
+      "name": "Spanningskwaliteitsbewakingssysteem (PQMM)",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_ApplicationCollaboration",
+      "note": "Beschrijving\n\nInformatiesysteem voor het bewaken, analyseren en rapporteren van spanningskwaliteit, zoals spanningsniveau, frequentie, harmonischen, dips, pieken en andere kwaliteitsindicatoren.\n\nRelatie met componenten en informatiesystemen\n\nKan gebruikmaken van componenten voor monitoring en diagnostiek, analyse, rapportage en koppeling met meetdatamanagement of netbeheerinformatie. De resultaten kunnen worden gedeeld met systemen voor storingsbeheer, assetmanagement en verantwoording.\n\nRelatie met onderliggende besturingslaag\n\nOntvangt meet- en toestandsinformatie uit de besturingslaag, bijvoorbeeld van sensoren, slimme meters, power quality meters, stationsautomatisering of SCADA. Levert signalen en analyses terug die richting kunnen geven aan operationele sturing of onderhoud.\n\nOorsprong en positionering\n\nAfgeleid uit de eerdere grondlaag en gepositioneerd als informatievoorziening binnen de NEDRA-voorzieningenlaag. Koppelvlakken en protocollen zijn niet als voorziening opgenomen en kunnen later worden uitgewerkt bij technische afspraken of componenten."
+    },
+    {
+      "id": 6898,
+      "name": "Storingsbeheersysteem (OMS)",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_ApplicationCollaboration",
+      "note": "Beschrijving\n\nInformatiesysteem voor het registreren, analyseren, coördineren en afhandelen van storingen, onderbrekingen en herstelacties in het energiesysteem.\n\nRelatie met componenten en informatiesystemen\n\nMaakt gebruik van componenten voor monitoring, diagnostiek, integratie, gebeurtenisverwerking en rapportage. Heeft relaties met netbesturing, assetmanagement, klantcommunicatie en operationele planning.\n\nRelatie met onderliggende besturingslaag\n\nOntvangt storingsmeldingen, statusinformatie en gebeurtenissen uit de besturingslaag. Levert herstelinformatie, prioriteiten, werkinstructies of schakelverzoeken terug aan operationele sturingsvoorzieningen en uitvoerende processen.\n\nOorsprong en positionering\n\nAfgeleid uit de eerdere grondlaag en gepositioneerd als informatievoorziening binnen de NEDRA-voorzieningenlaag. Koppelvlakken en protocollen zijn niet als voorziening opgenomen en kunnen later worden uitgewerkt bij technische afspraken of componenten."
+    },
+    {
+      "id": 6876,
+      "name": "Thuis-energiemanagementsysteem (HEMS)",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_ApplicationCollaboration",
+      "note": "Beschrijving\n\nInformatiesysteem voor het beheren en optimaliseren van energiegebruik, opwek, opslag en flexibiliteit binnen een woning of kleinverbruiksomgeving.\n\nRelatie met componenten en informatiesystemen\n\nGebruikt componenten voor energiestroombeheer, prognose, opslagcoördinatie, monitoring en integratie met slimme meters, laadpunten, thuisbatterijen en markt- of flexibiliteitsdiensten.\n\nRelatie met onderliggende besturingslaag\n\nOntvangt meetwaarden en statusinformatie uit lokale besturingsvoorzieningen en levert besturingsinformatie zoals laadplanning, opslagstrategie, setpoints of flexibiliteitsrespons terug aan lokale controllers.\n\nOorsprong en positionering\n\nAfgeleid uit de eerdere grondlaag en gepositioneerd als informatievoorziening binnen de NEDRA-voorzieningenlaag. Koppelvlakken en protocollen zijn niet als voorziening opgenomen en kunnen later worden uitgewerkt bij technische afspraken of componenten."
+    },
+    {
+      "id": 6873,
+      "name": "Virtuele-energiecentralesysteem (VPPS)",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_ApplicationCollaboration",
+      "note": "Beschrijving\n\nInformatiesysteem voor het bundelen, plannen en coördineren van gedistribueerde energiebronnen, opslag en flexibiliteit alsof zij als één virtuele energiecentrale functioneren.\n\nRelatie met componenten en informatiesystemen\n\nGebruikt componenten voor DER-coördinatie, opslagcoördinatie, energiestroombeheer, prognose, optimalisatie en integratie met markt- en sturingssystemen.\n\nRelatie met onderliggende besturingslaag\n\nOntvangt status, beschikbaarheid en meetwaarden van onderliggende sturingsvoorzieningen en levert activatie-, dispatch- en planningsinformatie terug voor de aansturing van assets zoals batterijen, omvormers en flexibele verbruiksinstallaties.\n\nOorsprong en positionering\n\nAfgeleid uit de eerdere grondlaag en gepositioneerd als informatievoorziening binnen de NEDRA-voorzieningenlaag. Koppelvlakken en protocollen zijn niet als voorziening opgenomen en kunnen later worden uitgewerkt bij technische afspraken of componenten."
+    },
+    {
+      "id": 6926,
+      "name": "Applicatiecomponenten",
+      "object_type": "Component",
+      "stereotype": "ArchiMate_ApplicationComponent",
+      "note": "Beschrijving\n\nCluster voor herbruikbare applicatiecomponenten die informatievoorzieningen functioneel ondersteunen, bijvoorbeeld voor prognose, monitoring, optimalisatie, integratie, coördinatie en regeling.\n\nRelatie met componenten en informatiesystemen\n\nApplicatiecomponenten kunnen worden toegepast binnen informatiesystemen zoals EMS, DERMS, MDMS, BMS, HEMS, VPP, OMS of facturering en verrekening. Zij vormen geen zelfstandig ketensysteem, maar leveren functies aan één of meer informatiesystemen.\n\nRelatie met onderliggende besturingslaag\n\nApplicatiecomponenten vormen de informatiegerichte schakel naar de besturingslaag. Zij vertalen operationele informatie naar bruikbare inzichten en kunnen besturingsinformatie leveren voor monitoring, coördinatie, optimalisatie en aansturing.\n\nOorsprong en positionering\n\nAfgeleid uit de eerdere grondlaag en gepositioneerd als applicatiecomponent binnen de informatievoorzieningen. Het component is een herbruikbaar bouw- of functieonderdeel dat door meerdere informatiesystemen kan worden toegepast."
+    },
+    {
+      "id": 6911,
+      "name": "Brandstofcel- en elektrochemische regeling",
+      "object_type": "Component",
+      "stereotype": "ArchiMate_ApplicationComponent",
+      "note": "Beschrijving\n\nApplicatiecomponent voor informatiegerichte ondersteuning van brandstofcellen, elektrolysers, batterijen en andere elektrochemische conversie- of opslagprocessen.\n\nRelatie met componenten en informatiesystemen\n\nKan onderdeel zijn van EMS, DERMS, VPP of procesgerichte systemen en werkt samen met opslagcoördinatie, energiestroombeheer, monitoring en optimalisatie.\n\nRelatie met onderliggende besturingslaag\n\nOntvangt operationele informatie over toestand, rendement, veiligheid, beschikbaarheid en limieten uit de besturingslaag en levert bedrijfsmodi, setpoints of optimalisatiekaders terug aan elektrochemische besturingen.\n\nOorsprong en positionering\n\nAfgeleid uit de eerdere grondlaag en gepositioneerd als applicatiecomponent binnen de informatievoorzieningen. Het component is een herbruikbaar bouw- of functieonderdeel dat door meerdere informatiesystemen kan worden toegepast."
+    },
+    {
+      "id": 6902,
+      "name": "Coördinatie van gedistribueerde energiebronnen",
+      "object_type": "Component",
+      "stereotype": "ArchiMate_ApplicationComponent",
+      "note": "Beschrijving\n\nApplicatiecomponent voor het coördineren van gedistribueerde energiebronnen en flexibele assets over locaties, portfolio's of netgebieden heen.\n\nRelatie met componenten en informatiesystemen\n\nKan worden toegepast binnen DERMS, VPP, EMS of flexibiliteitsplatformen en werkt samen met componenten voor optimalisatie, prognose en integratie.\n\nRelatie met onderliggende besturingslaag\n\nOntvangt beschikbaarheid, status en grenzen uit onderliggende assetbesturingen en levert activatie-, dispatch- en coördinatie-informatie terug.\n\nOorsprong en positionering\n\nAfgeleid uit de eerdere grondlaag en gepositioneerd als applicatiecomponent binnen de informatievoorzieningen. Het component is een herbruikbaar bouw- of functieonderdeel dat door meerdere informatiesystemen kan worden toegepast."
+    },
+    {
+      "id": 6897,
+      "name": "Energiestroombeheer",
+      "object_type": "Component",
+      "stereotype": "ArchiMate_ApplicationComponent",
+      "note": "Beschrijving\n\nApplicatiecomponent voor het modelleren, bewaken en optimaliseren van energiestromen tussen productie, opslag, conversie, transport en gebruik.\n\nRelatie met componenten en informatiesystemen\n\nKan onderdeel zijn van EMS, DERMS, VPP, HEMS of BMS en ondersteunt beslissingen over balans, capaciteit, congestie, levering en inzet van flexibiliteit.\n\nRelatie met onderliggende besturingslaag\n\nGebruikt meetwaarden, status en beperkingen uit de besturingslaag en levert besturingsinformatie zoals energiestroomplanningen, setpoints of optimalisatiekaders terug.\n\nOorsprong en positionering\n\nAfgeleid uit de eerdere grondlaag en gepositioneerd als applicatiecomponent binnen de informatievoorzieningen. Het component is een herbruikbaar bouw- of functieonderdeel dat door meerdere informatiesystemen kan worden toegepast."
+    },
+    {
+      "id": 6900,
+      "name": "Frequentie- en spanningsregeling",
+      "object_type": "Component",
+      "stereotype": "ArchiMate_ApplicationComponent",
+      "note": "Beschrijving\n\nApplicatiecomponent voor het ondersteunen van analyse, besluitvorming en coördinatie rond frequentie- en spanningsregeling.\n\nRelatie met componenten en informatiesystemen\n\nKan onderdeel zijn van EMS, DERMS, netbeheer- of flexibiliteitssystemen en gebruikt informatie uit monitoring, prognose en optimalisatie.\n\nRelatie met onderliggende besturingslaag\n\nGebruikt operationele metingen uit de besturingslaag en kan regelkaders, setpoints of activeringsinformatie leveren aan systemen die frequentie en spanning operationeel bewaken of sturen.\n\nOorsprong en positionering\n\nAfgeleid uit de eerdere grondlaag en gepositioneerd als applicatiecomponent binnen de informatievoorzieningen. Het component is een herbruikbaar bouw- of functieonderdeel dat door meerdere informatiesystemen kan worden toegepast."
+    },
+    {
+      "id": 6908,
+      "name": "Gebouw- en bezettingssturing",
+      "object_type": "Component",
+      "stereotype": "ArchiMate_ApplicationComponent",
+      "note": "Beschrijving\n\nApplicatiecomponent voor het benutten van gebouw- en bezettingsinformatie bij energiebeheer, comfortsturing en flexibiliteit.\n\nRelatie met componenten en informatiesystemen\n\nKan onderdeel zijn van BMS, HEMS, EMS of flexibiliteitsvoorzieningen en werkt samen met componenten voor thermische regeling, monitoring en optimalisatie.\n\nRelatie met onderliggende besturingslaag\n\nOntvangt sensor- en bezettingsinformatie uit de besturingslaag en levert stuurinformatie voor HVAC, verlichting, laadpunten, comfortinstellingen of flexibiliteitsrespons.\n\nOorsprong en positionering\n\nAfgeleid uit de eerdere grondlaag en gepositioneerd als applicatiecomponent binnen de informatievoorzieningen. Het component is een herbruikbaar bouw- of functieonderdeel dat door meerdere informatiesystemen kan worden toegepast."
+    },
+    {
+      "id": 6906,
+      "name": "Koppeling en integratie",
+      "object_type": "Component",
+      "stereotype": "ArchiMate_ApplicationComponent",
+      "note": "Beschrijving\n\nApplicatiecomponent voor het verbinden, transformeren, routeren en integreren van gegevens tussen informatiesystemen, componenten en sturingsvoorzieningen.\n\nRelatie met componenten en informatiesystemen\n\nKan door vrijwel alle informatiesystemen worden gebruikt om componenten, gegevensbronnen en ketenpartners te verbinden. Specifieke protocollen en koppelvlakken kunnen later als technische afspraken of componentimplementaties worden uitgewerkt.\n\nRelatie met onderliggende besturingslaag\n\nOntsluit operationele informatie uit de besturingslaag naar informatiesystemen en kan besturingsinformatie terugleiden naar sturingsvoorzieningen via passende integratiepatronen.\n\nOorsprong en positionering\n\nAfgeleid uit de eerdere grondlaag en gepositioneerd als applicatiecomponent binnen de informatievoorzieningen. Het component is een herbruikbaar bouw- of functieonderdeel dat door meerdere informatiesystemen kan worden toegepast."
+    },
+    {
+      "id": 6907,
+      "name": "Mechanische besturing",
+      "object_type": "Component",
+      "stereotype": "ArchiMate_ApplicationComponent",
+      "note": "Beschrijving\n\nApplicatiecomponent voor informatiegerichte ondersteuning van mechanische aansturing, bijvoorbeeld kleppen, pompen, turbines, compressoren, aandrijvingen of schakelingen.\n\nRelatie met componenten en informatiesystemen\n\nKan worden toegepast binnen proces-, installatie-, gebouw- of energiebeheersystemen waar mechanische assets onderdeel zijn van energiestromen of systeemsturing.\n\nRelatie met onderliggende besturingslaag\n\nGebruikt operationele status uit mechanische besturingsvoorzieningen en levert stuurinformatie zoals bedrijfsmodi, limieten, opdrachten of optimalisatiekaders terug.\n\nOorsprong en positionering\n\nAfgeleid uit de eerdere grondlaag en gepositioneerd als applicatiecomponent binnen de informatievoorzieningen. Het component is een herbruikbaar bouw- of functieonderdeel dat door meerdere informatiesystemen kan worden toegepast."
+    },
+    {
+      "id": 6903,
+      "name": "Monitoring en diagnostiek",
+      "object_type": "Component",
+      "stereotype": "ArchiMate_ApplicationComponent",
+      "note": "Beschrijving\n\nApplicatiecomponent voor het bewaken, analyseren en diagnosticeren van systemen, installaties, assets, processen en gegevensstromen.\n\nRelatie met componenten en informatiesystemen\n\nKan onderdeel zijn van informatiesystemen zoals PQMM, OMS, EMS, DERMS, BMS, HEMS of MDMS en levert inzicht voor besluitvorming, onderhoud en verantwoording.\n\nRelatie met onderliggende besturingslaag\n\nOntvangt operationele informatie uit de besturingslaag, zoals status, alarmen, gebeurtenissen en meetwaarden. Levert diagnoses, signaleringen en analyses terug voor sturing, onderhoud of escalatie.\n\nOorsprong en positionering\n\nAfgeleid uit de eerdere grondlaag en gepositioneerd als applicatiecomponent binnen de informatievoorzieningen. Het component is een herbruikbaar bouw- of functieonderdeel dat door meerdere informatiesystemen kan worden toegepast."
+    },
+    {
+      "id": 6899,
+      "name": "Opslagcoördinatie",
+      "object_type": "Component",
+      "stereotype": "ArchiMate_ApplicationComponent",
+      "note": "Beschrijving\n\nApplicatiecomponent voor het plannen, coördineren en optimaliseren van energieopslag, zoals batterijen, warmteopslag, waterstofopslag of andere bufferende assets.\n\nRelatie met componenten en informatiesystemen\n\nKan worden toegepast binnen EMS, DERMS, VPP of HEMS en werkt samen met componenten voor prognose, optimalisatie en energiestroombeheer.\n\nRelatie met onderliggende besturingslaag\n\nOntvangt laadstatus, beschikbaarheid en operationele grenzen uit de besturingslaag en levert laad-, ontlaad- en reserveringsinformatie terug aan opslagbesturingen.\n\nOorsprong en positionering\n\nAfgeleid uit de eerdere grondlaag en gepositioneerd als applicatiecomponent binnen de informatievoorzieningen. Het component is een herbruikbaar bouw- of functieonderdeel dat door meerdere informatiesystemen kan worden toegepast."
+    },
+    {
+      "id": 6904,
+      "name": "Optimalisatie en besturing",
+      "object_type": "Component",
+      "stereotype": "ArchiMate_ApplicationComponent",
+      "note": "Beschrijving\n\nApplicatiecomponent voor het bepalen van optimale inzet, planning, dispatch of regeling op basis van doelen, beperkingen, prognoses en actuele toestand.\n\nRelatie met componenten en informatiesystemen\n\nKan worden gebruikt door EMS, DERMS, VPP, BMS, HEMS en planningssystemen en werkt samen met prognose-, monitoring- en coördinatiecomponenten.\n\nRelatie met onderliggende besturingslaag\n\nGebruikt operationele informatie en levert optimalisatie-uitkomsten, setpoints, dispatch-informatie of regelkaders aan onderliggende sturingsvoorzieningen.\n\nOorsprong en positionering\n\nAfgeleid uit de eerdere grondlaag en gepositioneerd als applicatiecomponent binnen de informatievoorzieningen. Het component is een herbruikbaar bouw- of functieonderdeel dat door meerdere informatiesystemen kan worden toegepast."
+    },
+    {
+      "id": 6905,
+      "name": "Proces- en installatiebesturing",
+      "object_type": "Component",
+      "stereotype": "ArchiMate_ApplicationComponent",
+      "note": "Beschrijving\n\nApplicatiecomponent voor informatiegerichte ondersteuning van proces- en installatiebesturing, bijvoorbeeld voor productie-, conversie-, opslag- of gebouwinstallaties.\n\nRelatie met componenten en informatiesystemen\n\nKan onderdeel zijn van EMS, BMS, DERMS of procesgerichte informatiesystemen en verbindt plannings- en optimalisatiefuncties met operationele besturing.\n\nRelatie met onderliggende besturingslaag\n\nOntvangt operationele toestand uit de besturingslaag en levert stuurinformatie, bedrijfsmodi, setpoints of proceskaders terug aan installatiebesturingen.\n\nOorsprong en positionering\n\nAfgeleid uit de eerdere grondlaag en gepositioneerd als applicatiecomponent binnen de informatievoorzieningen. Het component is een herbruikbaar bouw- of functieonderdeel dat door meerdere informatiesystemen kan worden toegepast."
+    },
+    {
+      "id": 6901,
+      "name": "Prognose en planning",
+      "object_type": "Component",
+      "stereotype": "ArchiMate_ApplicationComponent",
+      "note": "Beschrijving\n\nApplicatiecomponent voor het maken van prognoses en planningen voor belasting, productie, flexibiliteit, capaciteit, congestie of onderhoud.\n\nRelatie met componenten en informatiesystemen\n\nKan door meerdere informatiesystemen worden gebruikt, zoals LFSS, EMS, DERMS, VPP, BMS, HEMS en OMS.\n\nRelatie met onderliggende besturingslaag\n\nGebruikt actuele en historische meetwaarden uit de besturingslaag en levert prognoses, planningen en scenario-informatie als input voor operationele sturing.\n\nOorsprong en positionering\n\nAfgeleid uit de eerdere grondlaag en gepositioneerd als applicatiecomponent binnen de informatievoorzieningen. Het component is een herbruikbaar bouw- of functieonderdeel dat door meerdere informatiesystemen kan worden toegepast."
+    },
+    {
+      "id": 6910,
+      "name": "Thermische en omgevingsregeling",
+      "object_type": "Component",
+      "stereotype": "ArchiMate_ApplicationComponent",
+      "note": "Beschrijving\n\nApplicatiecomponent voor het ondersteunen van thermische regeling, klimaatregeling en omgevingscondities in gebouwen, installaties of processen.\n\nRelatie met componenten en informatiesystemen\n\nKan onderdeel zijn van BMS, HEMS, EMS of procesgerichte systemen en werkt samen met gebouwsturing, prognose, monitoring en optimalisatie.\n\nRelatie met onderliggende besturingslaag\n\nGebruikt sensorgegevens uit de besturingslaag en levert setpoints, regelkaders of planningen voor warmte, koeling, ventilatie en comfortsturing.\n\nOorsprong en positionering\n\nAfgeleid uit de eerdere grondlaag en gepositioneerd als applicatiecomponent binnen de informatievoorzieningen. Het component is een herbruikbaar bouw- of functieonderdeel dat door meerdere informatiesystemen kan worden toegepast."
+    },
+    {
+      "id": 6909,
+      "name": "Vloeistof- en gasstroomregeling",
+      "object_type": "Component",
+      "stereotype": "ArchiMate_ApplicationComponent",
+      "note": "Beschrijving\n\nApplicatiecomponent voor informatiegerichte ondersteuning van stromingsregeling van vloeistoffen en gassen, bijvoorbeeld warmte, waterstof, gas, koelmedia of CO2.\n\nRelatie met componenten en informatiesystemen\n\nKan worden toegepast binnen proces-, gebouw-, warmte-, waterstof- of CO2-systemen en werkt samen met monitoring, optimalisatie en procesbesturing.\n\nRelatie met onderliggende besturingslaag\n\nOntvangt debiet-, druk-, temperatuur- en statusinformatie uit de besturingslaag en levert besturingsinformatie voor pompen, kleppen, compressoren of regelkringen.\n\nOorsprong en positionering\n\nAfgeleid uit de eerdere grondlaag en gepositioneerd als applicatiecomponent binnen de informatievoorzieningen. Het component is een herbruikbaar bouw- of functieonderdeel dat door meerdere informatiesystemen kan worden toegepast."
+    }
+  ]
+}

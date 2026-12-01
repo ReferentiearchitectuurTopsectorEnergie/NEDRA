@@ -1,0 +1,19 @@
+
+.ea-source-link{color:#11668f;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px;font-weight:600}
+.ea-source-link:hover{color:#d27824}
+.source-register-list{display:grid;gap:12px}.source-entry{border:1px solid #d5e5eb;background:#fff;scroll-margin-top:90px}
+.source-entry-header{width:100%;display:flex;justify-content:space-between;align-items:center;text-align:left;background:#fff;border:0;border-left:4px solid #ed8c26;cursor:pointer;padding:15px 19px;font:inherit;color:#134d6b;gap:16px}
+.source-entry-header strong{display:block;font-size:1.04rem}.source-entry-header small{display:block;color:#637a87;font-size:.81rem;margin-top:3px}.source-entry-toggle{font-size:.85rem;color:#17668b;white-space:nowrap}
+.source-entry-body{padding:10px 24px 23px;border-top:1px solid #e4ecf1}.source-entry-body h3{margin:18px 0 8px}.source-description{font-size:.95rem;color:#526b79}.source-backlinks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 17px}.source-backlink-row{border-bottom:1px solid #e8f0f3;padding:6px 0}.source-backlink-row a{display:block;font-weight:650}.source-backlink-row small{color:#6b7f8a;font-size:.75rem}
+@media(max-width:720px){.source-backlinks{grid-template-columns:1fr}.source-entry-header{align-items:flex-start}.source-entry-toggle{white-space:normal;text-align:right;max-width:90px}}
+
+/* Expliciete bronverwijzingen bij EA-modelobjecten */
+.explicit-source-section{margin:18px 0;padding:13px 15px;border:1px solid #d5e5eb;background:#f8fbfc}
+.explicit-source-section h3{margin:0 0 7px;color:#164b65;font-size:1.04rem}
+.explicit-source-intro{color:#5d7180;font-size:.86rem;line-height:1.45;margin:0 0 11px}
+.explicit-source-list{display:flex;flex-wrap:wrap;gap:8px}
+.explicit-source-item{display:flex;align-items:center;gap:8px;border:1px solid #d5e4ec;background:#fff;padding:6px 11px;font-size:.88rem}
+.explicit-source-item a{color:#15678c;font-weight:650}
+.explicit-source-type{color:#657b88;font-size:.75rem}
+.source-evidence{color:#637b8a;font-size:.79rem;line-height:1.4;margin:4px 0 8px;overflow-wrap:anywhere}
+@media(max-width:680px){.explicit-source-list{display:grid;grid-template-columns:1fr}.explicit-source-item{justify-content:space-between;flex-wrap:wrap}}

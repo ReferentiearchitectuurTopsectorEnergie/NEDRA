@@ -1,0 +1,782 @@
+{
+  "package": "Sturingsvoorzieningen",
+  "diagrams": [
+    {
+      "id": 134,
+      "name": "Sturingsvoorzieningen",
+      "notes": "Operationele systemen zijn herkenbare voorziening voor het monitoren, coördineren, beveiligen of aansturen van het energiesysteem. Denk aan systemen voor netbesturing, SCADA, stationsautomatisering, batterijbeheer, omvormersturing, sensorverwerking of flexibiliteitssturing.\n\nOperationele technologiediensten zijn de onderliggende technische diensten die door deze operationele systemen worden gebruikt. Zij leveren bijvoorbeeld telemetrie, protocolvertaling, eventverwerking, lokale aansturing, assetmonitoring, beveiligde OT-communicatie of real-time gegevensverwerking.\n\nDe relatie “wordt gebruikt door” geeft aan dat operationele technologiediensten ondersteunend zijn aan operationele systemen. Een technologiedienst kan door meerdere operationele systemen worden gebruikt en is daarmee herbruikbaar binnen de sturingslaag."
+    }
+  ],
+  "objects": [
+    {
+      "id": 6858,
+      "name": "Assetgezondheidsrapportage",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nAssetgezondheidsrapportage is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst levert meet-, status-, gebeurtenis- en prestatiegegevens aan informatievoorzieningen voor registratie, analyse, rapportage en gegevensuitwisseling.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op fysieke assets en infrastructuur waarop operationele monitoring, regeling, beveiliging of aansturing betrekking heeft."
+    },
+    {
+      "id": 6869,
+      "name": "Batterijbewaking",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nBatterijbewaking is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst levert meet-, status-, gebeurtenis- en prestatiegegevens aan informatievoorzieningen voor registratie, analyse, rapportage en gegevensuitwisseling.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op batterijen en energieopslagsystemen, inclusief laadstatus, laad- en ontlaadgedrag, beschikbaarheid en gezondheidstoestand."
+    },
+    {
+      "id": 6806,
+      "name": "Belastingsbalancering",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nBelastingsbalancering is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op fysieke assets en infrastructuur waarop operationele monitoring, regeling, beveiliging of aansturing betrekking heeft."
+    },
+    {
+      "id": 6781,
+      "name": "Belastingsprofilering",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nBelastingsprofilering is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt planningen, prognoses, profielen, markt- of tariefinformatie uit informatievoorzieningen en levert resultaten terug voor besluitvorming en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op meetinrichtingen, slimme meters en lokale meetpunten bij aansluitingen, installaties en gebruikers."
+    },
+    {
+      "id": 6719,
+      "name": "Belastingsresponscoördinatie",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nBelastingsresponscoördinatie is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst wisselt operationele informatie en besturingsinformatie uit met informatievoorzieningen voor planning, coördinatie, analyse, gegevensdeling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op fysieke assets en infrastructuur waarop operationele monitoring, regeling, beveiliging of aansturing betrekking heeft."
+    },
+    {
+      "id": 6721,
+      "name": "Bewaking op afstand",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nBewaking op afstand is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst levert meet-, status-, gebeurtenis- en prestatiegegevens aan informatievoorzieningen voor registratie, analyse, rapportage en gegevensuitwisseling.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op sensoren, veldapparaten, meetpunten en lokale automatiseringscomponenten in de fysieke infrastructuur."
+    },
+    {
+      "id": 6798,
+      "name": "Bezettingsgestuurde aanpassingen",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nBezettingsgestuurde aanpassingen is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst wisselt operationele informatie en besturingsinformatie uit met informatievoorzieningen voor planning, coördinatie, analyse, gegevensdeling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op gebouwgebonden installaties, warmte- en koudevoorzieningen, HVAC-systemen, verlichting en lokale energiegebruikers."
+    },
+    {
+      "id": 6802,
+      "name": "Bladhoekverstelling",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nBladhoekverstelling is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst wisselt operationele informatie en besturingsinformatie uit met informatievoorzieningen voor planning, coördinatie, analyse, gegevensdeling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op windturbines en bijbehorende mechanische, elektrische en regeltechnische componenten."
+    },
+    {
+      "id": 6810,
+      "name": "Brandstofcelstackbesturing",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nBrandstofcelstackbesturing is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op waterstofvoorzieningen, elektrolysers, brandstofcellen en bijbehorende conversie- en toevoerinstallaties."
+    },
+    {
+      "id": 6865,
+      "name": "CO2-afvangregeling",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nCO2-afvangregeling is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op CO₂-afvang-, compressie- en opslagvoorzieningen die onderdeel zijn van energieproductie en conversie."
+    },
+    {
+      "id": 6855,
+      "name": "Distributiesturing",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nDistributiesturing is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op netcomponenten en elektrische infrastructuur, zoals transformatoren, stations, kabels, lijnen, schakelinstallaties en beveiligingsapparatuur."
+    },
+    {
+      "id": 6861,
+      "name": "Drukbewaking",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nDrukbewaking is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst levert meet-, status-, gebeurtenis- en prestatiegegevens aan informatievoorzieningen voor registratie, analyse, rapportage en gegevensuitwisseling.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op gas-, waterstof-, warmte- of CO₂-infrastructuur, zoals leidingen, compressoren, pompen, kleppen en druk- of stroommeetpunten."
+    },
+    {
+      "id": 6720,
+      "name": "Drukregeling",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nDrukregeling is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op gas-, waterstof-, warmte- of CO₂-infrastructuur, zoals leidingen, compressoren, pompen, kleppen en druk- of stroommeetpunten."
+    },
+    {
+      "id": 6815,
+      "name": "Efficiëntieoptimalisatie",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nEfficiëntieoptimalisatie is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op fysieke assets en infrastructuur waarop operationele monitoring, regeling, beveiliging of aansturing betrekking heeft."
+    },
+    {
+      "id": 6863,
+      "name": "Energie-efficiëntieoptimalisatie",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nEnergie-efficiëntieoptimalisatie is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op fysieke assets en infrastructuur waarop operationele monitoring, regeling, beveiliging of aansturing betrekking heeft."
+    },
+    {
+      "id": 6726,
+      "name": "Energieconversieoptimalisatie",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nEnergieconversieoptimalisatie is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op fysieke assets en infrastructuur waarop operationele monitoring, regeling, beveiliging of aansturing betrekking heeft."
+    },
+    {
+      "id": 6718,
+      "name": "Energiedispatchbeheer",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nEnergiedispatchbeheer is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op fysieke assets en infrastructuur waarop operationele monitoring, regeling, beveiliging of aansturing betrekking heeft."
+    },
+    {
+      "id": 6742,
+      "name": "Foutisolatie",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nFoutisolatie is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst levert veiligheids-, alarm- en afwijkingsinformatie aan informatievoorzieningen en gebruikt afgesproken veiligheids- en operationele kaders.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op veiligheidsvoorzieningen, beveiligingskringen, actuatoren en fysieke installaties die veilig moeten worden bewaakt of afgeschakeld."
+    },
+    {
+      "id": 6808,
+      "name": "Frequentie- en spanningsregeling",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nFrequentie- en spanningsregeling is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op netcomponenten en elektrische infrastructuur, zoals transformatoren, stations, kabels, lijnen, schakelinstallaties en beveiligingsapparatuur."
+    },
+    {
+      "id": 6736,
+      "name": "Frequentiecorrectie",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nFrequentiecorrectie is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst wisselt operationele informatie en besturingsinformatie uit met informatievoorzieningen voor planning, coördinatie, analyse, gegevensdeling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op netcomponenten en elektrische infrastructuur, zoals transformatoren, stations, kabels, lijnen, schakelinstallaties en beveiligingsapparatuur."
+    },
+    {
+      "id": 6722,
+      "name": "Gascompressieregeling",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nGascompressieregeling is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op gas-, waterstof-, warmte- of CO₂-infrastructuur, zoals leidingen, compressoren, pompen, kleppen en druk- of stroommeetpunten."
+    },
+    {
+      "id": 6737,
+      "name": "Gebruikersvoorkeurenverwerking",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nGebruikersvoorkeurenverwerking is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt planningen, prognoses, profielen, markt- of tariefinformatie uit informatievoorzieningen en levert resultaten terug voor besluitvorming en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op fysieke assets en infrastructuur waarop operationele monitoring, regeling, beveiliging of aansturing betrekking heeft."
+    },
+    {
+      "id": 6801,
+      "name": "Gebruiksprofilering",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nGebruiksprofilering is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt planningen, prognoses, profielen, markt- of tariefinformatie uit informatievoorzieningen en levert resultaten terug voor besluitvorming en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op meetinrichtingen, slimme meters en lokale meetpunten bij aansluitingen, installaties en gebruikers."
+    },
+    {
+      "id": 6862,
+      "name": "Gezondheidstoestandinschatting",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nGezondheidstoestandinschatting is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst levert meet-, status-, gebeurtenis- en prestatiegegevens aan informatievoorzieningen voor registratie, analyse, rapportage en gegevensuitwisseling.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op fysieke assets en infrastructuur waarop operationele monitoring, regeling, beveiliging of aansturing betrekking heeft."
+    },
+    {
+      "id": 6735,
+      "name": "Harmonische filtering",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nHarmonische filtering is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst wisselt operationele informatie en besturingsinformatie uit met informatievoorzieningen voor planning, coördinatie, analyse, gegevensdeling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op netcomponenten en elektrische infrastructuur, zoals transformatoren, stations, kabels, lijnen, schakelinstallaties en beveiligingsapparatuur."
+    },
+    {
+      "id": 6746,
+      "name": "Hogetemperatuurbewaking",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nHogetemperatuurbewaking is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst levert meet-, status-, gebeurtenis- en prestatiegegevens aan informatievoorzieningen voor registratie, analyse, rapportage en gegevensuitwisseling.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op gebouwgebonden installaties, warmte- en koudevoorzieningen, HVAC-systemen, verlichting en lokale energiegebruikers."
+    },
+    {
+      "id": 6778,
+      "name": "Hoogspanningslijnbewaking",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nHoogspanningslijnbewaking is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst levert meet-, status-, gebeurtenis- en prestatiegegevens aan informatievoorzieningen voor registratie, analyse, rapportage en gegevensuitwisseling.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op netcomponenten en elektrische infrastructuur, zoals transformatoren, stations, kabels, lijnen, schakelinstallaties en beveiligingsapparatuur."
+    },
+    {
+      "id": 6864,
+      "name": "HVAC-besturing",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nHVAC-besturing is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op gebouwgebonden installaties, warmte- en koudevoorzieningen, HVAC-systemen, verlichting en lokale energiegebruikers."
+    },
+    {
+      "id": 6866,
+      "name": "Laad- en ontlaadbesturing",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nLaad- en ontlaadbesturing is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op batterijen en energieopslagsystemen, inclusief laadstatus, laad- en ontlaadgedrag, beschikbaarheid en gezondheidstoestand."
+    },
+    {
+      "id": 6811,
+      "name": "Laadtoestandbewaking",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nLaadtoestandbewaking is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst levert meet-, status-, gebeurtenis- en prestatiegegevens aan informatievoorzieningen voor registratie, analyse, rapportage en gegevensuitwisseling.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op batterijen en energieopslagsystemen, inclusief laadstatus, laad- en ontlaadgedrag, beschikbaarheid en gezondheidstoestand."
+    },
+    {
+      "id": 6748,
+      "name": "Lekdetectie",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nLekdetectie is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst wisselt operationele informatie en besturingsinformatie uit met informatievoorzieningen voor planning, coördinatie, analyse, gegevensdeling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op gas-, waterstof-, warmte- of CO₂-infrastructuur, zoals leidingen, compressoren, pompen, kleppen en druk- of stroommeetpunten."
+    },
+    {
+      "id": 6857,
+      "name": "Lokale aansturingsdispatch",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nLokale aansturingsdispatch is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op fysieke assets en infrastructuur waarop operationele monitoring, regeling, beveiliging of aansturing betrekking heeft."
+    },
+    {
+      "id": 6800,
+      "name": "Meteruitlezing op afstand",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nMeteruitlezing op afstand is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst levert meet-, status-, gebeurtenis- en prestatiegegevens aan informatievoorzieningen voor registratie, analyse, rapportage en gegevensuitwisseling.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op meetinrichtingen, slimme meters en lokale meetpunten bij aansluitingen, installaties en gebruikers."
+    },
+    {
+      "id": 6803,
+      "name": "Netinvoedingsbewaking",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nNetinvoedingsbewaking is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst levert meet-, status-, gebeurtenis- en prestatiegegevens aan informatievoorzieningen voor registratie, analyse, rapportage en gegevensuitwisseling.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op netcomponenten en elektrische infrastructuur, zoals transformatoren, stations, kabels, lijnen, schakelinstallaties en beveiligingsapparatuur."
+    },
+    {
+      "id": 6740,
+      "name": "Netstabiliteitsbewaking",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nNetstabiliteitsbewaking is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst levert meet-, status-, gebeurtenis- en prestatiegegevens aan informatievoorzieningen voor registratie, analyse, rapportage en gegevensuitwisseling.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op netcomponenten en elektrische infrastructuur, zoals transformatoren, stations, kabels, lijnen, schakelinstallaties en beveiligingsapparatuur."
+    },
+    {
+      "id": 6744,
+      "name": "Netsynchronisatie",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nNetsynchronisatie is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst wisselt operationele informatie en besturingsinformatie uit met informatievoorzieningen voor planning, coördinatie, analyse, gegevensdeling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op netcomponenten en elektrische infrastructuur, zoals transformatoren, stations, kabels, lijnen, schakelinstallaties en beveiligingsapparatuur."
+    },
+    {
+      "id": 6733,
+      "name": "Noodstop",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nNoodstop is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst levert veiligheids-, alarm- en afwijkingsinformatie aan informatievoorzieningen en gebruikt afgesproken veiligheids- en operationele kaders.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op veiligheidsvoorzieningen, beveiligingskringen, actuatoren en fysieke installaties die veilig moeten worden bewaakt of afgeschakeld."
+    },
+    {
+      "id": 6856,
+      "name": "Omgevingsdetectie",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nOmgevingsdetectie is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst wisselt operationele informatie en besturingsinformatie uit met informatievoorzieningen voor planning, coördinatie, analyse, gegevensdeling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op sensoren, veldapparaten, meetpunten en lokale automatiseringscomponenten in de fysieke infrastructuur."
+    },
+    {
+      "id": 6794,
+      "name": "Omvormerstatusrapportage",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nOmvormerstatusrapportage is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst levert meet-, status-, gebeurtenis- en prestatiegegevens aan informatievoorzieningen voor registratie, analyse, rapportage en gegevensuitwisseling.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op zonnepanelen, omvormers en aansluiting op het elektriciteitsnet."
+    },
+    {
+      "id": 6929,
+      "name": "Operationele technologiediensten",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nOperationele technologiediensten zijn herbruikbare diensten voor monitoring, regeling, dispatch, beveiliging, telemetrie, integratie en optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze diensten worden geleverd door operationele systemen zoals SCADA-voorzieningen, netbesturingssystemen, lokale controllers, gateways en asset-specifieke besturingssystemen. Diensten kunnen elkaar aanvullen, bijvoorbeeld doordat telemetrie, protocolvertaling en monitoring input leveren voor regeling, dispatch en beveiliging.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe diensten leveren operationele informatie aan informatievoorzieningen en gebruiken besturingsinformatie, planningen, prognoses, marktuitkomsten en afspraken uit informatievoorzieningen.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe diensten vormen de operationele schakel naar fysieke voorzieningen zoals netcomponenten, productie-installaties, opslag, meetinrichtingen, gebouwinstallaties en energie-infrastructuur."
+    },
+    {
+      "id": 6732,
+      "name": "Opwekkingsbewaking",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nOpwekkingsbewaking is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst levert meet-, status-, gebeurtenis- en prestatiegegevens aan informatievoorzieningen voor registratie, analyse, rapportage en gegevensuitwisseling.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op opwekkingsinstallaties, generatoren, turbines en energiecentrales."
+    },
+    {
+      "id": 6814,
+      "name": "Pompinzetplanning",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nPompinzetplanning is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt planningen, prognoses, profielen, markt- of tariefinformatie uit informatievoorzieningen en levert resultaten terug voor besluitvorming en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op fysieke assets en infrastructuur waarop operationele monitoring, regeling, beveiliging of aansturing betrekking heeft."
+    },
+    {
+      "id": 6851,
+      "name": "Protocolvertaling",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nProtocolvertaling is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst wisselt operationele informatie en besturingsinformatie uit met informatievoorzieningen voor planning, coördinatie, analyse, gegevensdeling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op fysieke assets en infrastructuur waarop operationele monitoring, regeling, beveiliging of aansturing betrekking heeft."
+    },
+    {
+      "id": 6784,
+      "name": "PV-opbrengstprognose",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nPV-opbrengstprognose is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt planningen, prognoses, profielen, markt- of tariefinformatie uit informatievoorzieningen en levert resultaten terug voor besluitvorming en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op zonnepanelen, omvormers en aansluiting op het elektriciteitsnet."
+    },
+    {
+      "id": 6725,
+      "name": "Real-time reactiesturing",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nReal-time reactiesturing is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op fysieke assets en infrastructuur waarop operationele monitoring, regeling, beveiliging of aansturing betrekking heeft."
+    },
+    {
+      "id": 6850,
+      "name": "Real-time telemetriedienst",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nReal-time telemetriedienst is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst levert meet-, status-, gebeurtenis- en prestatiegegevens aan informatievoorzieningen voor registratie, analyse, rapportage en gegevensuitwisseling.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op sensoren, veldapparaten, meetpunten en lokale automatiseringscomponenten in de fysieke infrastructuur."
+    },
+    {
+      "id": 6777,
+      "name": "Real-time topologietracking",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nReal-time topologietracking is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst wisselt operationele informatie en besturingsinformatie uit met informatievoorzieningen voor planning, coördinatie, analyse, gegevensdeling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op netcomponenten en elektrische infrastructuur, zoals transformatoren, stations, kabels, lijnen, schakelinstallaties en beveiligingsapparatuur."
+    },
+    {
+      "id": 6785,
+      "name": "Relaisbeveiliging",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nRelaisbeveiliging is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst levert veiligheids-, alarm- en afwijkingsinformatie aan informatievoorzieningen en gebruikt afgesproken veiligheids- en operationele kaders.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op netcomponenten en elektrische infrastructuur, zoals transformatoren, stations, kabels, lijnen, schakelinstallaties en beveiligingsapparatuur."
+    },
+    {
+      "id": 6844,
+      "name": "Rotorsnelheidsregeling",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nRotorsnelheidsregeling is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op windturbines en bijbehorende mechanische, elektrische en regeltechnische componenten."
+    },
+    {
+      "id": 6779,
+      "name": "SCADA-koppeling",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nSCADA-koppeling is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst wisselt operationele informatie en besturingsinformatie uit met informatievoorzieningen voor planning, coördinatie, analyse, gegevensdeling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op fysieke assets en infrastructuur waarop operationele monitoring, regeling, beveiliging of aansturing betrekking heeft."
+    },
+    {
+      "id": 6845,
+      "name": "Schakelbesturing",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nSchakelbesturing is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op netcomponenten en elektrische infrastructuur, zoals transformatoren, stations, kabels, lijnen, schakelinstallaties en beveiligingsapparatuur."
+    },
+    {
+      "id": 6786,
+      "name": "Seizoensoptimalisatie",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nSeizoensoptimalisatie is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op fysieke assets en infrastructuur waarop operationele monitoring, regeling, beveiliging of aansturing betrekking heeft."
+    },
+    {
+      "id": 6854,
+      "name": "Sensorgegevensaggregatie",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nSensorgegevensaggregatie is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst levert meet-, status-, gebeurtenis- en prestatiegegevens aan informatievoorzieningen voor registratie, analyse, rapportage en gegevensuitwisseling.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op sensoren, veldapparaten, meetpunten en lokale automatiseringscomponenten in de fysieke infrastructuur."
+    },
+    {
+      "id": 6730,
+      "name": "Spanningsstabilisatie",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nSpanningsstabilisatie is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst wisselt operationele informatie en besturingsinformatie uit met informatievoorzieningen voor planning, coördinatie, analyse, gegevensdeling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op netcomponenten en elektrische infrastructuur, zoals transformatoren, stations, kabels, lijnen, schakelinstallaties en beveiligingsapparatuur."
+    },
+    {
+      "id": 6780,
+      "name": "Spanningstransformatiecontrole",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nSpanningstransformatiecontrole is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op netcomponenten en elektrische infrastructuur, zoals transformatoren, stations, kabels, lijnen, schakelinstallaties en beveiligingsapparatuur."
+    },
+    {
+      "id": 6809,
+      "name": "Start-stopautomatisering",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nStart-stopautomatisering is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst wisselt operationele informatie en besturingsinformatie uit met informatievoorzieningen voor planning, coördinatie, analyse, gegevensdeling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op fysieke assets en infrastructuur waarop operationele monitoring, regeling, beveiliging of aansturing betrekking heeft."
+    },
+    {
+      "id": 6747,
+      "name": "Stroombewaking",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nStroombewaking is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst levert meet-, status-, gebeurtenis- en prestatiegegevens aan informatievoorzieningen voor registratie, analyse, rapportage en gegevensuitwisseling.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op gas-, waterstof-, warmte- of CO₂-infrastructuur, zoals leidingen, compressoren, pompen, kleppen en druk- of stroommeetpunten."
+    },
+    {
+      "id": 6853,
+      "name": "Stroomregeling",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nStroomregeling is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op gas-, waterstof-, warmte- of CO₂-infrastructuur, zoals leidingen, compressoren, pompen, kleppen en druk- of stroommeetpunten."
+    },
+    {
+      "id": 6797,
+      "name": "Tapstandregeling",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nTapstandregeling is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op netcomponenten en elektrische infrastructuur, zoals transformatoren, stations, kabels, lijnen, schakelinstallaties en beveiligingsapparatuur."
+    },
+    {
+      "id": 6796,
+      "name": "Tarievenbeheer",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nTarievenbeheer is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt planningen, prognoses, profielen, markt- of tariefinformatie uit informatievoorzieningen en levert resultaten terug voor besluitvorming en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op fysieke assets en infrastructuur waarop operationele monitoring, regeling, beveiliging of aansturing betrekking heeft."
+    },
+    {
+      "id": 6813,
+      "name": "Temperatuur- en stroomregeling",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nTemperatuur- en stroomregeling is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op gas-, waterstof-, warmte- of CO₂-infrastructuur, zoals leidingen, compressoren, pompen, kleppen en druk- of stroommeetpunten."
+    },
+    {
+      "id": 6852,
+      "name": "Temperatuurcompensatie",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nTemperatuurcompensatie is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst wisselt operationele informatie en besturingsinformatie uit met informatievoorzieningen voor planning, coördinatie, analyse, gegevensdeling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op gebouwgebonden installaties, warmte- en koudevoorzieningen, HVAC-systemen, verlichting en lokale energiegebruikers."
+    },
+    {
+      "id": 6739,
+      "name": "Temperatuurplanning",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nTemperatuurplanning is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt planningen, prognoses, profielen, markt- of tariefinformatie uit informatievoorzieningen en levert resultaten terug voor besluitvorming en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op gebouwgebonden installaties, warmte- en koudevoorzieningen, HVAC-systemen, verlichting en lokale energiegebruikers."
+    },
+    {
+      "id": 6799,
+      "name": "Temperatuurregeling",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nTemperatuurregeling is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op gebouwgebonden installaties, warmte- en koudevoorzieningen, HVAC-systemen, verlichting en lokale energiegebruikers."
+    },
+    {
+      "id": 6741,
+      "name": "Thermische regeling",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nThermische regeling is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op gebouwgebonden installaties, warmte- en koudevoorzieningen, HVAC-systemen, verlichting en lokale energiegebruikers."
+    },
+    {
+      "id": 6795,
+      "name": "Thermische-bufferregeling",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nThermische-bufferregeling is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op gebouwgebonden installaties, warmte- en koudevoorzieningen, HVAC-systemen, verlichting en lokale energiegebruikers."
+    },
+    {
+      "id": 6724,
+      "name": "Veiligheidsalarmering",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nVeiligheidsalarmering is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst levert veiligheids-, alarm- en afwijkingsinformatie aan informatievoorzieningen en gebruikt afgesproken veiligheids- en operationele kaders.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op veiligheidsvoorzieningen, beveiligingskringen, actuatoren en fysieke installaties die veilig moeten worden bewaakt of afgeschakeld."
+    },
+    {
+      "id": 6738,
+      "name": "Veiligheidslusbewaking",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nVeiligheidslusbewaking is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst levert meet-, status-, gebeurtenis- en prestatiegegevens aan informatievoorzieningen voor registratie, analyse, rapportage en gegevensuitwisseling.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op sensoren, veldapparaten, meetpunten en lokale automatiseringscomponenten in de fysieke infrastructuur."
+    },
+    {
+      "id": 6731,
+      "name": "Veiligheidssysteemintegratie",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nVeiligheidssysteemintegratie is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst levert veiligheids-, alarm- en afwijkingsinformatie aan informatievoorzieningen en gebruikt afgesproken veiligheids- en operationele kaders.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op veiligheidsvoorzieningen, beveiligingskringen, actuatoren en fysieke installaties die veilig moeten worden bewaakt of afgeschakeld."
+    },
+    {
+      "id": 6859,
+      "name": "Veldapparaatintegratie",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nVeldapparaatintegratie is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst wisselt operationele informatie en besturingsinformatie uit met informatievoorzieningen voor planning, coördinatie, analyse, gegevensdeling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op sensoren, veldapparaten, meetpunten en lokale automatiseringscomponenten in de fysieke infrastructuur."
+    },
+    {
+      "id": 6729,
+      "name": "Vergrendelingslogica",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nVergrendelingslogica is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst levert veiligheids-, alarm- en afwijkingsinformatie aan informatievoorzieningen en gebruikt afgesproken veiligheids- en operationele kaders.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op veiligheidsvoorzieningen, beveiligingskringen, actuatoren en fysieke installaties die veilig moeten worden bewaakt of afgeschakeld."
+    },
+    {
+      "id": 6723,
+      "name": "Verlichtingssturing",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nVerlichtingssturing is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op gebouwgebonden installaties, warmte- en koudevoorzieningen, HVAC-systemen, verlichting en lokale energiegebruikers."
+    },
+    {
+      "id": 6743,
+      "name": "Vermogensafgiftebewaking",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nVermogensafgiftebewaking is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst levert meet-, status-, gebeurtenis- en prestatiegegevens aan informatievoorzieningen voor registratie, analyse, rapportage en gegevensuitwisseling.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op opwekkingsinstallaties, generatoren, turbines en energiecentrales."
+    },
+    {
+      "id": 6842,
+      "name": "Vermogensafgifteoptimalisatie",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nVermogensafgifteoptimalisatie is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op opwekkingsinstallaties, generatoren, turbines en energiecentrales."
+    },
+    {
+      "id": 6734,
+      "name": "Vermogensdispatchoptimalisatie",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nVermogensdispatchoptimalisatie is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op fysieke assets en infrastructuur waarop operationele monitoring, regeling, beveiliging of aansturing betrekking heeft."
+    },
+    {
+      "id": 6745,
+      "name": "Warmtebelastingsbalancering",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nWarmtebelastingsbalancering is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op gebouwgebonden installaties, warmte- en koudevoorzieningen, HVAC-systemen, verlichting en lokale energiegebruikers."
+    },
+    {
+      "id": 6783,
+      "name": "Warmtedistributiebeheer",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nWarmtedistributiebeheer is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst wisselt operationele informatie en besturingsinformatie uit met informatievoorzieningen voor planning, coördinatie, analyse, gegevensdeling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op netcomponenten en elektrische infrastructuur, zoals transformatoren, stations, kabels, lijnen, schakelinstallaties en beveiligingsapparatuur."
+    },
+    {
+      "id": 6812,
+      "name": "Waterstofproductiesturing",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nWaterstofproductiesturing is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op waterstofvoorzieningen, elektrolysers, brandstofcellen en bijbehorende conversie- en toevoerinstallaties."
+    },
+    {
+      "id": 6807,
+      "name": "Waterstoftoevoerbeheer",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nWaterstoftoevoerbeheer is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst wisselt operationele informatie en besturingsinformatie uit met informatievoorzieningen voor planning, coördinatie, analyse, gegevensdeling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op waterstofvoorzieningen, elektrolysers, brandstofcellen en bijbehorende conversie- en toevoerinstallaties."
+    },
+    {
+      "id": 6727,
+      "name": "Watertoevoerbewaking",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nWatertoevoerbewaking is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst levert meet-, status-, gebeurtenis- en prestatiegegevens aan informatievoorzieningen voor registratie, analyse, rapportage en gegevensuitwisseling.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op sensoren, veldapparaten, meetpunten en lokale automatiseringscomponenten in de fysieke infrastructuur."
+    },
+    {
+      "id": 6782,
+      "name": "Wikkelingstemperatuurbewaking",
+      "object_type": "Activity",
+      "stereotype": "ArchiMate_TechnologyService",
+      "note": "Beschrijving:\n\nWikkelingstemperatuurbewaking is een operationele technologiedienst binnen de sturingsvoorzieningen. De dienst ondersteunt monitoring, regeling, automatisering, beveiliging of optimalisatie van het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDeze technologiedienst wordt doorgaans geleverd of ondersteund door één of meer operationele systemen, zoals besturingssystemen, monitoringplatformen, SCADA-voorzieningen, gateways of lokale controllers. De dienst kan samenhangen met andere technologiediensten voor telemetrie, analyse, dispatch, beveiliging en protocolvertaling.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nDe dienst levert meet-, status-, gebeurtenis- en prestatiegegevens aan informatievoorzieningen voor registratie, analyse, rapportage en gegevensuitwisseling.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nDe dienst heeft betrekking op windturbines en bijbehorende mechanische, elektrische en regeltechnische componenten."
+    },
+    {
+      "id": 6775,
+      "name": "Batterijbeheersysteem",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_SystemSoftware",
+      "note": "Beschrijving:\n\nBatterijbeheersysteem is een operationeel systeem binnen de sturingsvoorzieningen. Het systeem ondersteunt de operationele besturing, bewaking, automatisering of beveiliging van fysieke voorzieningen in het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDit operationele systeem realiseert of ondersteunt technologiediensten voor monitoring, regeling, dispatch, beveiliging, telemetrie, integratie of optimalisatie. Het kan samenwerken met andere operationele systemen en gateways om lokale sturing en centrale coördinatie op elkaar aan te sluiten.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nHet systeem wisselt operationele informatie en besturingsinformatie uit met informatievoorzieningen voor planning, coördinatie, analyse, gegevensdeling en verantwoording. De uitgewisselde informatie kan worden gebruikt voor planning, analyse, marktprocessen, rapportage, gegevensuitwisseling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nHet systeem monitort, bestuurt of beveiligt batterijen en energieopslagsystemen, inclusief laadstatus, laad- en ontlaadgedrag, beschikbaarheid en gezondheidstoestand."
+    },
+    {
+      "id": 6767,
+      "name": "Brandstofcelbesturingssysteem",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_SystemSoftware",
+      "note": "Beschrijving:\n\nBrandstofcelbesturingssysteem is een operationeel systeem binnen de sturingsvoorzieningen. Het systeem ondersteunt de operationele besturing, bewaking, automatisering of beveiliging van fysieke voorzieningen in het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDit operationele systeem realiseert of ondersteunt technologiediensten voor monitoring, regeling, dispatch, beveiliging, telemetrie, integratie of optimalisatie. Het kan samenwerken met andere operationele systemen en gateways om lokale sturing en centrale coördinatie op elkaar aan te sluiten.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nHet systeem gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug. De uitgewisselde informatie kan worden gebruikt voor planning, analyse, marktprocessen, rapportage, gegevensuitwisseling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nHet systeem monitort, bestuurt of beveiligt waterstofvoorzieningen, elektrolysers, brandstofcellen en bijbehorende conversie- en toevoerinstallaties."
+    },
+    {
+      "id": 6765,
+      "name": "Compressorbesturingseenheid",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_SystemSoftware",
+      "note": "Beschrijving:\n\nCompressorbesturingseenheid is een operationeel systeem binnen de sturingsvoorzieningen. Het systeem ondersteunt de operationele besturing, bewaking, automatisering of beveiliging van fysieke voorzieningen in het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDit operationele systeem realiseert of ondersteunt technologiediensten voor monitoring, regeling, dispatch, beveiliging, telemetrie, integratie of optimalisatie. Het kan samenwerken met andere operationele systemen en gateways om lokale sturing en centrale coördinatie op elkaar aan te sluiten.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nHet systeem gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug. De uitgewisselde informatie kan worden gebruikt voor planning, analyse, marktprocessen, rapportage, gegevensuitwisseling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nHet systeem monitort, bestuurt of beveiligt gas-, waterstof-, warmte- of CO₂-infrastructuur, zoals leidingen, compressoren, pompen, kleppen en druk- of stroommeetpunten."
+    },
+    {
+      "id": 6763,
+      "name": "Conversieprocescontroller",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_SystemSoftware",
+      "note": "Beschrijving:\n\nConversieprocescontroller is een operationeel systeem binnen de sturingsvoorzieningen. Het systeem ondersteunt de operationele besturing, bewaking, automatisering of beveiliging van fysieke voorzieningen in het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDit operationele systeem realiseert of ondersteunt technologiediensten voor monitoring, regeling, dispatch, beveiliging, telemetrie, integratie of optimalisatie. Het kan samenwerken met andere operationele systemen en gateways om lokale sturing en centrale coördinatie op elkaar aan te sluiten.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nHet systeem gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug. De uitgewisselde informatie kan worden gebruikt voor planning, analyse, marktprocessen, rapportage, gegevensuitwisseling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nHet systeem monitort, bestuurt of beveiligt fysieke assets en infrastructuur waarop operationele monitoring, regeling, beveiliging of aansturing betrekking heeft."
+    },
+    {
+      "id": 6868,
+      "name": "Elektrolyserbesturingssysteem",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_SystemSoftware",
+      "note": "Beschrijving:\n\nElektrolyserbesturingssysteem is een operationeel systeem binnen de sturingsvoorzieningen. Het systeem ondersteunt de operationele besturing, bewaking, automatisering of beveiliging van fysieke voorzieningen in het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDit operationele systeem realiseert of ondersteunt technologiediensten voor monitoring, regeling, dispatch, beveiliging, telemetrie, integratie of optimalisatie. Het kan samenwerken met andere operationele systemen en gateways om lokale sturing en centrale coördinatie op elkaar aan te sluiten.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nHet systeem gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug. De uitgewisselde informatie kan worden gebruikt voor planning, analyse, marktprocessen, rapportage, gegevensuitwisseling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nHet systeem monitort, bestuurt of beveiligt waterstofvoorzieningen, elektrolysers, brandstofcellen en bijbehorende conversie- en toevoerinstallaties."
+    },
+    {
+      "id": 6776,
+      "name": "Energiecentralesysteem",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_SystemSoftware",
+      "note": "Beschrijving:\n\nEnergiecentralesysteem is een operationeel systeem binnen de sturingsvoorzieningen. Het systeem ondersteunt de operationele besturing, bewaking, automatisering of beveiliging van fysieke voorzieningen in het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDit operationele systeem realiseert of ondersteunt technologiediensten voor monitoring, regeling, dispatch, beveiliging, telemetrie, integratie of optimalisatie. Het kan samenwerken met andere operationele systemen en gateways om lokale sturing en centrale coördinatie op elkaar aan te sluiten.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nHet systeem wisselt operationele informatie en besturingsinformatie uit met informatievoorzieningen voor planning, coördinatie, analyse, gegevensdeling en verantwoording. De uitgewisselde informatie kan worden gebruikt voor planning, analyse, marktprocessen, rapportage, gegevensuitwisseling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nHet systeem monitort, bestuurt of beveiligt opwekkingsinstallaties, generatoren, turbines en energiecentrales."
+    },
+    {
+      "id": 6837,
+      "name": "Energieopslagbesturingssysteem",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_SystemSoftware",
+      "note": "Beschrijving:\n\nEnergieopslagbesturingssysteem is een operationeel systeem binnen de sturingsvoorzieningen. Het systeem ondersteunt de operationele besturing, bewaking, automatisering of beveiliging van fysieke voorzieningen in het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDit operationele systeem realiseert of ondersteunt technologiediensten voor monitoring, regeling, dispatch, beveiliging, telemetrie, integratie of optimalisatie. Het kan samenwerken met andere operationele systemen en gateways om lokale sturing en centrale coördinatie op elkaar aan te sluiten.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nHet systeem gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug. De uitgewisselde informatie kan worden gebruikt voor planning, analyse, marktprocessen, rapportage, gegevensuitwisseling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nHet systeem monitort, bestuurt of beveiligt batterijen en energieopslagsystemen, inclusief laadstatus, laad- en ontlaadgedrag, beschikbaarheid en gezondheidstoestand."
+    },
+    {
+      "id": 6838,
+      "name": "Gebouwbeheersysteem",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_SystemSoftware",
+      "note": "Beschrijving:\n\nGebouwbeheersysteem is een operationeel systeem binnen de sturingsvoorzieningen. Het systeem ondersteunt de operationele besturing, bewaking, automatisering of beveiliging van fysieke voorzieningen in het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDit operationele systeem realiseert of ondersteunt technologiediensten voor monitoring, regeling, dispatch, beveiliging, telemetrie, integratie of optimalisatie. Het kan samenwerken met andere operationele systemen en gateways om lokale sturing en centrale coördinatie op elkaar aan te sluiten.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nHet systeem wisselt operationele informatie en besturingsinformatie uit met informatievoorzieningen voor planning, coördinatie, analyse, gegevensdeling en verantwoording. De uitgewisselde informatie kan worden gebruikt voor planning, analyse, marktprocessen, rapportage, gegevensuitwisseling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nHet systeem monitort, bestuurt of beveiligt gebouwgebonden installaties, warmte- en koudevoorzieningen, HVAC-systemen, verlichting en lokale energiegebruikers."
+    },
+    {
+      "id": 6770,
+      "name": "Generatorbesturingseenheid",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_SystemSoftware",
+      "note": "Beschrijving:\n\nGeneratorbesturingseenheid is een operationeel systeem binnen de sturingsvoorzieningen. Het systeem ondersteunt de operationele besturing, bewaking, automatisering of beveiliging van fysieke voorzieningen in het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDit operationele systeem realiseert of ondersteunt technologiediensten voor monitoring, regeling, dispatch, beveiliging, telemetrie, integratie of optimalisatie. Het kan samenwerken met andere operationele systemen en gateways om lokale sturing en centrale coördinatie op elkaar aan te sluiten.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nHet systeem gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug. De uitgewisselde informatie kan worden gebruikt voor planning, analyse, marktprocessen, rapportage, gegevensuitwisseling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nHet systeem monitort, bestuurt of beveiligt opwekkingsinstallaties, generatoren, turbines en energiecentrales."
+    },
+    {
+      "id": 6867,
+      "name": "Industrieel thermisch besturingssysteem",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_SystemSoftware",
+      "note": "Beschrijving:\n\nIndustrieel thermisch besturingssysteem is een operationeel systeem binnen de sturingsvoorzieningen. Het systeem ondersteunt de operationele besturing, bewaking, automatisering of beveiliging van fysieke voorzieningen in het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDit operationele systeem realiseert of ondersteunt technologiediensten voor monitoring, regeling, dispatch, beveiliging, telemetrie, integratie of optimalisatie. Het kan samenwerken met andere operationele systemen en gateways om lokale sturing en centrale coördinatie op elkaar aan te sluiten.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nHet systeem gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug. De uitgewisselde informatie kan worden gebruikt voor planning, analyse, marktprocessen, rapportage, gegevensuitwisseling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nHet systeem monitort, bestuurt of beveiligt gebouwgebonden installaties, warmte- en koudevoorzieningen, HVAC-systemen, verlichting en lokale energiegebruikers."
+    },
+    {
+      "id": 6762,
+      "name": "Industriële pompcontroller",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_SystemSoftware",
+      "note": "Beschrijving:\n\nIndustriële pompcontroller is een operationeel systeem binnen de sturingsvoorzieningen. Het systeem ondersteunt de operationele besturing, bewaking, automatisering of beveiliging van fysieke voorzieningen in het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDit operationele systeem realiseert of ondersteunt technologiediensten voor monitoring, regeling, dispatch, beveiliging, telemetrie, integratie of optimalisatie. Het kan samenwerken met andere operationele systemen en gateways om lokale sturing en centrale coördinatie op elkaar aan te sluiten.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nHet systeem gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug. De uitgewisselde informatie kan worden gebruikt voor planning, analyse, marktprocessen, rapportage, gegevensuitwisseling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nHet systeem monitort, bestuurt of beveiligt fysieke assets en infrastructuur waarop operationele monitoring, regeling, beveiliging of aansturing betrekking heeft."
+    },
+    {
+      "id": 6759,
+      "name": "IoT-platformgateway",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_SystemSoftware",
+      "note": "Beschrijving:\n\nIoT-platformgateway is een operationeel systeem binnen de sturingsvoorzieningen. Het systeem ondersteunt de operationele besturing, bewaking, automatisering of beveiliging van fysieke voorzieningen in het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDit operationele systeem realiseert of ondersteunt technologiediensten voor monitoring, regeling, dispatch, beveiliging, telemetrie, integratie of optimalisatie. Het kan samenwerken met andere operationele systemen en gateways om lokale sturing en centrale coördinatie op elkaar aan te sluiten.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nHet systeem wisselt operationele informatie en besturingsinformatie uit met informatievoorzieningen voor planning, coördinatie, analyse, gegevensdeling en verantwoording. De uitgewisselde informatie kan worden gebruikt voor planning, analyse, marktprocessen, rapportage, gegevensuitwisseling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nHet systeem monitort, bestuurt of beveiligt sensoren, veldapparaten, meetpunten en lokale automatiseringscomponenten in de fysieke infrastructuur."
+    },
+    {
+      "id": 6768,
+      "name": "IoT-sensorgateway",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_SystemSoftware",
+      "note": "Beschrijving:\n\nIoT-sensorgateway is een operationeel systeem binnen de sturingsvoorzieningen. Het systeem ondersteunt de operationele besturing, bewaking, automatisering of beveiliging van fysieke voorzieningen in het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDit operationele systeem realiseert of ondersteunt technologiediensten voor monitoring, regeling, dispatch, beveiliging, telemetrie, integratie of optimalisatie. Het kan samenwerken met andere operationele systemen en gateways om lokale sturing en centrale coördinatie op elkaar aan te sluiten.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nHet systeem levert meet-, status-, gebeurtenis- en prestatiegegevens aan informatievoorzieningen voor registratie, analyse, rapportage en gegevensuitwisseling. De uitgewisselde informatie kan worden gebruikt voor planning, analyse, marktprocessen, rapportage, gegevensuitwisseling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nHet systeem monitort, bestuurt of beveiligt sensoren, veldapparaten, meetpunten en lokale automatiseringscomponenten in de fysieke infrastructuur."
+    },
+    {
+      "id": 6766,
+      "name": "Koolstofafvangbesturingssysteem",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_SystemSoftware",
+      "note": "Beschrijving:\n\nKoolstofafvangbesturingssysteem is een operationeel systeem binnen de sturingsvoorzieningen. Het systeem ondersteunt de operationele besturing, bewaking, automatisering of beveiliging van fysieke voorzieningen in het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDit operationele systeem realiseert of ondersteunt technologiediensten voor monitoring, regeling, dispatch, beveiliging, telemetrie, integratie of optimalisatie. Het kan samenwerken met andere operationele systemen en gateways om lokale sturing en centrale coördinatie op elkaar aan te sluiten.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nHet systeem gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug. De uitgewisselde informatie kan worden gebruikt voor planning, analyse, marktprocessen, rapportage, gegevensuitwisseling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nHet systeem monitort, bestuurt of beveiligt CO₂-afvang-, compressie- en opslagvoorzieningen die onderdeel zijn van energieproductie en conversie."
+    },
+    {
+      "id": 6836,
+      "name": "Netbesturingssysteem",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_SystemSoftware",
+      "note": "Beschrijving:\n\nNetbesturingssysteem is een operationeel systeem binnen de sturingsvoorzieningen. Het systeem ondersteunt de operationele besturing, bewaking, automatisering of beveiliging van fysieke voorzieningen in het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDit operationele systeem realiseert of ondersteunt technologiediensten voor monitoring, regeling, dispatch, beveiliging, telemetrie, integratie of optimalisatie. Het kan samenwerken met andere operationele systemen en gateways om lokale sturing en centrale coördinatie op elkaar aan te sluiten.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nHet systeem gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug. De uitgewisselde informatie kan worden gebruikt voor planning, analyse, marktprocessen, rapportage, gegevensuitwisseling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nHet systeem monitort, bestuurt of beveiligt netcomponenten en elektrische infrastructuur, zoals transformatoren, stations, kabels, lijnen, schakelinstallaties en beveiligingsapparatuur."
+    },
+    {
+      "id": 6931,
+      "name": "Operationele systemen",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_SystemSoftware",
+      "note": "Beschrijving:\n\nOperationele systemen zijn systemen binnen de sturingsvoorzieningen die fysieke assets bewaken, aansturen, beveiligen of optimaliseren. Zij vormen de systeemmatige laag tussen informatievoorzieningen en fysieke voorzieningen.\n\nRelatie met operationele systemen en technologiediensten:\n\nOperationele systemen leveren of ondersteunen operationele technologiediensten zoals monitoring, telemetrie, regeling, dispatch, foutisolatie, beveiliging en protocolvertaling. Zij kunnen centraal, decentraal of lokaal zijn ingericht.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nOperationele systemen leveren meet-, status-, gebeurtenis- en prestatieinformatie aan informatievoorzieningen en gebruiken planningen, prognoses, markt- en contractinformatie, beleidskaders en autorisatie- of toegangscondities als input voor besturing.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nOperationele systemen monitoren, coördineren en sturen fysieke voorzieningen zoals aansluitingen, meters, netcomponenten, installaties, batterijen, turbines, pompen, warmtesystemen en waterstof- of CO₂-infrastructuur."
+    },
+    {
+      "id": 6839,
+      "name": "Pijpleidingbewakingssysteem",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_SystemSoftware",
+      "note": "Beschrijving:\n\nPijpleidingbewakingssysteem is een operationeel systeem binnen de sturingsvoorzieningen. Het systeem ondersteunt de operationele besturing, bewaking, automatisering of beveiliging van fysieke voorzieningen in het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDit operationele systeem realiseert of ondersteunt technologiediensten voor monitoring, regeling, dispatch, beveiliging, telemetrie, integratie of optimalisatie. Het kan samenwerken met andere operationele systemen en gateways om lokale sturing en centrale coördinatie op elkaar aan te sluiten.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nHet systeem levert meet-, status-, gebeurtenis- en prestatiegegevens aan informatievoorzieningen voor registratie, analyse, rapportage en gegevensuitwisseling. De uitgewisselde informatie kan worden gebruikt voor planning, analyse, marktprocessen, rapportage, gegevensuitwisseling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nHet systeem monitort, bestuurt of beveiligt gas-, waterstof-, warmte- of CO₂-infrastructuur, zoals leidingen, compressoren, pompen, kleppen en druk- of stroommeetpunten."
+    },
+    {
+      "id": 6835,
+      "name": "Slimme-meetsysteem",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_SystemSoftware",
+      "note": "Beschrijving:\n\nSlimme-meetsysteem is een operationeel systeem binnen de sturingsvoorzieningen. Het systeem ondersteunt de operationele besturing, bewaking, automatisering of beveiliging van fysieke voorzieningen in het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDit operationele systeem realiseert of ondersteunt technologiediensten voor monitoring, regeling, dispatch, beveiliging, telemetrie, integratie of optimalisatie. Het kan samenwerken met andere operationele systemen en gateways om lokale sturing en centrale coördinatie op elkaar aan te sluiten.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nHet systeem levert meet-, status-, gebeurtenis- en prestatiegegevens aan informatievoorzieningen voor registratie, analyse, rapportage en gegevensuitwisseling. De uitgewisselde informatie kan worden gebruikt voor planning, analyse, marktprocessen, rapportage, gegevensuitwisseling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nHet systeem monitort, bestuurt of beveiligt meetinrichtingen, slimme meters en lokale meetpunten bij aansluitingen, installaties en gebruikers."
+    },
+    {
+      "id": 6761,
+      "name": "Slimme-woningcontroller",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_SystemSoftware",
+      "note": "Beschrijving:\n\nSlimme-woningcontroller is een operationeel systeem binnen de sturingsvoorzieningen. Het systeem ondersteunt de operationele besturing, bewaking, automatisering of beveiliging van fysieke voorzieningen in het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDit operationele systeem realiseert of ondersteunt technologiediensten voor monitoring, regeling, dispatch, beveiliging, telemetrie, integratie of optimalisatie. Het kan samenwerken met andere operationele systemen en gateways om lokale sturing en centrale coördinatie op elkaar aan te sluiten.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nHet systeem gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug. De uitgewisselde informatie kan worden gebruikt voor planning, analyse, marktprocessen, rapportage, gegevensuitwisseling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nHet systeem monitort, bestuurt of beveiligt gebouwgebonden installaties, warmte- en koudevoorzieningen, HVAC-systemen, verlichting en lokale energiegebruikers."
+    },
+    {
+      "id": 6772,
+      "name": "Stationsautomatiseringssysteem",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_SystemSoftware",
+      "note": "Beschrijving:\n\nStationsautomatiseringssysteem is een operationeel systeem binnen de sturingsvoorzieningen. Het systeem ondersteunt de operationele besturing, bewaking, automatisering of beveiliging van fysieke voorzieningen in het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDit operationele systeem realiseert of ondersteunt technologiediensten voor monitoring, regeling, dispatch, beveiliging, telemetrie, integratie of optimalisatie. Het kan samenwerken met andere operationele systemen en gateways om lokale sturing en centrale coördinatie op elkaar aan te sluiten.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nHet systeem wisselt operationele informatie en besturingsinformatie uit met informatievoorzieningen voor planning, coördinatie, analyse, gegevensdeling en verantwoording. De uitgewisselde informatie kan worden gebruikt voor planning, analyse, marktprocessen, rapportage, gegevensuitwisseling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nHet systeem monitort, bestuurt of beveiligt netcomponenten en elektrische infrastructuur, zoals transformatoren, stations, kabels, lijnen, schakelinstallaties en beveiligingsapparatuur."
+    },
+    {
+      "id": 6764,
+      "name": "Thermische-energiecontroller",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_SystemSoftware",
+      "note": "Beschrijving:\n\nThermische-energiecontroller is een operationeel systeem binnen de sturingsvoorzieningen. Het systeem ondersteunt de operationele besturing, bewaking, automatisering of beveiliging van fysieke voorzieningen in het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDit operationele systeem realiseert of ondersteunt technologiediensten voor monitoring, regeling, dispatch, beveiliging, telemetrie, integratie of optimalisatie. Het kan samenwerken met andere operationele systemen en gateways om lokale sturing en centrale coördinatie op elkaar aan te sluiten.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nHet systeem gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug. De uitgewisselde informatie kan worden gebruikt voor planning, analyse, marktprocessen, rapportage, gegevensuitwisseling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nHet systeem monitort, bestuurt of beveiligt gebouwgebonden installaties, warmte- en koudevoorzieningen, HVAC-systemen, verlichting en lokale energiegebruikers."
+    },
+    {
+      "id": 6769,
+      "name": "Transformatorbewakingssysteem",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_SystemSoftware",
+      "note": "Beschrijving:\n\nTransformatorbewakingssysteem is een operationeel systeem binnen de sturingsvoorzieningen. Het systeem ondersteunt de operationele besturing, bewaking, automatisering of beveiliging van fysieke voorzieningen in het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDit operationele systeem realiseert of ondersteunt technologiediensten voor monitoring, regeling, dispatch, beveiliging, telemetrie, integratie of optimalisatie. Het kan samenwerken met andere operationele systemen en gateways om lokale sturing en centrale coördinatie op elkaar aan te sluiten.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nHet systeem levert meet-, status-, gebeurtenis- en prestatiegegevens aan informatievoorzieningen voor registratie, analyse, rapportage en gegevensuitwisseling. De uitgewisselde informatie kan worden gebruikt voor planning, analyse, marktprocessen, rapportage, gegevensuitwisseling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nHet systeem monitort, bestuurt of beveiligt netcomponenten en elektrische infrastructuur, zoals transformatoren, stations, kabels, lijnen, schakelinstallaties en beveiligingsapparatuur."
+    },
+    {
+      "id": 6870,
+      "name": "Transmissie-SCADA-knooppunt",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_SystemSoftware",
+      "note": "Beschrijving:\n\nTransmissie-SCADA-knooppunt is een operationeel systeem binnen de sturingsvoorzieningen. Het systeem ondersteunt de operationele besturing, bewaking, automatisering of beveiliging van fysieke voorzieningen in het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDit operationele systeem realiseert of ondersteunt technologiediensten voor monitoring, regeling, dispatch, beveiliging, telemetrie, integratie of optimalisatie. Het kan samenwerken met andere operationele systemen en gateways om lokale sturing en centrale coördinatie op elkaar aan te sluiten.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nHet systeem wisselt operationele informatie en besturingsinformatie uit met informatievoorzieningen voor planning, coördinatie, analyse, gegevensdeling en verantwoording. De uitgewisselde informatie kan worden gebruikt voor planning, analyse, marktprocessen, rapportage, gegevensuitwisseling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nHet systeem monitort, bestuurt of beveiligt netcomponenten en elektrische infrastructuur, zoals transformatoren, stations, kabels, lijnen, schakelinstallaties en beveiligingsapparatuur."
+    },
+    {
+      "id": 6773,
+      "name": "Turbinebesturingssysteem",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_SystemSoftware",
+      "note": "Beschrijving:\n\nTurbinebesturingssysteem is een operationeel systeem binnen de sturingsvoorzieningen. Het systeem ondersteunt de operationele besturing, bewaking, automatisering of beveiliging van fysieke voorzieningen in het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDit operationele systeem realiseert of ondersteunt technologiediensten voor monitoring, regeling, dispatch, beveiliging, telemetrie, integratie of optimalisatie. Het kan samenwerken met andere operationele systemen en gateways om lokale sturing en centrale coördinatie op elkaar aan te sluiten.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nHet systeem gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug. De uitgewisselde informatie kan worden gebruikt voor planning, analyse, marktprocessen, rapportage, gegevensuitwisseling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nHet systeem monitort, bestuurt of beveiligt windturbines en bijbehorende mechanische, elektrische en regeltechnische componenten."
+    },
+    {
+      "id": 6758,
+      "name": "Veiligheids-PLC",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_SystemSoftware",
+      "note": "Beschrijving:\n\nVeiligheids-PLC is een operationeel systeem binnen de sturingsvoorzieningen. Het systeem ondersteunt de operationele besturing, bewaking, automatisering of beveiliging van fysieke voorzieningen in het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDit operationele systeem realiseert of ondersteunt technologiediensten voor monitoring, regeling, dispatch, beveiliging, telemetrie, integratie of optimalisatie. Het kan samenwerken met andere operationele systemen en gateways om lokale sturing en centrale coördinatie op elkaar aan te sluiten.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nHet systeem levert veiligheids-, alarm- en afwijkingsinformatie aan informatievoorzieningen en gebruikt afgesproken veiligheids- en operationele kaders. De uitgewisselde informatie kan worden gebruikt voor planning, analyse, marktprocessen, rapportage, gegevensuitwisseling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nHet systeem monitort, bestuurt of beveiligt veiligheidsvoorzieningen, beveiligingskringen, actuatoren en fysieke installaties die veilig moeten worden bewaakt of afgeschakeld."
+    },
+    {
+      "id": 6757,
+      "name": "Vermogenselektronica-besturingseenheid",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_SystemSoftware",
+      "note": "Beschrijving:\n\nVermogenselektronica-besturingseenheid is een operationeel systeem binnen de sturingsvoorzieningen. Het systeem ondersteunt de operationele besturing, bewaking, automatisering of beveiliging van fysieke voorzieningen in het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDit operationele systeem realiseert of ondersteunt technologiediensten voor monitoring, regeling, dispatch, beveiliging, telemetrie, integratie of optimalisatie. Het kan samenwerken met andere operationele systemen en gateways om lokale sturing en centrale coördinatie op elkaar aan te sluiten.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nHet systeem gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug. De uitgewisselde informatie kan worden gebruikt voor planning, analyse, marktprocessen, rapportage, gegevensuitwisseling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nHet systeem monitort, bestuurt of beveiligt gas-, waterstof-, warmte- of CO₂-infrastructuur, zoals leidingen, compressoren, pompen, kleppen en druk- of stroommeetpunten."
+    },
+    {
+      "id": 6760,
+      "name": "Verwarmings- en koelingsbesturingseenheid",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_SystemSoftware",
+      "note": "Beschrijving:\n\nVerwarmings- en koelingsbesturingseenheid is een operationeel systeem binnen de sturingsvoorzieningen. Het systeem ondersteunt de operationele besturing, bewaking, automatisering of beveiliging van fysieke voorzieningen in het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDit operationele systeem realiseert of ondersteunt technologiediensten voor monitoring, regeling, dispatch, beveiliging, telemetrie, integratie of optimalisatie. Het kan samenwerken met andere operationele systemen en gateways om lokale sturing en centrale coördinatie op elkaar aan te sluiten.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nHet systeem gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug. De uitgewisselde informatie kan worden gebruikt voor planning, analyse, marktprocessen, rapportage, gegevensuitwisseling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nHet systeem monitort, bestuurt of beveiligt gebouwgebonden installaties, warmte- en koudevoorzieningen, HVAC-systemen, verlichting en lokale energiegebruikers."
+    },
+    {
+      "id": 6771,
+      "name": "Waterstofbesturingssysteem",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_SystemSoftware",
+      "note": "Beschrijving:\n\nWaterstofbesturingssysteem is een operationeel systeem binnen de sturingsvoorzieningen. Het systeem ondersteunt de operationele besturing, bewaking, automatisering of beveiliging van fysieke voorzieningen in het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDit operationele systeem realiseert of ondersteunt technologiediensten voor monitoring, regeling, dispatch, beveiliging, telemetrie, integratie of optimalisatie. Het kan samenwerken met andere operationele systemen en gateways om lokale sturing en centrale coördinatie op elkaar aan te sluiten.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nHet systeem gebruikt besturingsinformatie zoals planning, prognoses, marktuitkomsten en operationele kaders uit informatievoorzieningen en levert uitvoerings- en statusinformatie terug. De uitgewisselde informatie kan worden gebruikt voor planning, analyse, marktprocessen, rapportage, gegevensuitwisseling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nHet systeem monitort, bestuurt of beveiligt waterstofvoorzieningen, elektrolysers, brandstofcellen en bijbehorende conversie- en toevoerinstallaties."
+    },
+    {
+      "id": 6774,
+      "name": "Zonne-omvormer- en monitoringsysteem",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_SystemSoftware",
+      "note": "Beschrijving:\n\nZonne-omvormer- en monitoringsysteem is een operationeel systeem binnen de sturingsvoorzieningen. Het systeem ondersteunt de operationele besturing, bewaking, automatisering of beveiliging van fysieke voorzieningen in het energiesysteem.\n\nRelatie met operationele systemen en technologiediensten:\n\nDit operationele systeem realiseert of ondersteunt technologiediensten voor monitoring, regeling, dispatch, beveiliging, telemetrie, integratie of optimalisatie. Het kan samenwerken met andere operationele systemen en gateways om lokale sturing en centrale coördinatie op elkaar aan te sluiten.\n\nRelatie met bovenliggende informatievoorzieningen:\n\nHet systeem levert meet-, status-, gebeurtenis- en prestatiegegevens aan informatievoorzieningen voor registratie, analyse, rapportage en gegevensuitwisseling. De uitgewisselde informatie kan worden gebruikt voor planning, analyse, marktprocessen, rapportage, gegevensuitwisseling en verantwoording.\n\nRelatie met onderliggende fysieke voorzieningen:\n\nHet systeem monitort, bestuurt of beveiligt zonnepanelen, omvormers en aansluiting op het elektriciteitsnet."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+
+<html lang="nl"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>NEDRA — Afstemming</title><link href="../../assets/css/nedra.css" rel="stylesheet"/></head><body><div class="page">
+<header class="hero"><div class="container hero-inner"><img alt="NEDRA logo" class="hero-logo" src="../../assets/images/nedra-logo.png"/><div class="hero-copy"><div class="eyebrow">Afstemming</div><h1>Van gedeelde context naar gedeelde betekenis</h1><p>Afstemming maakt zichtbaar waar partijen dezelfde taal, dezelfde context en dezelfde modellen nodig hebben om informatie betrouwbaar te kunnen gebruiken.</p><div class="hero-points"><a class="hero-point" href="ketencontexten/index.html"><strong>Ketencontexten</strong><span>Welke capabilities, objecten en rollen zijn relevant?</span></a><a class="hero-point" href="semantisch/index.html"><strong>Semantische afspraken</strong><span>Wat betekent de gedeelde informatie?</span></a><a class="hero-point" href="modellen/index.html"><strong>Modellen</strong><span>Welke structuur gebruiken we?</span></a></div></div></div></header>
+<nav aria-label="Navigatie" class="nav"><div class="container">
+<a class="nav-home" href="../../index.html">Hoofdpagina</a>
+<a class="nav-section" href="../raamwerk/index.html">Raamwerk</a>
+<a class="nav-section" href="../samenwerking/index.html">Samenwerking</a>
+<a class="nav-section active" href="index.html">Afstemming</a>
+<a class="nav-section" href="../realisatie/index.html">Realisatie</a>
+</div></nav><section aria-label="Uitleg en modelgegevens" class="source-of-truth"><div class="container"><div class="source-of-truth-panel"><div class="source-of-truth-label">Uitleg bij het NEDRA-raamwerk</div><p>Deze pagina beschrijft de denkwijze en samenhang. Voor namen, modelhiërarchie, actuele relaties en status zijn uitsluitend de <strong>EA-registers</strong> leidend.</p><a class="source-of-truth-link" href="../catalogi/index.html">Open de actuele modelregisters</a></div></div></section>
+<section class="white"><div class="container grid-2"><div><div class="section-label">Afstemming</div><h2>De brug tussen ketenlogica en realisatie</h2><p class="intro">Afstemming maakt zichtbaar waar partijen dezelfde taal, dezelfde context en dezelfde modellen nodig hebben om informatie betrouwbaar te kunnen gebruiken.</p><p>Deze laag bundelt drie vlakken uit het NEDRA-raamwerk. Samen laten zij zien welke inhoud nodig is om een ketenvraagstuk vanuit dit niveau te begrijpen, af te stemmen of realiseerbaar te maken.</p></div><figure class="figure zoomable-figure"><img alt="Ketencontexten" src="../../assets/images/diagram-ketencontexten.png"/><figcaption>Ketencontexten verbinden ketens, capabilities, informatie en rollen.</figcaption><span class="zoom-hint">Klik om te vergroten</span></figure></div></section>
+<section class="band"><div class="container"><div class="section-label">Onderdelen</div><h2>Drie vlakken binnen afstemming</h2><div class="group-grid"><article class="group-card"><img alt="" src="../../assets/images/icon-ketencontexten.png"/><h3>Ketencontexten</h3><p>Ketencontexten verbinden referentieketens met capabilities, objectinformatie en informatierollen.</p><div class="group-links"><a href="ketencontexten/index.html">Bekijk ketencontexten</a></div></article><article class="group-card orange"><img alt="" src="../../assets/images/icon-semantisch.png"/><h3>Semantische afspraken</h3><p>Semantische afspraken zorgen voor gedeelde begrippen, definities, objecten en informatiemodellen.</p><div class="group-links"><a href="semantisch/index.html">Bekijk semantische afspraken</a></div></article><article class="group-card"><img alt="" src="../../assets/images/icon-modellen.png"/><h3>Modellen</h3><p>Modelbouwblokken leggen taal, structuur en informatieproducten herbruikbaar vast.</p><div class="group-links"><a href="modellen/index.html">Bekijk modellen</a></div></article></div></div></section>
+<section class="practice-section"><div class="container"><div class="section-label">Praktijk</div><h2>Toepassing in de praktijk</h2><p class="intro">Gebruik deze laag om een praktijkcase vanuit het niveau van afstemming te positioneren en gericht door te verwijzen naar de juiste verdieping.</p><div class="practice-grid"><article class="practice-card"><img alt="" class="practice-card-icon" src="../../assets/images/icon-samenwerking.png"/><h3>Start bij de ketenvraag</h3><p>Bepaal welke samenwerking, afstemming of realisatievraag centraal staat.</p></article><article class="practice-card"><img alt="" class="practice-card-icon" src="../../assets/images/icon-afstemming.png"/><h3>Kies het juiste vlak</h3><p>Selecteer de onderliggende detailpagina die past bij de vraag.</p></article><article class="practice-card"><img alt="" class="practice-card-icon" src="../../assets/images/icon-realisatie.png"/><h3>Werk door naar toepassing</h3><p>Vertaal de inhoud naar afspraken, bouwblokken of een toepassingsprofiel.</p></article><article class="practice-card"><img alt="" class="practice-card-icon" src="../../assets/images/icon-bouwblokken.png"/><h3>Leg hergebruik vast</h3><p>Bepaal wat generiek terugvloeit naar NEDRA en wat specifiek blijft voor de case.</p></article></div></div></section>
+<footer class="foot"><div class="container"><div class="eyebrow">NEDRA</div><h2>Van gedeelde context naar gedeelde betekenis</h2><p>Deze pagina is onderdeel van de uitbreidbare NEDRA-kennislaag achter de hoofdpagina.</p></div></footer>
+</div><script>
+(function () {
+  function openZoomFigure(figure) {
+    var img = figure.querySelector('img');
+    if (!img) return;
+    var src = img.currentSrc || img.src;
+    var captionEl = figure.querySelector('figcaption');
+    var caption = captionEl ? captionEl.textContent.trim() : (img.alt || 'Diagram');
+    var viewer = window.open('', '_blank', 'width=1280,height=900,scrollbars=yes,resizable=yes');
+    if (!viewer) { window.open(src, '_blank'); return; }
+    var safeCaption = caption.replace(/</g, '&lt;');
+    viewer.document.open();
+    viewer.document.write('<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>' + safeCaption + '</title><style>html,body{margin:0;background:#082744;color:#fff;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;}body{min-height:100vh;display:grid;grid-template-rows:auto 1fr;}header{padding:18px 24px;border-bottom:6px solid #ef8c22;background:#0a4f75;}h1{font-size:1.05rem;margin:0;line-height:1.35}.viewer{display:grid;place-items:center;padding:24px;}img{max-width:96vw;max-height:86vh;background:#fff;box-shadow:0 20px 60px rgba(0,0,0,.35);}p{margin:8px 0 0;color:rgba(255,255,255,.72);font-size:.9rem}</style></head><body><header><h1>' + safeCaption + '</h1><p>Klik met rechts op de afbeelding om deze eventueel apart op te slaan.</p></header><main class="viewer"><img src="' + src + '" alt="' + (img.alt || caption).replace(/"/g, '&quot;') + '"></main></body></html>');
+    viewer.document.close();
+  }
+  document.querySelectorAll('figure.zoomable-figure').forEach(function (figure) {
+    if (!figure.querySelector('img')) return;
+    figure.setAttribute('tabindex', '0');
+    figure.setAttribute('role', 'button');
+    figure.setAttribute('aria-label', 'Open diagram in groot venster');
+    figure.addEventListener('click', function () { openZoomFigure(figure); });
+    figure.addEventListener('keydown', function (event) {
+      if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openZoomFigure(figure); }
+    });
+  });
+}());
+</script></body></html>

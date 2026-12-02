@@ -1,0 +1,43 @@
+
+/* NEDRA vier stappen: AI-skill en praktijkresultaten */
+.nedra-method-shortcuts{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0 24px}
+.nedra-method-shortcuts a{display:inline-flex;padding:10px 15px;border:1px solid #c9dfe9;text-decoration:none;background:#eef7fa;color:#135875;font-weight:700;font-size:.88rem}
+.nedra-method-shortcuts a:hover{background:#d9eef5}
+.nedra-skill-showcase,.nedra-example-outputs{padding:42px 0 28px!important;border-top:1px solid #dce8ed;margin-top:24px}
+.nedra-feature-label{text-transform:uppercase;letter-spacing:.13em;font-weight:850;font-size:.75rem;color:#c5741a;margin-bottom:7px}
+.nedra-skill-showcase>h2,.nedra-example-outputs>h2{font-size:clamp(1.7rem,3vw,2.4rem);line-height:1.2;color:#103c58;margin:2px 0 11px}
+.nedra-section-lead{max-width:980px;color:#516575;line-height:1.65;margin:0 0 23px;font-size:1rem}
+.nedra-skill-feature-grid{display:grid;grid-template-columns: minmax(0,0.93fr) minmax(0,1.07fr);gap:18px;align-items:stretch}
+.nedra-skill-download-pane,.nedra-skill-instruction-pane{border:1px solid #d3e2e8;padding:26px 28px;background:#fff;min-width:0}
+.nedra-skill-download-pane{background:linear-gradient(160deg,#ecf7f9,#fff 64%);border-top:5px solid #08858b}
+.nedra-skill-instruction-pane{border-top:5px solid #ee8b2c}
+.nedra-asset-eyebrow,.nedra-result-kind{font-size:.77rem;letter-spacing:.035em;text-transform:uppercase;color:#b56b1a;font-weight:800}
+.nedra-skill-download-pane h3,.nedra-skill-instruction-pane h3{font-size:1.35rem;margin:10px 0;color:#113e5d}
+.nedra-skill-download-pane p,.nedra-skill-instruction-pane p{color:#4d6270;line-height:1.65}
+.nedra-skill-download-pane code{font-size:.84em;background:#dcebef;padding:1px 5px}
+.nedra-download-link{display:inline-flex;align-items:center;gap:12px;text-decoration:none!important;background:#0a4b67;color:#fff!important;padding:12px 17px;font-weight:750;border:1px solid #0a4b67;line-height:1.35;max-width:100%;box-sizing:border-box}
+.nedra-download-link:hover,.nedra-download-link:focus{background:#126889;border-color:#126889}
+.nedra-download-link .nedra-download-icon{display:inline-grid;place-items:center;width:34px;height:34px;background:#ffffff24;border-radius:999px;font-size:1.4rem;line-height:1;flex:0 0 auto}
+.nedra-download-link small{display:block;color:#dbedf5;font-weight:500;font-size:.77rem;margin-top:3px}
+.nedra-download-main{margin-top:12px;width:100%;justify-content:flex-start;padding:18px}
+.nedra-skill-disclaimer{font-size:.85rem!important;color:#6b7981!important;margin-top:18px!important}
+.nedra-platform-block{padding:13px 0;border-top:1px solid #e6eef1}.nedra-platform-block:first-of-type{margin-top:10px}
+.nedra-platform-block h4{font-size:1.02rem;color:#0b5972;margin:0 0 8px}
+.nedra-platform-block ol{margin:0;padding-left:22px;color:#3b4e59;font-size:.91rem;line-height:1.56}
+.nedra-platform-block li{padding-left:3px;margin:6px 0}
+.nedra-install-note{font-size:.83rem!important;margin:12px 0 0}
+.nedra-starttip{margin-top:17px;padding:17px 20px;background:#eff6f8;border-left:4px solid #17819b;font-size:.91rem;color:#3d5967;line-height:1.6}
+.nedra-result-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.nedra-result-card{border:1px solid #d3e2e8;background:#fff;display:grid;grid-template-columns: minmax(0,.42fr) minmax(0,.58fr);min-width:0;overflow:hidden}
+.nedra-result-preview{display:flex;align-items:center;justify-content:center;padding:14px;background:#e8f0f3;min-height:228px}
+.nedra-result-preview img{max-width:100%;max-height:250px;height:auto;width:auto;object-fit:contain;box-shadow:0 4px 15px #1a3b5125}
+.nedra-result-text{padding:21px 19px;min-width:0;display:flex;flex-direction:column;align-items:flex-start}
+.nedra-result-text h3{font-size:1.17rem;line-height:1.25;color:#0f4565;margin:10px 0 8px}
+.nedra-result-text p{color:#506877;font-size:.88rem;line-height:1.55;margin:0 0 15px;flex:1}
+.nedra-result-text .nedra-download-link{font-size:.84rem;padding:10px 12px}.nedra-result-text .nedra-download-icon{width:24px;height:24px;font-size:1.1rem}
+.nedra-results-status{margin:17px 0 0;padding:14px 18px;font-size:.87rem;line-height:1.6;background:#f3f7f9;border-left:3px solid #678da3;color:#4f6472}
+@media (max-width:980px){.nedra-result-card{grid-template-columns:1fr}.nedra-result-preview{min-height:200px}.nedra-result-preview img{max-height:200px}}
+@media (max-width:770px){.nedra-skill-feature-grid,.nedra-result-grid{grid-template-columns:1fr}.nedra-result-card{grid-template-columns:minmax(0,.35fr) minmax(0,.65fr)}.nedra-result-preview img{max-height:230px}}
+@media (max-width:540px){.nedra-skill-download-pane,.nedra-skill-instruction-pane{padding:19px}.nedra-result-card{grid-template-columns:1fr}.nedra-result-preview{min-height:190px}.nedra-method-shortcuts a{flex:1;justify-content:center}.nedra-skill-showcase,.nedra-example-outputs{padding-top:30px!important}}
+
+.nedra-install-doc-link{margin:6px 0 0!important;font-size:.81rem!important}.nedra-install-doc-link a{color:#167391;text-decoration:underline;text-underline-offset:2px}

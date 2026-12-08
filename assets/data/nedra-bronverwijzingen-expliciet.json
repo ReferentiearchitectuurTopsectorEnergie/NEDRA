@@ -1,0 +1,3277 @@
+{
+  "sources": [
+    {
+      "id": "data-x",
+      "name": "Data-X",
+      "description": "Referentie voor gegevensdeling en gegevensuitwisseling.",
+      "officialLogo": "../../assets/images/bronlogos/data-x.png",
+      "officialSite": "https://www.ppc-ag.de/innovation/innovationsprojekte/energy-data-x/",
+      "logoAttribution": "Gestileerde transparante versie op basis van het publieke Energy Data-X-beeldmerk van PPC",
+      "logoTone": "licht"
+    },
+    {
+      "id": "usef",
+      "name": "USEF Energy",
+      "description": "Universal Smart Energy Framework (USEF Energy): referentiekader voor marktrollen, processen en interacties bij de handel en inzet van energieflexibiliteit.",
+      "officialLogo": "../../assets/images/bronlogos/usef.png",
+      "officialSite": "https://www.usef.energy/",
+      "logoAttribution": "Transparante, gestileerde USEF Energy-woordmerkvariant, gebaseerd op de publieke USEF-branding. Geen US Equestrian-logo; dit beeld is geen origineel uitgegeven artwork.",
+      "logoTone": "licht",
+      "focus": "USEF Energy (Universal Smart Energy Framework) biedt marktmodellen, rollen en afspraken voor het ontsluiten en verhandelen van flexibiliteit tussen onder andere aggregatoren en netbeheerders. De USEF Foundation beëindigde haar activiteiten op 1 juli 2021; de publicaties blijven beschikbaar als referentiekader."
+    },
+    {
+      "id": "nbility",
+      "name": "NBility",
+      "description": "Bedrijfsarchitectuurreferentie; editie 2.4 wordt in de EA-Notes expliciet genoemd.",
+      "officialLogo": "https://nbility.netbeheernederland.nl/assets/images/nbility-logo.svg",
+      "officialSite": "https://nbility.netbeheernederland.nl/",
+      "logoAttribution": "Officieel NBility-logo op website van Netbeheer Nederland",
+      "logoTone": "licht"
+    },
+    {
+      "id": "sgam",
+      "name": "SGAM",
+      "description": "Smart Grid Architecture Model, als referentiekader genoemd.",
+      "officialLogo": "../../assets/images/bronlogos/sgam.png",
+      "officialSite": "https://syc-se.iec.ch/deliveries/sgam-basics/",
+      "logoAttribution": "Gestileerde transparante abstractie van de SGAM-kubus op basis van de publieke IEC SGAM-basics-pagina",
+      "logoTone": "licht"
+    },
+    {
+      "id": "leap",
+      "name": "LEAP",
+      "description": "Als achterliggend referentiekader in de EA-Notes genoemd; specifieke editie niet vastgelegd.",
+      "officialLogo": "../../assets/images/bronlogos/sei.png",
+      "logoAttribution": "Gestileerde hoge-resolutievariant voor SEI als organisatie achter LEAP",
+      "logoTone": "licht"
+    },
+    {
+      "id": "mcsra",
+      "name": "MCSRA",
+      "description": "Als achterliggend architectuur- of referentiekader genoemd; specifieke editie niet vastgelegd.",
+      "officialLogo": "../../assets/images/bronlogos/osti.png",
+      "logoAttribution": "Gestileerde hoge-resolutievariant voor OSTI als publicerende organisatie achter MCSRA",
+      "logoTone": "licht"
+    },
+    {
+      "id": "gaia-x",
+      "name": "GAIA-X",
+      "description": "Als referentie voor dataruimten en federatieve gegevensdeling genoemd.",
+      "officialLogo": "../../assets/images/bronlogos/gaia-x.png",
+      "officialSite": "https://gaia-x.eu/",
+      "logoAttribution": "Gestileerde transparante versie in donkerblauw op basis van de publieke Gaia-X-identiteit",
+      "logoTone": "licht"
+    },
+    {
+      "id": "omega-x",
+      "name": "OMEGA-X",
+      "description": "Als referentie voor energiedataruimten genoemd.",
+      "officialLogo": "../../assets/images/bronlogos/omega-x.png",
+      "officialSite": "https://omega-x.eu/",
+      "logoAttribution": "Gestileerde zichtbare donkerblauwe variant voor OMEGA-X op transparante achtergrond",
+      "logoTone": "licht"
+    },
+    {
+      "id": "saref4ener",
+      "name": "SAREF4ENER",
+      "description": "Energiespecifieke uitbreiding van SAREF; versie niet vastgelegd.",
+      "officialLogo": "../../assets/images/bronlogos/saref4ener.png",
+      "officialSite": "https://saref.etsi.org/index.html",
+      "logoAttribution": "Gestileerde hoge-resolutievariant op basis van het publieke ETSI-logo en de SAREF4ENER-aanduiding",
+      "logoTone": "licht"
+    },
+    {
+      "id": "saref",
+      "name": "SAREF",
+      "description": "Semantische referentie voor slimme apparaten en het IoT-domein.",
+      "officialLogo": "../../assets/images/bronlogos/saref.png",
+      "officialSite": "https://ontocommons.eu/initiatives/etsi-saref",
+      "logoAttribution": "Gestileerde hoge-resolutievariant op basis van het publieke ETSI-logo en de SAREF-aanduiding",
+      "logoTone": "licht"
+    },
+    {
+      "id": "efi-s2",
+      "name": "EFI/S2",
+      "description": "Als referentie voor flexibiliteitsafstemming genoemd.",
+      "officialLogo": "../../assets/images/bronlogos/efi-s2.png",
+      "logoAttribution": "Gestileerde hoge-resolutievariant voor EFI/S2",
+      "logoTone": "licht"
+    },
+    {
+      "id": "openadr",
+      "name": "OpenADR",
+      "description": "Als referentie voor demand-response en eventgebaseerde berichtenuitwisseling genoemd.",
+      "officialLogo": "../../assets/images/bronlogos/openadr.png",
+      "officialSite": "https://www.openadr.org/members",
+      "logoAttribution": "Gestileerde hoge-resolutievariant op basis van een publiek OpenADR-logo",
+      "logoTone": "licht"
+    },
+    {
+      "id": "it-landschap-energiehubs",
+      "name": "IT-landschap energiehubs",
+      "description": "Documentatie en werkwijzen voor de digitale inrichting van energiehubs."
+    },
+    {
+      "id": "esdl",
+      "name": "ESDL",
+      "description": "Energy System Description Language als referentie voor energiesysteembeschrijvingen."
+    },
+    {
+      "id": "cim-cgmes",
+      "name": "CIM/CGMES",
+      "description": "Informatiemodellen voor energiesystemen en netinformatie; specifieke editie niet vastgelegd.",
+      "officialLogo": "../../assets/images/bronlogos/cim-cgmes.png",
+      "officialSite": "https://www.entsoe.eu/digital/common-information-model/cim-for-grid-models-exchange/",
+      "logoAttribution": "Gestileerde hoge-resolutievariant op basis van ENTSO-E-beeldmerk en CIM/CGMES-verwijzing",
+      "logoTone": "licht"
+    },
+    {
+      "id": "gue",
+      "name": "GUE",
+      "description": "Gegevensuitwisselingsentiteit en bijbehorende begrippen; een term in het referentiemodel, niet één vastgestelde publicatie."
+    },
+    {
+      "id": "dlms-cosem",
+      "name": "DLMS/COSEM",
+      "description": "Als referentie voor meetgegevens en interoperabiliteit genoemd.",
+      "officialLogo": "../../assets/images/bronlogos/dlms-cosem.png",
+      "officialSite": "https://www.dlms.com/",
+      "logoAttribution": "Gestileerde hogere-resolutievariant voor DLMS/COSEM met groter binnenblok",
+      "logoTone": "licht"
+    },
+    {
+      "id": "energiewet",
+      "name": "Energiewet",
+      "description": "Wettelijke bron. De site valideert geen specifieke juridische interpretatie of geldende consolidatie.",
+      "officialLogo": "../../assets/images/bronlogos/rijksoverheid.png",
+      "logoAttribution": "Gestileerde afbeelding van het Rijkswapen op een blauwe achtergrond, speciaal voor de bronvermelding Energiewet (illustratief; geen officieel vrijgegeven Rijksoverheid-logo).",
+      "logoRole": "overheid",
+      "logoPresentation": "Uniform afgerond vierkant, afgestemd op de standaard tegelweergave"
+    }
+  ],
+  "byElement": {
+    "{1FF16082-E5C8-571D-B5FF-A6373C9E4B75}": [
+      {
+        "id": "data-x",
+        "name": "Data-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "usef",
+        "name": "USEF",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "nbility",
+        "name": "NBility",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "sgam",
+        "name": "SGAM",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "leap",
+        "name": "LEAP",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "mcsra",
+        "name": "MCSRA",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "gaia-x",
+        "name": "GAIA-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "omega-x",
+        "name": "OMEGA-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "saref",
+        "name": "SAREF",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "efi-s2",
+        "name": "EFI/S2",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "openadr",
+        "name": "OpenADR",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      }
+    ],
+    "{2AB64C7E-8DC3-5702-89FD-454B9F3D8479}": [
+      {
+        "id": "data-x",
+        "name": "Data-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "usef",
+        "name": "USEF",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "nbility",
+        "name": "NBility",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "sgam",
+        "name": "SGAM",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "leap",
+        "name": "LEAP",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "mcsra",
+        "name": "MCSRA",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "gaia-x",
+        "name": "GAIA-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "omega-x",
+        "name": "OMEGA-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "saref",
+        "name": "SAREF",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "efi-s2",
+        "name": "EFI/S2",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "openadr",
+        "name": "OpenADR",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      }
+    ],
+    "{2C9917AA-08C9-5960-BBBE-1B3D8542CE2C}": [
+      {
+        "id": "data-x",
+        "name": "Data-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "usef",
+        "name": "USEF",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "nbility",
+        "name": "NBility",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "sgam",
+        "name": "SGAM",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "leap",
+        "name": "LEAP",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "mcsra",
+        "name": "MCSRA",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "gaia-x",
+        "name": "GAIA-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "omega-x",
+        "name": "OMEGA-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "saref",
+        "name": "SAREF",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "efi-s2",
+        "name": "EFI/S2",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "openadr",
+        "name": "OpenADR",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      }
+    ],
+    "{3E35D7E6-006E-51A2-B637-3A3D38613938}": [
+      {
+        "id": "data-x",
+        "name": "Data-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "usef",
+        "name": "USEF",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "nbility",
+        "name": "NBility",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "sgam",
+        "name": "SGAM",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "leap",
+        "name": "LEAP",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "mcsra",
+        "name": "MCSRA",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "gaia-x",
+        "name": "GAIA-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "omega-x",
+        "name": "OMEGA-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "saref",
+        "name": "SAREF",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "efi-s2",
+        "name": "EFI/S2",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "openadr",
+        "name": "OpenADR",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      }
+    ],
+    "{47D9D262-296B-58C4-AE8F-C66CD53E18F0}": [
+      {
+        "id": "data-x",
+        "name": "Data-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "usef",
+        "name": "USEF",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "nbility",
+        "name": "NBility",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "sgam",
+        "name": "SGAM",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "leap",
+        "name": "LEAP",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "mcsra",
+        "name": "MCSRA",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "gaia-x",
+        "name": "GAIA-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "omega-x",
+        "name": "OMEGA-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "saref",
+        "name": "SAREF",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "efi-s2",
+        "name": "EFI/S2",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "openadr",
+        "name": "OpenADR",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      }
+    ],
+    "{4DC2533F-B692-5E7C-BDDC-ABBF3207F7B3}": [
+      {
+        "id": "data-x",
+        "name": "Data-X",
+        "type": "herkomstvermelding",
+        "evidence": "OpenADR, GAIA-X en Data-X."
+      },
+      {
+        "id": "gaia-x",
+        "name": "GAIA-X",
+        "type": "herkomstvermelding",
+        "evidence": "OpenADR, GAIA-X en Data-X."
+      },
+      {
+        "id": "openadr",
+        "name": "OpenADR",
+        "type": "herkomstvermelding",
+        "evidence": "OpenADR, GAIA-X en Data-X."
+      },
+      {
+        "id": "gue",
+        "name": "GUE",
+        "type": "contextvermelding",
+        "evidence": "Deelnemer, data rechthebbende, identity provider, GUE, dataruimtebeheerder."
+      }
+    ],
+    "{50F6242D-87EA-5F57-BA95-8208B429CA05}": [
+      {
+        "id": "data-x",
+        "name": "Data-X",
+        "type": "herkomstvermelding",
+        "evidence": "Data-X, USEF en NBility 2.4."
+      },
+      {
+        "id": "usef",
+        "name": "USEF",
+        "type": "herkomstvermelding",
+        "evidence": "Data-X, USEF en NBility 2.4."
+      },
+      {
+        "id": "nbility",
+        "name": "NBility",
+        "type": "herkomstvermelding",
+        "evidence": "Data-X, USEF en NBility 2.4."
+      },
+      {
+        "id": "dlms-cosem",
+        "name": "DLMS/COSEM",
+        "type": "contextvermelding",
+        "evidence": "Semantisch: meetdataprofiel; technisch: DLMS/COSEM en rapportageprofiel."
+      }
+    ],
+    "{53532655-085F-5DAF-8803-3F8F8D7DF5C9}": [
+      {
+        "id": "data-x",
+        "name": "Data-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "usef",
+        "name": "USEF",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "nbility",
+        "name": "NBility",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "sgam",
+        "name": "SGAM",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "leap",
+        "name": "LEAP",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "mcsra",
+        "name": "MCSRA",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "gaia-x",
+        "name": "GAIA-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "omega-x",
+        "name": "OMEGA-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "saref",
+        "name": "SAREF",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "efi-s2",
+        "name": "EFI/S2",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "openadr",
+        "name": "OpenADR",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      }
+    ],
+    "{571CB466-D7AE-5973-821B-A2B19735955C}": [
+      {
+        "id": "data-x",
+        "name": "Data-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "usef",
+        "name": "USEF",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "nbility",
+        "name": "NBility",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "sgam",
+        "name": "SGAM",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "leap",
+        "name": "LEAP",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "mcsra",
+        "name": "MCSRA",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "gaia-x",
+        "name": "GAIA-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "omega-x",
+        "name": "OMEGA-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "saref",
+        "name": "SAREF",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "efi-s2",
+        "name": "EFI/S2",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "openadr",
+        "name": "OpenADR",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      }
+    ],
+    "{61B484DD-0C91-5350-BCC5-C946FC0939CE}": [
+      {
+        "id": "data-x",
+        "name": "Data-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "usef",
+        "name": "USEF",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "nbility",
+        "name": "NBility",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "sgam",
+        "name": "SGAM",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "leap",
+        "name": "LEAP",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "mcsra",
+        "name": "MCSRA",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "gaia-x",
+        "name": "GAIA-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "omega-x",
+        "name": "OMEGA-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "saref",
+        "name": "SAREF",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "efi-s2",
+        "name": "EFI/S2",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "openadr",
+        "name": "OpenADR",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      }
+    ],
+    "{7CFA19A6-4ABF-597B-A7B3-916388F81241}": [
+      {
+        "id": "data-x",
+        "name": "Data-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "usef",
+        "name": "USEF",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "nbility",
+        "name": "NBility",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "sgam",
+        "name": "SGAM",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "leap",
+        "name": "LEAP",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "mcsra",
+        "name": "MCSRA",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "gaia-x",
+        "name": "GAIA-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "omega-x",
+        "name": "OMEGA-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "saref",
+        "name": "SAREF",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "efi-s2",
+        "name": "EFI/S2",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "openadr",
+        "name": "OpenADR",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      }
+    ],
+    "{7FF91DC5-4567-550E-9A3E-F33007262BCD}": [
+      {
+        "id": "data-x",
+        "name": "Data-X",
+        "type": "herkomstvermelding",
+        "evidence": "SAREF, SAREF4ENER en Data-X."
+      },
+      {
+        "id": "saref4ener",
+        "name": "SAREF4ENER",
+        "type": "herkomstvermelding",
+        "evidence": "SAREF, SAREF4ENER en Data-X."
+      },
+      {
+        "id": "saref",
+        "name": "SAREF",
+        "type": "herkomstvermelding",
+        "evidence": "SAREF, SAREF4ENER en Data-X."
+      }
+    ],
+    "{819BBC3F-E7B6-5C61-8B4F-3A12B8C0C970}": [
+      {
+        "id": "data-x",
+        "name": "Data-X",
+        "type": "herkomstvermelding",
+        "evidence": "MCSRA en Data-X en de technische capabilityanalyse."
+      },
+      {
+        "id": "mcsra",
+        "name": "MCSRA",
+        "type": "herkomstvermelding",
+        "evidence": "MCSRA en Data-X en de technische capabilityanalyse."
+      }
+    ],
+    "{887DE9FC-8E6B-5F0B-BCBA-34AE760422FE}": [
+      {
+        "id": "data-x",
+        "name": "Data-X",
+        "type": "herkomstvermelding",
+        "evidence": "Data-X en de technische capabilityanalyse."
+      }
+    ],
+    "{8A5CDEAD-7E59-58D3-A58D-46E213B7F406}": [
+      {
+        "id": "data-x",
+        "name": "Data-X",
+        "type": "herkomstvermelding",
+        "evidence": "Data-X en de technische capabilityanalyse."
+      }
+    ],
+    "{9CE8AE8A-1A25-5920-8F3D-C4F27E53DB14}": [
+      {
+        "id": "data-x",
+        "name": "Data-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "usef",
+        "name": "USEF",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "nbility",
+        "name": "NBility",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "sgam",
+        "name": "SGAM",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "leap",
+        "name": "LEAP",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "mcsra",
+        "name": "MCSRA",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "gaia-x",
+        "name": "GAIA-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "omega-x",
+        "name": "OMEGA-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "saref",
+        "name": "SAREF",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "efi-s2",
+        "name": "EFI/S2",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "openadr",
+        "name": "OpenADR",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      }
+    ],
+    "{B6F816E1-593C-59F3-BF6B-93EC7C33F40A}": [
+      {
+        "id": "data-x",
+        "name": "Data-X",
+        "type": "herkomstvermelding",
+        "evidence": "OpenADR, Data-X en GAIA-X REST-API patronen."
+      },
+      {
+        "id": "gaia-x",
+        "name": "GAIA-X",
+        "type": "herkomstvermelding",
+        "evidence": "OpenADR, Data-X en GAIA-X REST-API patronen."
+      },
+      {
+        "id": "openadr",
+        "name": "OpenADR",
+        "type": "herkomstvermelding",
+        "evidence": "OpenADR, Data-X en GAIA-X REST-API patronen."
+      }
+    ],
+    "{B8E5362F-60FB-505A-AAC3-E5DB623D54CC}": [
+      {
+        "id": "data-x",
+        "name": "Data-X",
+        "type": "herkomstvermelding",
+        "evidence": "IT-landschap energiehubs, CIM/CGMES, ESDL en Data-X."
+      },
+      {
+        "id": "it-landschap-energiehubs",
+        "name": "IT-landschap energiehubs",
+        "type": "herkomstvermelding",
+        "evidence": "IT-landschap energiehubs, CIM/CGMES, ESDL en Data-X."
+      },
+      {
+        "id": "esdl",
+        "name": "ESDL",
+        "type": "herkomstvermelding",
+        "evidence": "IT-landschap energiehubs, CIM/CGMES, ESDL en Data-X."
+      },
+      {
+        "id": "cim-cgmes",
+        "name": "CIM/CGMES",
+        "type": "herkomstvermelding",
+        "evidence": "IT-landschap energiehubs, CIM/CGMES, ESDL en Data-X."
+      }
+    ],
+    "{B9278204-497A-569C-8C4C-F73D08DA225B}": [
+      {
+        "id": "data-x",
+        "name": "Data-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "usef",
+        "name": "USEF",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "nbility",
+        "name": "NBility",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "sgam",
+        "name": "SGAM",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "leap",
+        "name": "LEAP",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "mcsra",
+        "name": "MCSRA",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "gaia-x",
+        "name": "GAIA-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "omega-x",
+        "name": "OMEGA-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "saref",
+        "name": "SAREF",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "efi-s2",
+        "name": "EFI/S2",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "openadr",
+        "name": "OpenADR",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      }
+    ],
+    "{C35D9398-55F9-590B-906D-ADEF9ACE042A}": [
+      {
+        "id": "data-x",
+        "name": "Data-X",
+        "type": "herkomstvermelding",
+        "evidence": "Leidraad Data voor Energie-Arrangementen, IT-landschap energiehubs, Data-X."
+      },
+      {
+        "id": "it-landschap-energiehubs",
+        "name": "IT-landschap energiehubs",
+        "type": "herkomstvermelding",
+        "evidence": "Leidraad Data voor Energie-Arrangementen, IT-landschap energiehubs, Data-X."
+      },
+      {
+        "id": "esdl",
+        "name": "ESDL",
+        "type": "contextvermelding",
+        "evidence": "Modelbouwblok op basis van de Energy System Description Language (ESDL), een open beschrijvingstaal voor energiesystemen, hun componenten, verbindingen, energiestromen en mogelijke scenario’s. Een energiehub is één mogelijke toepassingscontext; dit bouwblok is niet tot energiehubs beperkt. Keuze van ESDL-modelonderdelen en uitwisselingsprofielen volgt uit de toepassing."
+      }
+    ],
+    "{D7221EB0-B85B-578D-BDD6-8DD9CE516F32}": [
+      {
+        "id": "data-x",
+        "name": "Data-X",
+        "type": "herkomstvermelding",
+        "evidence": "OMEGA-X, Data-X en SGAM-context."
+      },
+      {
+        "id": "sgam",
+        "name": "SGAM",
+        "type": "herkomstvermelding",
+        "evidence": "OMEGA-X, Data-X en SGAM-context."
+      },
+      {
+        "id": "omega-x",
+        "name": "OMEGA-X",
+        "type": "herkomstvermelding",
+        "evidence": "OMEGA-X, Data-X en SGAM-context."
+      }
+    ],
+    "{EB6DC731-9357-5052-88E3-CFD04A98FFD1}": [
+      {
+        "id": "data-x",
+        "name": "Data-X",
+        "type": "herkomstvermelding",
+        "evidence": "Data-X, GAIA-X en OMEGA-X."
+      },
+      {
+        "id": "gaia-x",
+        "name": "GAIA-X",
+        "type": "herkomstvermelding",
+        "evidence": "Data-X, GAIA-X en OMEGA-X."
+      },
+      {
+        "id": "omega-x",
+        "name": "OMEGA-X",
+        "type": "herkomstvermelding",
+        "evidence": "Data-X, GAIA-X en OMEGA-X."
+      }
+    ],
+    "{F83196F5-AE7E-587F-B43E-F241D2D687A3}": [
+      {
+        "id": "data-x",
+        "name": "Data-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "usef",
+        "name": "USEF",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "nbility",
+        "name": "NBility",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "sgam",
+        "name": "SGAM",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "leap",
+        "name": "LEAP",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "mcsra",
+        "name": "MCSRA",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "gaia-x",
+        "name": "GAIA-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "omega-x",
+        "name": "OMEGA-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "saref",
+        "name": "SAREF",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "efi-s2",
+        "name": "EFI/S2",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "openadr",
+        "name": "OpenADR",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      }
+    ],
+    "{FD63B726-4F6E-5812-A106-08CC5E720E8B}": [
+      {
+        "id": "data-x",
+        "name": "Data-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "usef",
+        "name": "USEF",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "nbility",
+        "name": "NBility",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "sgam",
+        "name": "SGAM",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "leap",
+        "name": "LEAP",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "mcsra",
+        "name": "MCSRA",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "gaia-x",
+        "name": "GAIA-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "omega-x",
+        "name": "OMEGA-X",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "saref",
+        "name": "SAREF",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "efi-s2",
+        "name": "EFI/S2",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      },
+      {
+        "id": "openadr",
+        "name": "OpenADR",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility 2.4, SGAM, USEF, LEAP, MCSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR."
+      }
+    ],
+    "{4E9E0419-7DE2-5212-B9C4-7778644CAD66}": [
+      {
+        "id": "usef",
+        "name": "USEF",
+        "type": "contextvermelding",
+        "evidence": "Optioneel procespatroon voor flexibiliteitshandel met gebruik van het USEF Flexibility Trading Protocol (UFTP), waaronder passende aanvragen, aanbiedingen, orders en terugmelding. UFTP is een onderdeel van het bredere USEF-raamwerk en is niet gelijk aan alle vormen van congestiemanagement of een generiek wettelijk verplicht proces."
+      }
+    ],
+    "{701E4EE7-BC3D-5A1F-B954-C6790097D2DA}": [
+      {
+        "id": "usef",
+        "name": "USEF",
+        "type": "contextvermelding",
+        "evidence": "USEF-framework; modelversie te bevestigen"
+      }
+    ],
+    "{8B1F4FB0-A006-5B85-A116-947416CEB659}": [
+      {
+        "id": "usef",
+        "name": "USEF",
+        "type": "contextvermelding",
+        "evidence": "USEF-framework; modelversie te bevestigen"
+      }
+    ],
+    "{8CF89A03-2B71-5A39-B8C9-14831DB4937C}": [
+      {
+        "id": "usef",
+        "name": "USEF",
+        "type": "herkomstvermelding",
+        "evidence": "IT-landschap energiehubs, SGAM, USEF, NBility 2.4."
+      },
+      {
+        "id": "nbility",
+        "name": "NBility",
+        "type": "herkomstvermelding",
+        "evidence": "IT-landschap energiehubs, SGAM, USEF, NBility 2.4."
+      },
+      {
+        "id": "sgam",
+        "name": "SGAM",
+        "type": "herkomstvermelding",
+        "evidence": "IT-landschap energiehubs, SGAM, USEF, NBility 2.4."
+      },
+      {
+        "id": "it-landschap-energiehubs",
+        "name": "IT-landschap energiehubs",
+        "type": "herkomstvermelding",
+        "evidence": "IT-landschap energiehubs, SGAM, USEF, NBility 2.4."
+      }
+    ],
+    "{B018A842-F6AA-5BD6-A15B-6B37765D08E9}": [
+      {
+        "id": "usef",
+        "name": "USEF",
+        "type": "contextvermelding",
+        "evidence": "Relevant voor marktprocessen, flexibiliteit, balancering, OASIS Energy, USEF en SAREF4ENER. De specifieke ketencontext bepaalt de toepasselijkheid."
+      },
+      {
+        "id": "nbility",
+        "name": "NBility",
+        "type": "bronkandidaat",
+        "evidence": "NEDRA-werkdefinitie op basis van bestaande modeltoelichting. Eerder genoemde herkomst (nog te verifiëren): NEDRA clustering op basis van referentieketens, Energiewet, NBility 2.4-bedrijfsobjecten en het geïntegreerd informatiemodel."
+      },
+      {
+        "id": "saref4ener",
+        "name": "SAREF4ENER",
+        "type": "contextvermelding",
+        "evidence": "Relevant voor marktprocessen, flexibiliteit, balancering, OASIS Energy, USEF en SAREF4ENER. De specifieke ketencontext bepaalt de toepasselijkheid."
+      },
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "bronkandidaat",
+        "evidence": "NEDRA-werkdefinitie op basis van bestaande modeltoelichting. Eerder genoemde herkomst (nog te verifiëren): NEDRA clustering op basis van referentieketens, Energiewet, NBility 2.4-bedrijfsobjecten en het geïntegreerd informatiemodel."
+      }
+    ],
+    "{0E71256C-76FA-510A-8086-2E5570388FA1}": [
+      {
+        "id": "nbility",
+        "name": "NBility",
+        "type": "bronkandidaat",
+        "evidence": "NEDRA-werkdefinitie op basis van bestaande modeltoelichting. Eerder genoemde herkomst (nog te verifiëren): NEDRA clustering op basis van referentieketens, Energiewet, NBility 2.4-bedrijfsobjecten en het geïntegreerd informatiemodel."
+      },
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "bronkandidaat",
+        "evidence": "NEDRA-werkdefinitie op basis van bestaande modeltoelichting. Eerder genoemde herkomst (nog te verifiëren): NEDRA clustering op basis van referentieketens, Energiewet, NBility 2.4-bedrijfsobjecten en het geïntegreerd informatiemodel."
+      }
+    ],
+    "{18CD5953-3FCE-5A13-BB77-87CFCFF31648}": [
+      {
+        "id": "nbility",
+        "name": "NBility",
+        "type": "bronkandidaat",
+        "evidence": "NEDRA-werkdefinitie op basis van bestaande modeltoelichting. Eerder genoemde herkomst (nog te verifiëren): NEDRA clustering op basis van referentieketens, Energiewet, NBility 2.4-bedrijfsobjecten en het geïntegreerd informatiemodel."
+      },
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "bronkandidaat",
+        "evidence": "NEDRA-werkdefinitie op basis van bestaande modeltoelichting. Eerder genoemde herkomst (nog te verifiëren): NEDRA clustering op basis van referentieketens, Energiewet, NBility 2.4-bedrijfsobjecten en het geïntegreerd informatiemodel."
+      }
+    ],
+    "{1FF3104A-1AC0-5A00-9FCE-BB08A8DC6413}": [
+      {
+        "id": "nbility",
+        "name": "NBility",
+        "type": "bronkandidaat",
+        "evidence": "NEDRA-werkdefinitie op basis van bestaande modeltoelichting. Eerder genoemde herkomst (nog te verifiëren): NEDRA clustering op basis van referentieketens, Energiewet, NBility 2.4-bedrijfsobjecten en het geïntegreerd informatiemodel."
+      },
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "bronkandidaat",
+        "evidence": "NEDRA-werkdefinitie op basis van bestaande modeltoelichting. Eerder genoemde herkomst (nog te verifiëren): NEDRA clustering op basis van referentieketens, Energiewet, NBility 2.4-bedrijfsobjecten en het geïntegreerd informatiemodel."
+      }
+    ],
+    "{39FC1763-212C-5A72-9CF3-87A82BC69760}": [
+      {
+        "id": "nbility",
+        "name": "NBility",
+        "type": "bronkandidaat",
+        "evidence": "NEDRA-werkdefinitie op basis van bestaande modeltoelichting. Eerder genoemde herkomst (nog te verifiëren): NEDRA clustering op basis van referentieketens, Energiewet, NBility 2.4-bedrijfsobjecten en het geïntegreerd informatiemodel."
+      },
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "bronkandidaat",
+        "evidence": "NEDRA-werkdefinitie op basis van bestaande modeltoelichting. Eerder genoemde herkomst (nog te verifiëren): NEDRA clustering op basis van referentieketens, Energiewet, NBility 2.4-bedrijfsobjecten en het geïntegreerd informatiemodel."
+      }
+    ],
+    "{3DED21A6-EF24-5733-BA85-BB0439A232A0}": [
+      {
+        "id": "nbility",
+        "name": "NBility",
+        "type": "bronkandidaat",
+        "evidence": "NEDRA-werkdefinitie op basis van bestaande modeltoelichting. Eerder genoemde herkomst (nog te verifiëren): NEDRA clustering op basis van referentieketens, Energiewet, NBility 2.4-bedrijfsobjecten en het geïntegreerd informatiemodel."
+      },
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "bronkandidaat",
+        "evidence": "NEDRA-werkdefinitie op basis van bestaande modeltoelichting. Eerder genoemde herkomst (nog te verifiëren): NEDRA clustering op basis van referentieketens, Energiewet, NBility 2.4-bedrijfsobjecten en het geïntegreerd informatiemodel."
+      }
+    ],
+    "{48A9EE5A-8FD6-56EA-93C3-FD26BDE5876B}": [
+      {
+        "id": "nbility",
+        "name": "NBility",
+        "type": "bronkandidaat",
+        "evidence": "NEDRA-werkdefinitie op basis van bestaande modeltoelichting. Eerder genoemde herkomst (nog te verifiëren): NEDRA clustering op basis van referentieketens, Energiewet, NBility 2.4-bedrijfsobjecten en het geïntegreerd informatiemodel."
+      },
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "bronkandidaat",
+        "evidence": "NEDRA-werkdefinitie op basis van bestaande modeltoelichting. Eerder genoemde herkomst (nog te verifiëren): NEDRA clustering op basis van referentieketens, Energiewet, NBility 2.4-bedrijfsobjecten en het geïntegreerd informatiemodel."
+      }
+    ],
+    "{4EABAE07-E94D-5526-8CB4-47E4F15BBDB8}": [
+      {
+        "id": "nbility",
+        "name": "NBility",
+        "type": "bronkandidaat",
+        "evidence": "NEDRA-werkdefinitie op basis van bestaande modeltoelichting. Eerder genoemde herkomst (nog te verifiëren): NEDRA clustering op basis van referentieketens, Energiewet, NBility 2.4-bedrijfsobjecten en het geïntegreerd informatiemodel."
+      },
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "bronkandidaat",
+        "evidence": "NEDRA-werkdefinitie op basis van bestaande modeltoelichting. Eerder genoemde herkomst (nog te verifiëren): NEDRA clustering op basis van referentieketens, Energiewet, NBility 2.4-bedrijfsobjecten en het geïntegreerd informatiemodel."
+      }
+    ],
+    "{552B9147-A311-52D4-874B-5486D6EE2121}": [
+      {
+        "id": "nbility",
+        "name": "NBility",
+        "type": "bronkandidaat",
+        "evidence": "NEDRA-werkdefinitie op basis van bestaande modeltoelichting. Eerder genoemde herkomst (nog te verifiëren): NEDRA clustering op basis van referentieketens, Energiewet, NBility 2.4-bedrijfsobjecten en het geïntegreerd informatiemodel."
+      },
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "bronkandidaat",
+        "evidence": "NEDRA-werkdefinitie op basis van bestaande modeltoelichting. Eerder genoemde herkomst (nog te verifiëren): NEDRA clustering op basis van referentieketens, Energiewet, NBility 2.4-bedrijfsobjecten en het geïntegreerd informatiemodel."
+      }
+    ],
+    "{962BC68A-E830-5400-8BEE-70A5D3AFBCD3}": [
+      {
+        "id": "nbility",
+        "name": "NBility",
+        "type": "herkomstvermelding",
+        "evidence": "CIM/CGMES, IT-landschap energiehubs, NBility 2.4 objecten."
+      },
+      {
+        "id": "it-landschap-energiehubs",
+        "name": "IT-landschap energiehubs",
+        "type": "herkomstvermelding",
+        "evidence": "CIM/CGMES, IT-landschap energiehubs, NBility 2.4 objecten."
+      },
+      {
+        "id": "cim-cgmes",
+        "name": "CIM/CGMES",
+        "type": "herkomstvermelding",
+        "evidence": "Modelbouwblok voor informatie over (a) de structuur en verbindingen van het energiesysteem, (b) de bij netdelen of aansluitingen behorende capaciteitskenmerken en (c) eventuele tijdgebonden operationele grenzen. Een administratieve gebiedsindeling en congestiestatus zijn afzonderlijke contextgegevens en niet synoniem met topologie. Welk CIM- of ander profiel deze informatie representeert, wordt per toepassing vastgesteld."
+      }
+    ],
+    "{DA46125B-06FE-5A0F-A829-1D044FC9BF05}": [
+      {
+        "id": "nbility",
+        "name": "NBility",
+        "type": "bronkandidaat",
+        "evidence": "NEDRA-werkdefinitie op basis van bestaande modeltoelichting. Eerder genoemde herkomst (nog te verifiëren): NEDRA clustering op basis van referentieketens, Energiewet, NBility 2.4-bedrijfsobjecten en het geïntegreerd informatiemodel."
+      },
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "bronkandidaat",
+        "evidence": "NEDRA-werkdefinitie op basis van bestaande modeltoelichting. Eerder genoemde herkomst (nog te verifiëren): NEDRA clustering op basis van referentieketens, Energiewet, NBility 2.4-bedrijfsobjecten en het geïntegreerd informatiemodel."
+      }
+    ],
+    "{EE5CE789-F7DE-5077-BD01-2C310AF68C13}": [
+      {
+        "id": "nbility",
+        "name": "NBility",
+        "type": "contextvermelding",
+        "evidence": "NBility 2.4 is het Netbeheer Business Capability Model (release mei 2026) van Netbeheer Nederland. Het bevat de business capabilities, waardestromen en bedrijfsobjecten voor de netbeheerder. In NEDRA dient het als herbruikbaar semantisch referentiemodel, met nadruk op de betekenis en samenhang van bedrijfsobjecten (zoals aansluiting, netcomponent, meetgegeven, marktpartij en congestiegebied)."
+      }
+    ],
+    "{FF97E280-C0B0-5622-BC86-9BA9A89D2CCD}": [
+      {
+        "id": "nbility",
+        "name": "NBility",
+        "type": "bronkandidaat",
+        "evidence": "NEDRA-werkdefinitie op basis van bestaande modeltoelichting. Eerder genoemde herkomst (nog te verifiëren): NEDRA clustering op basis van referentieketens, Energiewet, NBility 2.4-bedrijfsobjecten en het geïntegreerd informatiemodel."
+      },
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "bronkandidaat",
+        "evidence": "NEDRA-werkdefinitie op basis van bestaande modeltoelichting. Eerder genoemde herkomst (nog te verifiëren): NEDRA clustering op basis van referentieketens, Energiewet, NBility 2.4-bedrijfsobjecten en het geïntegreerd informatiemodel."
+      }
+    ],
+    "{0D3A402E-C9E5-51B5-9D90-9EA47E0BDBC9}": [
+      {
+        "id": "sgam",
+        "name": "SGAM",
+        "type": "herkomstvermelding",
+        "evidence": "SGAM en de technische capabilityanalyse, met name OT-communicatie en smart-grid interoperabiliteit."
+      }
+    ],
+    "{CF3A3F09-4B73-563C-A49C-E24135BC610A}": [
+      {
+        "id": "sgam",
+        "name": "SGAM",
+        "type": "herkomstvermelding",
+        "evidence": "SGAM en de technische capabilityanalyse, met name OT-communicatie en smart-grid interoperabiliteit."
+      }
+    ],
+    "{47854707-AF6D-5815-9011-3F168B53FB5B}": [
+      {
+        "id": "leap",
+        "name": "LEAP",
+        "type": "herkomstvermelding",
+        "evidence": "LEAP, IT-landschap energiehubs en ESDL/CIM-context."
+      },
+      {
+        "id": "it-landschap-energiehubs",
+        "name": "IT-landschap energiehubs",
+        "type": "herkomstvermelding",
+        "evidence": "LEAP, IT-landschap energiehubs en ESDL/CIM-context."
+      }
+    ],
+    "{1323F960-3095-5195-A585-AED45C6633B1}": [
+      {
+        "id": "mcsra",
+        "name": "MCSRA",
+        "type": "herkomstvermelding",
+        "evidence": "MCSRA, OpenADR, EFI/S2 en het IT-landschap energiehubs."
+      },
+      {
+        "id": "efi-s2",
+        "name": "EFI/S2",
+        "type": "herkomstvermelding",
+        "evidence": "MCSRA, OpenADR, EFI/S2 en het IT-landschap energiehubs."
+      },
+      {
+        "id": "openadr",
+        "name": "OpenADR",
+        "type": "herkomstvermelding",
+        "evidence": "MCSRA, OpenADR, EFI/S2 en het IT-landschap energiehubs."
+      },
+      {
+        "id": "it-landschap-energiehubs",
+        "name": "IT-landschap energiehubs",
+        "type": "herkomstvermelding",
+        "evidence": "MCSRA, OpenADR, EFI/S2 en het IT-landschap energiehubs."
+      }
+    ],
+    "{1550BDB8-DDD5-51E0-B5BE-4ABF061F715F}": [
+      {
+        "id": "mcsra",
+        "name": "MCSRA",
+        "type": "herkomstvermelding",
+        "evidence": "MCSRA en de technische capabilityanalyse, met name security- en OT-componenten."
+      }
+    ],
+    "{BC57AA8E-D066-5D3B-A65E-3A16430B921A}": [
+      {
+        "id": "mcsra",
+        "name": "MCSRA",
+        "type": "herkomstvermelding",
+        "evidence": "GUE bedrijfsobjecten, OpenADR reporting, MCSRA historian."
+      },
+      {
+        "id": "openadr",
+        "name": "OpenADR",
+        "type": "herkomstvermelding",
+        "evidence": "GUE bedrijfsobjecten, OpenADR reporting, MCSRA historian."
+      },
+      {
+        "id": "gue",
+        "name": "GUE",
+        "type": "herkomstvermelding",
+        "evidence": "GUE bedrijfsobjecten, OpenADR reporting, MCSRA historian."
+      }
+    ],
+    "{8176894D-2E9D-567B-BA78-49D000736265}": [
+      {
+        "id": "gaia-x",
+        "name": "GAIA-X",
+        "type": "herkomstvermelding",
+        "evidence": "GAIA-X; SAREF en SAREF4ENER, met name IoT-, energie- en apparaatsemantiek."
+      },
+      {
+        "id": "saref4ener",
+        "name": "SAREF4ENER",
+        "type": "herkomstvermelding",
+        "evidence": "GAIA-X; SAREF en SAREF4ENER, met name IoT-, energie- en apparaatsemantiek."
+      },
+      {
+        "id": "saref",
+        "name": "SAREF",
+        "type": "herkomstvermelding",
+        "evidence": "GAIA-X; SAREF en SAREF4ENER, met name IoT-, energie- en apparaatsemantiek."
+      }
+    ],
+    "{15257653-ECAA-5AC0-BC53-3F595965BBA4}": [
+      {
+        "id": "efi-s2",
+        "name": "EFI/S2",
+        "type": "contextvermelding",
+        "evidence": "Modelbouwblok voor de gestandaardiseerde semantische uitwisseling van flexibiliteitsmogelijkheden en operationele beperkingen tussen een Customer Energy Manager en Resource Managers volgens de toepasselijke S2-specificatie. S2 definieert daarmee geen marktbreed contract-, allocatie- of verrekenmodel."
+      }
+    ],
+    "{39CA511D-E8A8-57BD-BE98-B86BE0EC6AE0}": [
+      {
+        "id": "efi-s2",
+        "name": "EFI/S2",
+        "type": "contextvermelding",
+        "evidence": "S2/EFI; gekozen implementatieprofiel te bepalen"
+      }
+    ],
+    "{FFB2F113-D86B-52D9-99D5-917A08152B98}": [
+      {
+        "id": "efi-s2",
+        "name": "EFI/S2",
+        "type": "contextvermelding",
+        "evidence": "S2/EFI; profiel en editie te bevestigen"
+      }
+    ],
+    "{0D7EA01D-3CD1-57A0-8587-02302220C47A}": [
+      {
+        "id": "openadr",
+        "name": "OpenADR",
+        "type": "herkomstvermelding",
+        "evidence": "OpenADR; TCAP."
+      }
+    ],
+    "{127E1272-6C05-5360-8DC0-7D5661EA20CA}": [
+      {
+        "id": "openadr",
+        "name": "OpenADR",
+        "type": "contextvermelding",
+        "evidence": "Herbruikbare componentcategorieën voor de protocolrollen Virtual Top Node (VTN) en Virtual End Node (VEN) bij vraagrespons via OpenADR. De betekenis van de protocolrollen en beschikbare functies zijn afhankelijk van de gekozen OpenADR-variant en het toepassingsprofiel; zij leggen geen specifieke marktpartij of ketenrol vast."
+      }
+    ],
+    "{6D85A41F-35AF-5C0B-B729-A63850771A60}": [
+      {
+        "id": "openadr",
+        "name": "OpenADR",
+        "type": "contextvermelding",
+        "evidence": "OpenADR Alliance; profiel en versie te bevestigen"
+      }
+    ],
+    "{787B94AC-66C1-5BEF-9E69-754179010BFF}": [
+      {
+        "id": "openadr",
+        "name": "OpenADR",
+        "type": "herkomstvermelding",
+        "evidence": "Optioneel procespatroon voor de distributie, verwerking en terugrapportage van vraagrespons-events tussen de bij de gekozen OpenADR-variant behorende protocolcomponenten. De berichtstructuur en operationele toepassing zijn versieafhankelijk; er wordt geen vaste ketenrolverdeling voorgeschreven."
+      }
+    ],
+    "{828BF88B-55F0-5128-94F5-985B163BC4EA}": [
+      {
+        "id": "it-landschap-energiehubs",
+        "name": "IT-landschap energiehubs",
+        "type": "herkomstvermelding",
+        "evidence": "IT-landschap energiehubs, initiatief harmonisatie GTO inbedrijfsname en beheerprotocol."
+      }
+    ],
+    "{009A7A3B-569C-5DBA-A482-044E24253273}": [
+      {
+        "id": "cim-cgmes",
+        "name": "CIM/CGMES",
+        "type": "bronkandidaat",
+        "evidence": "Bronkandidaten: Energiewet en relevante energieregisters voor meetinrichtingen; IEC 61968-9:2024 (CIM) voor uitwisseling tussen meetsystemen. Specifieke toepasselijke definitie/mapping nog verifiëren."
+      },
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "bronkandidaat",
+        "evidence": "Bronkandidaten: Energiewet en relevante energieregisters voor meetinrichtingen; IEC 61968-9:2024 (CIM) voor uitwisseling tussen meetsystemen. Specifieke toepasselijke definitie/mapping nog verifiëren."
+      }
+    ],
+    "{02B1A1FA-BF6E-5E68-B607-9F9BCD0BD685}": [
+      {
+        "id": "cim-cgmes",
+        "name": "CIM/CGMES",
+        "type": "bronkandidaat",
+        "evidence": "Herkomst: bestaand NEDRA-model en netbeheeranalyse. IEC CIM is een mogelijk aansluitend modelkader; exacte CIM-klasse of samenstelling van deze collectie is niet vastgesteld."
+      }
+    ],
+    "{49F5F051-8BD0-5213-9817-8A8F852D5E0D}": [
+      {
+        "id": "cim-cgmes",
+        "name": "CIM/CGMES",
+        "type": "contextvermelding",
+        "evidence": "IEC 61968 en IEC 61970, Common Information Model (CIM); exacte delen en profielen nader te selecteren"
+      }
+    ],
+    "{6B26AFA4-A613-50FC-8866-2E9A40994526}": [
+      {
+        "id": "cim-cgmes",
+        "name": "CIM/CGMES",
+        "type": "bronkandidaat",
+        "evidence": "Bronkandidaten: Energiewet voor verzamelen, valideren en vaststellen van meetgegevens; IEC 61968-9:2024 voor gestandaardiseerde uitwisseling van meetdata volgens CIM. Geen één-op-één mapping van dit NEDRA-object vastgesteld."
+      },
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "bronkandidaat",
+        "evidence": "Bronkandidaten: Energiewet voor verzamelen, valideren en vaststellen van meetgegevens; IEC 61968-9:2024 voor gestandaardiseerde uitwisseling van meetdata volgens CIM. Geen één-op-één mapping van dit NEDRA-object vastgesteld."
+      }
+    ],
+    "{B538E656-6D68-5193-A6C2-2F4AFA14B3A7}": [
+      {
+        "id": "gue",
+        "name": "GUE",
+        "type": "contextvermelding",
+        "evidence": "Positioneer GUE uitsluitend bij wettelijk gereguleerde gegevensuitwisseling; alternatieve bemiddeling elders mogelijk."
+      },
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "contextvermelding",
+        "evidence": "Referentie naar voorzieningen die de wettelijk geregelde taken rond gegevensuitwisseling ondersteunen voor zover de Energiewet en geldende uitvoeringsregels dat in de betreffende context vereisen. De wettelijke gegevensuitwisselingsentiteit en haar taken worden onderscheiden van andere gegevensbemiddelaars, technische diensten en mogelijke alternatieve voorzieningen."
+      }
+    ],
+    "{BA8753E0-E1BE-5613-89D4-0685F9982962}": [
+      {
+        "id": "dlms-cosem",
+        "name": "DLMS/COSEM",
+        "type": "contextvermelding",
+        "evidence": "IEC 62056-serie (DLMS/COSEM); toepasselijke delen nader te bepalen"
+      }
+    ],
+    "{019978F5-19DF-555A-BB5C-9357DFBD7A8B}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{01AC7DD8-4C04-5DCA-8F85-93C0C7A85F5E}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix F — Gegevens, registers en gegevensuitwisseling van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{02F70BC9-5C00-5F16-AF5F-136D82D1D570}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "bronkandidaat",
+        "evidence": "Bronkandidaten: Energiewet en Begrippencode elektriciteit 2026 voor begripsafbakening; Aansluitingenregister voor registratie van gecontracteerde transportcapaciteit; informatiemodel capaciteitskaart voor beschikbare transportcapaciteit. Deze begrippen zijn niet zonder meer identiek."
+      }
+    ],
+    "{07C5D779-2C95-56FF-84A2-E31DEFCA02C9}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix E — Tarieven, voorwaarden en regulering van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{0977235E-F194-59B9-9645-31F3D0F454D4}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{0EF97D30-EA33-5FFF-B6D3-F0ACEE305DD7}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix F — Gegevens, registers en gegevensuitwisseling van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{1086F9C7-4424-5BCD-B749-5986D7798E84}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{10DCA308-AE6A-50AC-AD2F-E1168D9A8675}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "bronkandidaat",
+        "evidence": "Bronkandidaten: Energiewet (BWBR0050714); Stelsel van energieregisters – Aansluitingenregister, v1.3. De specifieke begripsgrenzen en modelklasse moeten bij vaststelling worden gemapt."
+      }
+    ],
+    "{10F567DF-336D-5F28-8B72-E987E3F8699E}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix F — Gegevens, registers en gegevensuitwisseling van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{129DF2BA-A32D-5AFD-BED6-AFB6ADF0A595}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix B — Meten, alloceren en garanties van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{14C4D8FB-B323-5B4F-BAFF-018413299C00}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "contextvermelding",
+        "evidence": "Voorlopige catalogusrol voor een organisatievorm waarin burgers gemeenschappelijk energieactiviteiten verrichten. Vaststellen of de naam doelt op een specifieke EU-rechtelijke burgerenergiegemeenschap of op de Energiewet-definitie van energiegemeenschap voordat deze als wettelijke rol wordt geduid."
+      }
+    ],
+    "{15237434-4322-5F29-A880-BFAB8912AC1B}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Appendix C — Systeembeheer, infrastructuur en aansluitingen uit de Energiewet-capability-uitwerking."
+      }
+    ],
+    "{160F85A7-45ED-59CF-A8F3-C05FB3971D32}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix B — Meten, alloceren en garanties van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{1692EFAA-A6C5-5722-9A03-326849302BC2}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix E — Tarieven, voorwaarden en regulering van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{16F717D1-6DAD-50CE-BA03-CD77E8FA16D7}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix D — Bijzondere systemen en infrastructuren van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{175BB392-02C6-522A-8257-AA9E0813B1BE}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "Bronkader: Energiewet voor de wettelijke context van elektriciteit; de hier gebruikte afbakening als objectinformatie is een NEDRA-redactie en geen letterlijk wetscitaat."
+      }
+    ],
+    "{17A23E91-71D1-5960-ACF9-095A3E374DB7}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "Herkomst in oorspronkelijke catalogus: Energiewet artikel 1.1.."
+      }
+    ],
+    "{184AB861-F444-573F-9B74-CDF2FFC03F30}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix D — Bijzondere systemen en infrastructuren van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{185F8679-DE31-5A7C-8A2D-099C65AE4378}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "Herkomst in oorspronkelijke catalogus: Energiewet artikel 1.1.."
+      }
+    ],
+    "{1BA7B453-15D5-5BD1-9E15-78626D9C44E4}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix G — Toezicht, handhaving, beleid en governance van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{1C95DA7A-32D5-5AC4-A45B-3646F4B20D27}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix G — Toezicht, handhaving, beleid en governance van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{1CB55570-BE77-5376-963D-DC03E6524D2D}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "Herkomst in oorspronkelijke catalogus: Energiewet artikel 1.1.."
+      }
+    ],
+    "{1CF3E7C3-8A69-51DF-9755-B4D28E849F81}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix G — Toezicht, handhaving, beleid en governance van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{1DFE8A58-75F0-51F4-A336-9DC0E2BC2099}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Appendix F — Gegevens, registers en gegevensuitwisseling uit de Energiewet-capability-uitwerking."
+      }
+    ],
+    "{1F3A2595-FBD8-5CBD-8252-D2C59C70A24D}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix D — Bijzondere systemen en infrastructuren van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{1FDBD97D-F95B-5C24-B8AE-6433D2568880}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "Herkomst in oorspronkelijke catalogus: Energiewet artikel 1.1.."
+      }
+    ],
+    "{20FA0FD7-08B1-5978-9C03-08D6C57EF955}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{238D716C-39B8-5D27-8475-9EBD53C63163}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{25A885DB-BBA7-55D8-9FF1-448D3EA83EFE}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{275B2A48-FB7A-5E7D-9319-E31FFF7EBC5D}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix F — Gegevens, registers en gegevensuitwisseling van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{27B18853-00EA-5F9F-8645-6B7006B1D7D8}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "Herkomst in oorspronkelijke catalogus: Energiewet artikel 1.1.."
+      }
+    ],
+    "{283929A3-D35F-5154-9650-AE58C2C9E1F0}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix E — Tarieven, voorwaarden en regulering van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{2860DD6E-A62A-5374-BDC7-38A6C82F9440}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix A — Markt, levering en actieve afnemers van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{28A5893C-5035-566E-9A86-686AAF6C82D1}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "Herkomst in oorspronkelijke catalogus: Energiewet artikel 1.1.."
+      }
+    ],
+    "{2C8633CA-7C11-5DCE-9CC3-C653203EDEE3}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{2D61BA1E-1660-5258-B409-E044D468E53A}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Appendix G — Toezicht, handhaving, beleid en governance uit de Energiewet-capability-uitwerking."
+      }
+    ],
+    "{2E19463B-813D-5503-9CB0-C64DA7E51EB7}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix A — Markt, levering en actieve afnemers van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{2EB2DE2B-B028-5216-AF9F-9D44D0E6C2B2}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix E — Tarieven, voorwaarden en regulering van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{31581E64-3E6A-5322-BA12-821791A9A8F3}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix F — Gegevens, registers en gegevensuitwisseling van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{326A45C1-8559-529F-BB19-87E78E8804FC}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{331BC25D-8D25-564D-8C2F-E5AED8BC0022}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Appendix E — Tarieven, voorwaarden en regulering uit de Energiewet-capability-uitwerking."
+      }
+    ],
+    "{33563F99-906D-5B45-870C-6EFE6B8C1B39}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix A — Markt, levering en actieve afnemers van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{34CD78B9-417A-5151-BB1C-9AD0DEDE21E1}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "Herkomst in oorspronkelijke catalogus: Energiewet artikel 1.1.."
+      }
+    ],
+    "{368C2543-6A74-5414-AC7B-C1F4191A2555}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{38DD6B09-829E-5166-8CF1-F3EDB0294C65}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{3970449C-53F7-580E-9B45-889969FF931C}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix F — Gegevens, registers en gegevensuitwisseling van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{3ABFD8EE-0CEF-5AB2-8464-4DD3571EFC14}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix F — Gegevens, registers en gegevensuitwisseling van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{3D182C7C-6E8B-589E-87A2-B080C94451A7}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix A — Markt, levering en actieve afnemers van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{3DB15C8F-88F1-53BC-BF34-CA9977327E7A}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{3DC7BCFC-AC99-5508-AF55-9E8F9C285479}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{3F80EE96-B727-5F5D-AC41-38D88F34B2C7}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "Herkomst in oorspronkelijke catalogus: Energiewet artikel 1.1.."
+      }
+    ],
+    "{403DBE90-A05A-577B-88AE-EBE04350CC7E}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "contextvermelding",
+        "evidence": "Aandachtspunt: Systeemintegrator is een contextrol, niet automatisch een formele systeemrol in de zin van de Energiewet."
+      }
+    ],
+    "{41B6E336-D4E4-50E6-8F4F-827376E89817}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix G — Toezicht, handhaving, beleid en governance van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{42218A71-4217-56BF-86A3-1A3C877FBFC7}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "Herkomst in oorspronkelijke catalogus: Energiewet artikel 1.1.."
+      }
+    ],
+    "{435E5A2C-472A-5B69-8F22-8AFFCA6AB49F}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "Herkomst in oorspronkelijke catalogus: Energiewet artikel 1.1.."
+      }
+    ],
+    "{43D97CD1-3095-5473-9BA3-5C8D75117570}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix G — Toezicht, handhaving, beleid en governance van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{456E3E62-A795-51E0-A42D-D2DA27F77D24}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix D — Bijzondere systemen en infrastructuren van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{45752FAC-DDB5-5075-A711-1103583DD424}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix A — Markt, levering en actieve afnemers van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{46944267-7A06-500F-B4C5-2775365A9037}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Appendix A — Markt, levering en actieve afnemers uit de Energiewet-capability-uitwerking."
+      }
+    ],
+    "{470F5D53-3B3E-59A1-BD98-ADA0887BE8F5}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "Herkomst in oorspronkelijke catalogus: Energiewet artikel 1.1.."
+      }
+    ],
+    "{49C8C112-267B-5EE1-8E68-674D8A053563}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "Herkomst in oorspronkelijke catalogus: Energiewet artikel 1.1.."
+      }
+    ],
+    "{4AAB69CE-9222-5B71-8A3B-39FEC3C3CA6E}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "Herkomst in oorspronkelijke catalogus: Energiewet artikel 1.1.."
+      }
+    ],
+    "{4C3717C6-5901-54A7-9E3A-08924E8D4038}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix G — Toezicht, handhaving, beleid en governance van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{4CAC7CD1-9B71-5B87-95E0-480EFD2C357C}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Appendix D — Bijzondere systemen en infrastructuren uit de Energiewet-capability-uitwerking."
+      }
+    ],
+    "{4FCAE5BC-455B-5B38-A9FF-5A68B363B8DD}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "Herkomst in oorspronkelijke catalogus: Energiewet artikel 1.1.."
+      }
+    ],
+    "{4FD4C239-0A36-575A-9310-BC34D78B6A17}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{50940D7E-032B-5A60-8170-AE4D2FA99E8F}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix F — Gegevens, registers en gegevensuitwisseling van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{529A7DAF-177B-5CBD-A227-F20460930779}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{5517C649-00DA-5F2D-8C1D-90044F09CDB1}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "Herkomst in oorspronkelijke catalogus: Energiewet artikel 1.1.."
+      }
+    ],
+    "{589EC375-6CD7-5AF9-8EB1-177757DB35AD}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{59609B26-4BFE-5C6C-8E18-B97854F80586}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix E — Tarieven, voorwaarden en regulering van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{59E9762B-40AA-5862-A5C7-E38B1172D377}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{5B0A1D33-25FF-562C-99FD-12A26E430578}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix F — Gegevens, registers en gegevensuitwisseling van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{5B7F3144-1286-54F6-BB29-321EDDB58C04}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix B — Meten, alloceren en garanties van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{5D6F537D-FAD2-5F7F-83EA-8C74CE887C21}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "Herkomst in oorspronkelijke catalogus: Energiewet artikel 1.1.."
+      }
+    ],
+    "{5F856589-1F28-510A-B6DE-126745B221CA}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix E — Tarieven, voorwaarden en regulering van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{5FDE0246-6948-5D79-84E6-316837AB4A04}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix E — Tarieven, voorwaarden en regulering van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{636DCA94-742E-554D-8560-08A6DC89A078}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix F — Gegevens, registers en gegevensuitwisseling van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{67A993DB-0141-5838-BE32-43ADD8EEE468}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix A — Markt, levering en actieve afnemers van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{68D26467-44F6-5CBC-A64D-B885D5F5A140}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix E — Tarieven, voorwaarden en regulering van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{69CF2711-C5C5-53A4-9E2F-8E1CBAD0E826}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix A — Markt, levering en actieve afnemers van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{69D19CC7-16A6-5B3B-BA43-F20488A1481B}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix D — Bijzondere systemen en infrastructuren van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{6B092164-22AA-500C-901A-C382BD14DDF0}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix G — Toezicht, handhaving, beleid en governance van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{6B7799A6-114F-5CD3-81FA-9A923FA8DAD2}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{6D884F73-2970-5155-924C-B84BF8B664A7}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix B — Meten, alloceren en garanties van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{6E10B0CB-9798-5B34-9E97-B20573661277}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix G — Toezicht, handhaving, beleid en governance van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{6EEBA4F1-E930-5F4C-A56C-055EB602ED49}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix A — Markt, levering en actieve afnemers van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{6FD2B3F6-874D-509B-86DF-C004EE61540E}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix G — Toezicht, handhaving, beleid en governance van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{708AEA68-0A03-5DB1-9EB0-D16DC365B338}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix G — Toezicht, handhaving, beleid en governance van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{71764FB7-05FA-5068-AF88-0CFD9AECB8F7}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{7270B432-0880-53AD-B3DB-812398ECF127}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix A — Markt, levering en actieve afnemers van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{735E22FB-30F2-5BBF-BFC1-F3128A654D4E}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix B — Meten, alloceren en garanties van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{7395858B-45E3-5670-B26A-C11B98905354}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{73A445CD-B37B-5F17-B172-3B97950E0D09}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix F — Gegevens, registers en gegevensuitwisseling van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{74B3B481-8F01-538F-82E3-81F474A68A6F}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix G — Toezicht, handhaving, beleid en governance van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{7517D48F-4C70-5EC6-84EE-8428224C2693}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix F — Gegevens, registers en gegevensuitwisseling van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{76424BF8-B003-5BA3-BD02-C16BA5709B7A}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{765E4AA2-9474-50CC-A03E-D296CE59F1D9}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{77512EF6-8497-5F58-B8C6-DF3336B86495}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix D — Bijzondere systemen en infrastructuren van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{7778C200-430D-56CB-9DD0-62F382679834}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix E — Tarieven, voorwaarden en regulering van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{7B79626C-2E72-53B7-92E5-13E06D0121D7}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{7E37A950-FBAC-543E-80C6-FD11A9EDBB2E}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix F — Gegevens, registers en gegevensuitwisseling van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{7F88D415-8F69-53D0-991B-52BF29641C85}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "Afgeleid uit NEDRA-ketenfasering en Energiewet-instrumenten zoals Nationaal Plan Energiesysteem, projectbesluitvorming, investeringsplannen en leveringszekerheidsanalyse."
+      }
+    ],
+    "{81328AEF-3A5F-5D1E-9211-FA36E1E92AD7}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "Herkomst in oorspronkelijke catalogus: Energiewet artikel 1.1.."
+      }
+    ],
+    "{817343EE-E422-55FD-BBC5-3728AECE2A34}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix E — Tarieven, voorwaarden en regulering van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{832D7046-B2B7-560C-B88D-2DFCE50D3968}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{834414DD-95D3-5865-81C9-D4907126D8B6}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix G — Toezicht, handhaving, beleid en governance van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{83EFB29F-2CEA-5FE9-9392-D6C57930E8A6}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix G — Toezicht, handhaving, beleid en governance van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{843DCF6D-E502-59C2-A809-57791BC8CE19}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix D — Bijzondere systemen en infrastructuren van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{85C2CEDD-576F-5985-8F96-B49A010710CA}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{87DA5A60-5257-5D2D-BF52-201C695B0DD2}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-referentieketen, aangescherpt met Energiewet-haakjes rond beleid, bronkwalificatie, aansluiting, leveringszekerheid, systeembeheer en verantwoording."
+      }
+    ],
+    "{89B7A2B7-BCE4-596C-B8E2-413B0AE573A4}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix D — Bijzondere systemen en infrastructuren van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{8A0D736A-98DF-5AD0-B8B1-7DABBAD5E35E}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix E — Tarieven, voorwaarden en regulering van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{8A2F283B-EBA7-581E-94F0-4DB91F79D334}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix D — Bijzondere systemen en infrastructuren van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{8C149744-CD2F-52ED-BC5A-1BF3E24B9C5D}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{8CCFB90F-BDDF-5A4C-836F-318A6E599730}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{8FA6AED5-670E-54C1-B62F-A0854B4A2A85}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "Herkomst in oorspronkelijke catalogus: Energiewet artikel 1.1.."
+      }
+    ],
+    "{90030CF3-453E-5DA2-AAFE-D52426D6DA48}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix B — Meten, alloceren en garanties van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{93C649BE-7607-5DE0-83D7-8A4BE9789322}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix F — Gegevens, registers en gegevensuitwisseling van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{95C35F25-ABC1-5727-8295-6813B3F381D0}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix D — Bijzondere systemen en infrastructuren van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{98404BDB-C48C-5E1A-A8E8-B4D6EF2E9367}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix B — Meten, alloceren en garanties van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{9B93BDC4-F178-5238-B1BC-0D76E1881E1E}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix D — Bijzondere systemen en infrastructuren van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{9CEB0741-FE85-5A6A-A0A6-4DB33DF82ED9}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix B — Meten, alloceren en garanties van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{A22FAAC2-ACE9-55DE-9262-82CB4CD5AF17}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "Herkomst in oorspronkelijke catalogus: Energiewet artikel 1.1.."
+      }
+    ],
+    "{A245E243-524F-50B7-89B3-E73D364A66C0}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{A2C30C79-0F5A-5C2D-9779-3948F8BB2253}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{A3CBAB00-36D5-5E25-8734-08CC669F7139}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix B — Meten, alloceren en garanties van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{A43A5475-FA9D-5CD5-8BBE-1828C9843587}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix E — Tarieven, voorwaarden en regulering van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{A5884458-B910-5172-8E00-FE6CD81B5BEE}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-referentieketen, aangescherpt met Energiewet-haakjes rond gegevensprocessen, registers, identificatie, gegevensuitwisselingsentiteit, toegang, verstrekking, beveiliging en klachten."
+      }
+    ],
+    "{A58BAC8D-5817-5FED-BCEF-7BFEF5409F4B}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix G — Toezicht, handhaving, beleid en governance van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{A66BDD61-65B6-5AA0-B582-FE8B461C3D00}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix B — Meten, alloceren en garanties van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{A6A5326D-258F-594A-A582-B4A800A77CCB}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "Herkomst in oorspronkelijke catalogus: Energiewet artikel 1.1.."
+      }
+    ],
+    "{A6E7654E-FF36-56E5-8BD9-3F4D5FED5117}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix G — Toezicht, handhaving, beleid en governance van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{AB4A0DF6-D6ED-5BDD-B1A4-42DA53F64C23}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{AF0E683B-3993-5D62-B6A2-400A8E899189}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "Herkomst in oorspronkelijke catalogus: Energiewet artikel 1.1.."
+      }
+    ],
+    "{B0AA2AF7-CA0D-50B7-A020-37DC6221B4E5}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "Herkomst in oorspronkelijke catalogus: Energiewet artikel 1.1.."
+      }
+    ],
+    "{B0BCE03F-EBAF-5341-888F-33B80F60CBF2}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix E — Tarieven, voorwaarden en regulering van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{B1DC6FC5-6BAF-5693-A782-2527CD9B360C}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix A — Markt, levering en actieve afnemers van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{B1F2D8BF-CD36-58F3-A4AC-46A0F109887B}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "Herkomst in oorspronkelijke catalogus: Energiewet artikel 1.1.."
+      }
+    ],
+    "{B4722F83-2786-5805-96BF-90DEFD2BC690}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix G — Toezicht, handhaving, beleid en governance van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{B6F7B4CD-2C05-51B8-8E9B-80A6ADE7C0EB}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix A — Markt, levering en actieve afnemers van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{B7019E6F-A385-55E8-BCCF-BB6DB6F0B00F}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "Herkomst in oorspronkelijke catalogus: Energiewet artikel 1.1.."
+      }
+    ],
+    "{B73BCAF4-B909-5E5E-A3FF-FF32E2904622}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{B7FFA471-4EF2-5008-AB7E-37223B537C22}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{BA523269-9DBB-5F46-ADEF-2571C5DE3929}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "Herkomst in oorspronkelijke catalogus: Energiewet artikel 1.1.."
+      }
+    ],
+    "{BA6AC99B-A491-576F-BF80-5E88F4673F7B}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix F — Gegevens, registers en gegevensuitwisseling van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{BA87E578-43E5-563B-ACFB-1E114BEC1089}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{BD138C0B-CDE7-52FF-91B2-80E1EEFADE6B}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{BFDB4B83-A8EC-5E06-906A-10CABE29D4D4}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "contextvermelding",
+        "evidence": "Aandachtspunt: Systeemintegrator is een contextrol, niet automatisch een formele systeemrol in de zin van de Energiewet."
+      }
+    ],
+    "{C0DA0C44-54CA-5D60-9576-A77B9977612D}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix F — Gegevens, registers en gegevensuitwisseling van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{C12AE69B-6509-5479-9082-0CCE7F2A1181}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix F — Gegevens, registers en gegevensuitwisseling van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{C68D2DEA-C247-5929-943A-B9E356206146}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix D — Bijzondere systemen en infrastructuren van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{CD439442-E182-5B61-BEC6-D43A44DA3E51}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix A — Markt, levering en actieve afnemers van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{CDD8A245-0A5F-5007-A0A4-C5BEBF637035}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix F — Gegevens, registers en gegevensuitwisseling van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{CDE1FEBE-BB12-504F-A53E-C498FF44D87D}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{CE83DC17-35C2-5839-AB4F-51A8C6494B84}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix F — Gegevens, registers en gegevensuitwisseling van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{D1673094-D262-572F-A758-3CD49FE150D3}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix B — Meten, alloceren en garanties van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{D25DB11A-2CEF-5EDC-93BE-A8E420571751}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix B — Meten, alloceren en garanties van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{D57E689A-1C0E-53EF-B26C-3FBF6E26516B}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix G — Toezicht, handhaving, beleid en governance van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{D6EDD9A2-D368-52AB-ABA1-6083E92C4A3A}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix G — Toezicht, handhaving, beleid en governance van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{D7306AC1-7EB8-52A0-9901-794F3F64C5F0}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "Herkomst in oorspronkelijke catalogus: Energiewet artikel 1.1.."
+      }
+    ],
+    "{D7A3AC3E-BC08-4AD1-9481-BB20233E8436}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "contextvermelding",
+        "evidence": "Gegevensuitwisselingsentiteit is de wettelijk geregelde stelselrol bij toegang tot en uitwisseling van energiegegevens voor zover de Energiewet en uitvoeringsregels daarop van toepassing zijn. Deze rol is niet gelijk aan een generieke gegevensbemiddelaar. De precieze wettelijke taakafbakening en actuele uitvoeringsregels blijven onderworpen aan afzonderlijke juridische bronvalidatie."
+      }
+    ],
+    "{D805DD3F-6B22-537E-B2B0-5E9461A8A72B}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix G — Toezicht, handhaving, beleid en governance van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{D84E9017-63D7-5D91-855D-94509462B3BE}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "Herkomst in oorspronkelijke catalogus: Energiewet artikel 1.1.."
+      }
+    ],
+    "{D8B776E8-3BF1-5E4C-8B56-C8D8CBF9F0D7}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-referentieketen, aangescherpt met Energiewet-haakjes rond levering, actieve afnemers, energie delen, transport, meting, allocatie en consumentenbescherming."
+      }
+    ],
+    "{D9632324-99FB-5F88-9DC6-DF1669CAD10A}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{D9EAFFBF-7783-5A31-8187-7AD42484698A}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix A — Markt, levering en actieve afnemers van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{DA02E7D0-14EB-5128-93EE-2AADCC73A1F9}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "Herkomst in oorspronkelijke catalogus: Energiewet artikel 1.1.."
+      }
+    ],
+    "{DA074D7E-103D-52D8-8886-03552A283A58}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{DA2252FC-A5EC-5C54-A2EE-832D373D4766}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{DFEF9360-9840-5059-A70B-28C20B111EA9}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix F — Gegevens, registers en gegevensuitwisseling van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{E0206F77-B8F9-5AEF-84E2-BC912A28FA8F}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix G — Toezicht, handhaving, beleid en governance van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{E0CC8807-E6EB-572B-AEBD-4A6A1D359619}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Appendix B — Meten, alloceren en garanties uit de Energiewet-capability-uitwerking."
+      }
+    ],
+    "{E2C0BB05-CD66-54C7-969B-F81ED13B26AC}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "NEDRA-referentieketen, aangescherpt met Energiewet-haakjes rond systeembeheer, investeringsplanning, congestiebeheer, balancering, ondersteunende diensten, calamiteiten en structurele ontwikkeling."
+      }
+    ],
+    "{E30E804E-BFFF-5BB3-ACB1-E32F42C24554}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix D — Bijzondere systemen en infrastructuren van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{E580A121-368B-50CB-864A-4B8D5212AC1B}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "Herkomst in oorspronkelijke catalogus: Energiewet artikel 1.1.."
+      }
+    ],
+    "{E6ED6625-D738-56EA-BC4F-6E92DCDD319A}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix F — Gegevens, registers en gegevensuitwisseling van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{E7664524-CC71-5D0A-9031-17C25064125D}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix D — Bijzondere systemen en infrastructuren van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{E7D992C4-D473-5B9D-8A29-CCA738C8CA1B}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "Herkomst in oorspronkelijke catalogus: Energiewet artikel 1.1.."
+      }
+    ],
+    "{E8A0A563-34B8-5EC3-8F84-38B5D62A6F83}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix A — Markt, levering en actieve afnemers van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{EB540E05-AB90-56B8-B5E4-22C5B86C1B49}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{EC47619A-DF86-5B92-BFED-B30DCC43AA8E}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix E — Tarieven, voorwaarden en regulering van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{ED1497CF-D581-5397-882B-78D3D2EA0BBB}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix A — Markt, levering en actieve afnemers van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{EF2160E5-0A55-5AC4-86F0-6E8BA2BD9264}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix D — Bijzondere systemen en infrastructuren van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{F1553F08-FE42-502D-97F6-C9B15B902A05}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix F — Gegevens, registers en gegevensuitwisseling van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{F3A82DE7-D7FB-54C8-B986-0ECD0BEBFE9C}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix A — Markt, levering en actieve afnemers van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{F5537E19-EDFB-53B4-9664-A9D44E073BB9}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix A — Markt, levering en actieve afnemers van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{F5AE529E-956F-5199-9A30-2C15CCEEDFDC}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix F — Gegevens, registers en gegevensuitwisseling van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{F8181219-141E-596B-AE9C-BE3AA91847B2}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix F — Gegevens, registers en gegevensuitwisseling van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{F8B2C03C-206E-5933-A288-CF0591F46E18}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix C — Systeembeheer, infrastructuur en aansluitingen van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{FB274734-EE7D-52B3-BB7D-AA2A86F9121D}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix A — Markt, levering en actieve afnemers van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ],
+    "{FD46BB4F-9C9A-50C6-ADB0-F2A0BCBF0612}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "Herkomst in oorspronkelijke catalogus: Energiewet artikel 1.1.."
+      }
+    ],
+    "{FDD363EC-9CD2-50C8-A351-738645A09BC0}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "Herkomst in oorspronkelijke catalogus: Energiewet artikel 1.1.."
+      }
+    ],
+    "{FEA39609-1367-5068-A116-7F74C2BC75FB}": [
+      {
+        "id": "energiewet",
+        "name": "Energiewet",
+        "type": "herkomstvermelding",
+        "evidence": "De oorsprong: Afgeleid uit Appendix D — Bijzondere systemen en infrastructuren van de Energiewet-capability-uitwerking; genormaliseerd als stabiel vermogen en niet als letterlijke artikellijst."
+      }
+    ]
+  },
+  "count": 435
+}

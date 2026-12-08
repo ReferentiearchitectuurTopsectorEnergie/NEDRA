@@ -1,0 +1,26 @@
+{
+  "release": "NEDRA_2.0.0",
+  "source_file": "NEDRA_2.0.0_KETENCONTEXTRELATIES_NATIVE_EA_EXPORT.zip",
+  "source_xml_sha256": "57dbed1e5cfc502444d8454d10e3eb2fb5e44d1aed4cca9fa02537e21c82fde7",
+  "source_connector_count": 664,
+  "source_object_count": 1390,
+  "published_count": 919,
+  "new_context_relations": 26,
+  "method": "EA XML, GUID-gebonden; geen indirecte verbindingen als directe relatie gepresenteerd",
+  "registers": {
+    "capabilities": 183,
+    "componenten": 40,
+    "fysieke-voorzieningen": 63,
+    "informatierollen": 79,
+    "informatievoorzieningen": 26,
+    "modellen": 21,
+    "objectinformatie": 287,
+    "organisatorische-afspraken": 21,
+    "processen": 19,
+    "referentieketens": 24,
+    "semantische-afspraken": 21,
+    "sturingsvoorzieningen": 110,
+    "technische-afspraken": 21,
+    "rolcontexten": 4
+  }
+}

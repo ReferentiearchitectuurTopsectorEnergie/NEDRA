@@ -1,0 +1,5 @@
+/* SVG-exportactie naast de boom-bediening, consistent op alle viewers. */
+.tree-svg-export{display:inline-flex;align-items:center;justify-content:center;min-height:34px;padding:7px 12px;border:1px solid #9dbecb;background:#f4fafc;color:#15546f;font:inherit;font-size:.86rem;font-weight:650;cursor:pointer;border-radius:4px;white-space:nowrap;margin-left:8px}
+.tree-svg-export:hover{background:#e5f3f8;border-color:#427f9c}
+.tree-svg-export:focus-visible{outline:2px solid #0e6795;outline-offset:2px}
+@media(max-width:720px){.tree-svg-export{margin:8px 0 0 0;width:100%}}

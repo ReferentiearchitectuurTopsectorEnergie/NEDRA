@@ -1,0 +1,312 @@
+{
+  "package": {
+    "id": 271,
+    "name": "Semantisch",
+    "notes": null,
+    "guid": "{1ECBF68B-17D2-49b1-9822-F2DEBB25AA04}"
+  },
+  "diagrams": [
+    {
+      "id": 186,
+      "name": "Semantisch",
+      "type": "Logical",
+      "notes": "Deze view ordent semantische ketenafspraken van richting naar invulling. \n\nSemantische afspraakprincipes geven richting aan gedeelde betekenis van objectinformatie, begrippen, attributen, statussen, collectievormen en informatieproducten.\n\nSemantische afspraakeisen vertalen deze principes naar concrete voorwaarden voor definities, metadata, granulariteit, kwaliteit en toepassingsprofielen.\n\nSemantische afspraakkaders geven aan hoe deze eisen in de praktijk worden vastgelegd, bijvoorbeeld in begrippenkaders, informatiemodellen, gegevensprofielen of semantische toepassingsprofielen.\n\nNEDRA benoemt hiermee welk type semantische afspraken nodig is; de toepassingspraktijk bepaalt de concrete standaard, definitie of profielkeuze.",
+      "guid": "{4B68B56F-9DEE-4bbc-AFAB-73C055AFEC7F}"
+    },
+    {
+      "id": 212,
+      "name": "Semantische afspraakeisen",
+      "type": "Logical",
+      "notes": "Waar de semantische afspraakprincipes richting geven aan gedeelde betekenis, maken deze afspraakeisen concreet wat minimaal moet zijn vastgelegd om objectinformatie, collecties en informatieproducten eenduidig te kunnen interpreteren en hergebruiken.\n\nSemantische wijzigingen moeten worden geversioneerd en beoordeeld\n\nWanneer definities, attributen, statussen, collectievormen of informatieproducten veranderen, moet duidelijk zijn welke versie geldt en wat de impact is op bestaande ketenafspraken, gegevensproducten en toepassingen.\n\nCollectievorm moet selectiecriteria, scope en peilmoment bevatten\n\nAls informatie betrekking heeft op een collectie van objecten, moet expliciet zijn hoe die collectie is samengesteld. Bijvoorbeeld op basis van gebied, EAN-codes, deelnemerschap, nettopologie, contractrelatie of tijdvenster. Ook scope en peilmoment moeten bekend zijn, zodat de collectie reproduceerbaar is.\n\nGranulariteit moet passen bij doelbinding en herleidbaarheidsrisico\n\nHet detailniveau van informatie moet aansluiten op het gebruiksdoel. Individuele, geografische, temporele of geaggregeerde gegevens mogen niet gedetailleerder zijn dan nodig. Dit is vooral belangrijk bij meetdata, gebiedsprofielen en collectieve informatieproducten.\n\nMetadata moet herkomst, kwaliteit, actualiteit en classificatie bevatten\n\nInformatie moet voorzien zijn van metadata waarmee duidelijk wordt waar de data vandaan komt, hoe actueel deze is, welke kwaliteit zij heeft en onder welke classificatie of gebruikscondities zij valt.\n\nObjectdefinities moeten context, bron en relaties bevatten\n\nEen objectdefinitie moet meer bevatten dan een naam. Zij moet aangeven in welke context het object wordt gebruikt, welke bron leidend is en hoe het object samenhangt met andere objecten, zoals aansluiting, meetpunt, installatie, netvlak, deelnemer of congestiegebied.\n\nObjectinformatie moet worden geselecteerd uit de NEDRA-objectcatalogus\n\nNieuwe informatiebehoeften moeten waar mogelijk worden gekoppeld aan bestaande objectinformatie in de NEDRA-objectcatalogus. Alleen wanneer een object ontbreekt of onvoldoende passend is, wordt een uitbreiding of toepassingsspecifieke verfijning voorgesteld.\n\nSamenstellings- en aggregatieregels moeten zijn vastgelegd\n\nWanneer informatie wordt samengesteld, verrijkt, geaggregeerd of afgeleid, moeten de regels daarvoor expliciet zijn. Dit maakt duidelijk hoe een informatieproduct tot stand is gekomen en voorkomt dat verschillende partijen verschillende uitkomsten krijgen op basis van dezelfde broninformatie.\n\nSemantische standaard of toepassingsprofiel moet zijn aangegeven\n\nPer informatieproduct of gegevensuitwisseling moet duidelijk zijn welke semantische standaard, welk informatiemodel of welk toepassingsprofiel wordt gebruikt. Denk aan een begrippenkader, objectmodel, ESDL-profiel, CIM/CGMES-profiel, SAREF-profiel of een NEDRA-toepassingsprofiel.",
+      "guid": "{376D28C2-AAB0-446e-8F72-4098132BE1F9}"
+    },
+    {
+      "id": 213,
+      "name": "Semantische afspraakkaders",
+      "type": "Logical",
+      "notes": "Dit zijn de vormen waarin semantische afspraakeisen in de toepassingspraktijk kunnen worden vastgelegd. Waar semantische principes richting geven en semantische eisen aangeven wat minimaal geregeld moet zijn, beschrijven deze afspraakkaders waarin de gedeelde betekenis concreet wordt vastgelegd.\n\nStandaardisatie- en toepassingsprofiel\n\nLegt vast welke standaard, welk profiel of welke combinatie van standaarden in een bepaalde toepassing wordt gebruikt. Dit kan bijvoorbeeld gaan om ESDL, CIM/CGMES, SAREF, VIVET-begrippen, NBility-objecten of een NEDRA-toepassingsprofiel. Het profiel maakt duidelijk welke delen van een standaard verplicht, optioneel of niet van toepassing zijn.\n\nBegrippen- en definitieafspraak\n\nLegt vast welke begrippen worden gebruikt en welke betekenis zij hebben. Dit voorkomt dat partijen dezelfde termen verschillend interpreteren. Voorbeelden zijn afspraken over begrippen zoals aansluiting, meetpunt, installatie, congestiegebied, energiehubgebied, deelnemer, gegevensproduct of collectievorm.\n\nCollectievormprofiel\n\nLegt vast hoe een collectie van objecten wordt samengesteld. Dit profiel beschrijft bijvoorbeeld selectiecriteria, scope, peilmoment, geografische afbakening, administratieve relatie, deelnemerslijst, nettopologische samenhang of aggregatieniveau. Daarmee wordt een collectie reproduceerbaar en toetsbaar.\n\nInformatieproductprofiel\n\nLegt vast hoe een informatieproduct wordt samengesteld, geïnterpreteerd en gebruikt. Denk aan een gebiedsprofiel, geaggregeerd meetprofiel, congestiebeeld, netimpactanalyse, energiehubontwerp of flexibiliteitsprofiel. Het profiel beschrijft onder andere bronobjecten, betekenis, bewerkingen, aannames, kwaliteit en gebruikscontext.\n\nMetadata- en kwaliteitsprofiel\n\nLegt vast welke metadata en kwaliteitskenmerken bij informatie moeten worden vastgelegd. Bijvoorbeeld herkomst, actualiteit, volledigheid, nauwkeurigheid, classificatie, versie, peilmoment, bronhouder, datakwaliteit en toegangscondities. Dit profiel maakt informatie beter vindbaar, toetsbaar en herbruikbaar.\n\nObjectinformatieprofiel\n\nLegt vast welke objectinformatie binnen een toepassing relevant is en welke definities, attributen, relaties en identificaties daarbij horen. Dit profiel verbindt de informatiebehoefte met de NEDRA-objectcatalogus en voorkomt dat elke toepassing opnieuw eigen objectdefinities introduceert.",
+      "guid": "{A5987774-3801-4858-9BAF-3418555C0D77}"
+    },
+    {
+      "id": 211,
+      "name": "Semantische afspraakprincipes",
+      "type": "Logical",
+      "notes": "Dit zijn richtinggevende uitgangspunten voor gedeelde betekenis in ketensamenwerking. Ze zorgen ervoor dat partijen niet alleen gegevens uitwisselen, maar ook dezelfde betekenis geven aan de objecten, begrippen, collecties en informatieproducten die daarbij worden gebruikt.\n\nObjectinformatie is leidend voor informatiebehoeften\n\nNEDRA vertrekt niet vanuit losse datasets, maar vanuit herkenbare objecten in de energieketen. Denk aan aansluiting, meetpunt, installatie, congestiegebied, netvlak, deelnemer, contract of gegevensproduct. De informatiebehoefte wordt dus steeds gekoppeld aan objectinformatie: over welk object gaat de vraag, welke kenmerken zijn nodig en in welke ketencontext wordt de informatie gebruikt?\n\nBetekenis wordt expliciet en gedeeld vastgelegd\n\nDe betekenis van begrippen, objecten, attributen en statussen moet expliciet worden beschreven. Dit voorkomt dat partijen dezelfde term verschillend interpreteren. Een aansluiting, meetpunt, congestiegebied of energiehubgebied moet dus niet alleen technisch of administratief bestaan, maar ook semantisch eenduidig zijn gedefinieerd.\n\nCollectievormen zijn expliciet en reproduceerbaar\n\nWanneer informatie betrekking heeft op meerdere objecten, moet duidelijk zijn hoe die collectie tot stand komt. Bijvoorbeeld: individueel object, administratieve collectie, geografische collectie, deelnemerscollectie, nettopologische collectie of vrije/op-maat collectie. De selectiecriteria moeten expliciet zijn, zodat de collectie herleidbaar, toetsbaar en opnieuw samenstelbaar is.\n\nInformatieproducten zijn herleidbaar tot bronobjecten en betekenis\n\nEen informatieproduct, zoals een gebiedsprofiel, congestiebeeld, energiehubontwerp of geaggregeerd meetprofiel, moet herleidbaar zijn tot de gebruikte bronobjecten, definities, bewerkingen en aannames. Daarmee blijft duidelijk wat het informatieproduct betekent, waar het vandaan komt en waarvoor het verantwoord kan worden gebruikt.",
+      "guid": "{8B29B739-6194-456d-B505-03E02BF8CA09}"
+    }
+  ],
+  "objects": [
+    {
+      "id": 7051,
+      "name": "Begrippen- en definitieafspraak",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Contract",
+      "note": "NEDRA-term\n\nDit element is een afspraakkader. De ArchiMate 4.0-typeaanduiding blijft Contract, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Semantisch\nAfspraaktype: Contract\n\nAfspraak over de gebruikte begrippen, definities, synoniemen, taxonomie en scope van de begrippen binnen een ketencontext.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{B03F6F0B-1477-51FF-92E7-EE81E14DBF5C}"
+    },
+    {
+      "id": 7038,
+      "name": "Betekenis wordt expliciet en gedeeld vastgelegd",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Principle",
+      "note": "NEDRA-term\n\nDit element is een afspraakprincipe. De ArchiMate 4.0-typeaanduiding blijft Principle, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Semantisch\nAfspraaktype: Principle\n\nBegrippen, objecten, attributen, statussen en relaties hebben een vastgestelde betekenis die door betrokken rollen wordt gedeeld.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{235DE5CE-FC71-5B3C-83E2-C34D32BEDF19}"
+    },
+    {
+      "id": 7048,
+      "name": "Collectievorm moet selectiecriteria, scope en peilmoment bevatten",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Requirement",
+      "note": "NEDRA-term\n\nDit element is een afspraakeis. De ArchiMate 4.0-typeaanduiding blijft Requirement, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Semantisch\nAfspraaktype: Requirement\n\nBij geografische, administratieve, contractuele, dynamische of vrije collecties moeten selectiecriteria, scope, granulariteit en peilmoment expliciet worden gemaakt.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{69500CFE-D708-58D8-B9B3-C0074674D0E7}"
+    },
+    {
+      "id": 7039,
+      "name": "Collectievormen zijn expliciet en reproduceerbaar",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Principle",
+      "note": "NEDRA-term\n\nDit element is een afspraakprincipe. De ArchiMate 4.0-typeaanduiding blijft Principle, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Semantisch\nAfspraaktype: Principle\n\nWanneer informatie betrekking heeft op meerdere objecten, wordt vastgelegd hoe de collectie is gevormd, met welke selectiecriteria, welk aggregatieniveau en welk peilmoment.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{FA89CA4F-4EAC-51BC-94AA-EF08D016109A}"
+    },
+    {
+      "id": 7049,
+      "name": "Collectievormprofiel",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Contract",
+      "note": "NEDRA-term\n\nDit element is een afspraakkader. De ArchiMate 4.0-typeaanduiding blijft Contract, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Semantisch\nAfspraaktype: Contract\n\nAfspraak waarin selectiecriteria, scope, aggregatieniveau, peilmoment en herleidbaarheid van een collectie zijn vastgelegd.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{CE295E26-74E2-5567-8AE6-808E5BE761BA}"
+    },
+    {
+      "id": 7045,
+      "name": "Granulariteit moet passen bij doelbinding en herleidbaarheidsrisico",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Requirement",
+      "note": "NEDRA-term\n\nDit element is een afspraakeis. De ArchiMate 4.0-typeaanduiding blijft Requirement, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Semantisch\nAfspraaktype: Requirement\n\nGeografische, temporele en objectmatige granulariteit moet aansluiten op doelbinding, noodzakelijkheid, proportionaliteit en het risico op herleidbaarheid.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{1A8411BF-5EB1-56C7-B069-FCC8DA69F6CD}"
+    },
+    {
+      "id": 7037,
+      "name": "Informatieproducten zijn herleidbaar tot bronobjecten en betekenis",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Principle",
+      "note": "NEDRA-term\n\nDit element is een afspraakprincipe. De ArchiMate 4.0-typeaanduiding blijft Principle, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Semantisch\nAfspraaktype: Principle\n\nSamengestelde of afgeleide informatieproducten blijven herleidbaar tot bronobjecten, gebruikte definities, bewerkingen, kwaliteitslabels en toegangscondities.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{52C4120D-0BD2-52B6-A92C-A2206AF6E357}"
+    },
+    {
+      "id": 7054,
+      "name": "Informatieproductprofiel",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Contract",
+      "note": "NEDRA-term\n\nDit element is een afspraakkader. De ArchiMate 4.0-typeaanduiding blijft Contract, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Semantisch\nAfspraaktype: Contract\n\nAfspraak waarin samenstelling, betekenis, aggregatie, kwaliteitslabels, bronverwijzingen en gebruikscontext van een informatieproduct zijn vastgelegd.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{8159BAFA-BF23-53FA-A358-DD14E46C000A}"
+    },
+    {
+      "id": 7042,
+      "name": "Metadata moet herkomst, kwaliteit, actualiteit en classificatie bevatten",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Requirement",
+      "note": "NEDRA-term\n\nDit element is een afspraakeis. De ArchiMate 4.0-typeaanduiding blijft Requirement, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Semantisch\nAfspraaktype: Requirement\n\nIeder gegevensproduct of informatieproduct moet metadata bevatten over herkomst, kwaliteit, actualiteit, granulariteit, classificatie, geldigheid en versie.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{2EB50A1A-2C11-50A2-A746-13DEDF8322D6}"
+    },
+    {
+      "id": 7053,
+      "name": "Metadata- en kwaliteitsprofiel",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Contract",
+      "note": "NEDRA-term\n\nDit element is een afspraakkader. De ArchiMate 4.0-typeaanduiding blijft Contract, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Semantisch\nAfspraaktype: Contract\n\nAfspraak over metadata, datakwaliteit, provenance, lineage, actualiteit, versie, classificatie en beperkingen van een gegevensproduct.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{E79585EE-443D-5F36-9D22-D6B10F9FACF3}"
+    },
+    {
+      "id": 7047,
+      "name": "Objectdefinities moeten context, bron en relaties bevatten",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Requirement",
+      "note": "NEDRA-term\n\nDit element is een afspraakeis. De ArchiMate 4.0-typeaanduiding blijft Requirement, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Semantisch\nAfspraaktype: Requirement\n\nPer object moet de betekenis worden vastgelegd inclusief context, bronhouder, attributen, statussen, relaties en eventuele synoniemen.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{5BDF36B8-8F67-5040-A729-2324F472C3E0}"
+    },
+    {
+      "id": 7040,
+      "name": "Objectinformatie is leidend voor informatiebehoeften",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Principle",
+      "note": "NEDRA-term\n\nDit element is een afspraakprincipe. De ArchiMate 4.0-typeaanduiding blijft Principle, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Semantisch\nAfspraaktype: Principle\n\nInformatiebehoeften worden geformuleerd rond herkenbare objectinformatie en niet rond losse datasets of systeemvelden.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{C3325374-8657-5263-99E3-DB4BC10784F7}"
+    },
+    {
+      "id": 7046,
+      "name": "Objectinformatie moet worden geselecteerd uit de NEDRA-objectcatalogus",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Requirement",
+      "note": "NEDRA-term\n\nDit element is een afspraakeis. De ArchiMate 4.0-typeaanduiding blijft Requirement, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Semantisch\nAfspraaktype: Requirement\n\nElke informatiebehoefte moet verwijzen naar bestaande objectinformatie of expliciet aangeven dat een nieuw object of objectcluster nodig is.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{3EA9B824-10AE-5CE7-9190-900CFB303680}"
+    },
+    {
+      "id": 7050,
+      "name": "Objectinformatieprofiel",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Contract",
+      "note": "NEDRA-term\n\nDit element is een afspraakkader. De ArchiMate 4.0-typeaanduiding blijft Contract, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Semantisch\nAfspraaktype: Contract\n\nAfspraak waarin per objectinformatiecluster is vastgelegd welke objecten, attributen, statussen, relaties en bronhouders in een use case worden gebruikt.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{ED1B6C58-0137-5CFD-96A3-91CB3C222814}"
+    },
+    {
+      "id": 7044,
+      "name": "Samenstellings- en aggregatieregels moeten zijn vastgelegd",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Requirement",
+      "note": "NEDRA-term\n\nDit element is een afspraakeis. De ArchiMate 4.0-typeaanduiding blijft Requirement, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Semantisch\nAfspraaktype: Requirement\n\nVoor samengestelde informatieproducten moeten regels voor combinatie, aggregatie, anonimisering, afleiding en kwaliteitsdoorwerking zijn vastgelegd.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{AA21C74F-D2F7-5004-A83E-0B6C4F12E286}"
+    },
+    {
+      "id": 7110,
+      "name": "Semantisch : Semantische afspraakeisen",
+      "object_type": "Text",
+      "stereotype": null,
+      "note": "Semantisch : Semantische afspraakeisen",
+      "guid": "{A2E9D737-195E-48d5-9596-500C93EAF840}"
+    },
+    {
+      "id": 7108,
+      "name": "Semantisch : Semantische afspraakkaders",
+      "object_type": "Text",
+      "stereotype": null,
+      "note": "Semantisch : Semantische afspraakkaders",
+      "guid": "{1AA1DC45-88D5-43b5-B10D-245058EAD1DD}"
+    },
+    {
+      "id": 7109,
+      "name": "Semantisch : Semantische afspraakprincipes",
+      "object_type": "Text",
+      "stereotype": null,
+      "note": "Semantisch : Semantische afspraakprincipes",
+      "guid": "{51CD2E8E-4ADC-4252-86A9-D6D5B4A1630E}"
+    },
+    {
+      "id": 7025,
+      "name": "Semantische afspraakeisen",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Requirement",
+      "note": "Doel binnen NEDRA\n\nDit bovenliggende afspraakeis groepeert de afspraakeisen op de semantische laag van ketenafspraken. NEDRA gebruikt dit op referentiearchitectuurniveau om richting te geven aan afspraken die in de toepassingspraktijk concreet worden ingevuld.\n\nGebruik\n\nGebruik dit element als ordenend bovenliggend afspraakeis; niet als package.\n\nKoppel concrete afspraakeisen als specialisaties aan dit element.\n\nGebruik de onderliggende afspraken om referentieketens, capabilities, objectinformatie en informatie- of stelselrollen met elkaar te verbinden.\n\nConcretisering in de praktijk\n\nDe toepassingspraktijk, zoals een toepassingsprofiel, doelarchitectuur of praktijkcase, vult dit generieke kader nader in met specifieke procedures, profielen, overeenkomsten, besluiten of uitvoeringsvoorwaarden.",
+      "guid": "{E82267FD-09E3-58C5-BCC7-B5D7DE7C7B67}"
+    },
+    {
+      "id": 7024,
+      "name": "Semantische afspraakkaders",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Contract",
+      "note": "Doel binnen NEDRA\n\nDit bovenliggende afspraakkader groepeert de afspraakkaders op de semantische laag van ketenafspraken. NEDRA gebruikt dit op referentiearchitectuurniveau om richting te geven aan afspraken die in de toepassingspraktijk concreet worden ingevuld.\n\nGebruik\n\nGebruik dit element als ordenend bovenliggend afspraakkader; niet als package.\n\nKoppel concrete afspraakkaders als specialisaties aan dit element.\n\nGebruik de onderliggende afspraken om referentieketens, capabilities, objectinformatie en informatie- of stelselrollen met elkaar te verbinden.\n\nConcretisering in de praktijk\n\nDe toepassingspraktijk, zoals een toepassingsprofiel, doelarchitectuur of praktijkcase, vult dit generieke kader nader in met specifieke procedures, profielen, overeenkomsten, besluiten of uitvoeringsvoorwaarden.",
+      "guid": "{A9CC6ED2-3065-5B28-BF2B-987F9D7B4519}"
+    },
+    {
+      "id": 7026,
+      "name": "Semantische afspraakprincipes",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Principle",
+      "note": "Doel binnen NEDRA\n\nDit bovenliggende afspraakprincipe groepeert de afspraakprincipes op de semantische laag van ketenafspraken. NEDRA gebruikt dit op referentiearchitectuurniveau om richting te geven aan afspraken die in de toepassingspraktijk concreet worden ingevuld.\n\nGebruik\n\nGebruik dit element als ordenend bovenliggend afspraakprincipe; niet als package.\n\nKoppel concrete afspraakprincipes als specialisaties aan dit element.\n\nGebruik de onderliggende afspraken om referentieketens, capabilities, objectinformatie en informatie- of stelselrollen met elkaar te verbinden.\n\nConcretisering in de praktijk\n\nDe toepassingspraktijk, zoals een toepassingsprofiel, doelarchitectuur of praktijkcase, vult dit generieke kader nader in met specifieke procedures, profielen, overeenkomsten, besluiten of uitvoeringsvoorwaarden.",
+      "guid": "{26425725-37C6-58E9-AE80-2F33A2126CD1}"
+    },
+    {
+      "id": 7043,
+      "name": "Semantische standaard of toepassingsprofiel moet zijn aangegeven",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Requirement",
+      "note": "NEDRA-term\n\nDit element is een afspraakeis. De ArchiMate 4.0-typeaanduiding blijft Requirement, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Semantisch\nAfspraaktype: Requirement\n\nVoor herhaalde of ketenbrede uitwisseling moet zijn aangegeven welke semantische standaard, begrippenkader, profiel of vertaling wordt toegepast.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{4757E85C-BF46-5E4B-AA00-2087CFA29CFA}"
+    },
+    {
+      "id": 7041,
+      "name": "Semantische wijzigingen moeten worden geversioneerd en beoordeeld",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Requirement",
+      "note": "NEDRA-term\n\nDit element is een afspraakeis. De ArchiMate 4.0-typeaanduiding blijft Requirement, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Semantisch\nAfspraaktype: Requirement\n\nWijzigingen in begrippen, objectdefinities, profielen en collectievormen moeten worden geversioneerd en beoordeeld op impact voor ketens, rollen en gegevensproducten.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{6489322E-9D0C-5D75-8B53-28623D7EEFCE}"
+    },
+    {
+      "id": 7052,
+      "name": "Standaardisatie- en toepassingsprofiel",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Contract",
+      "note": "NEDRA-term\n\nDit element is een afspraakkader. De ArchiMate 4.0-typeaanduiding blijft Contract, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Semantisch\nAfspraaktype: Contract\n\nAfspraak over toe te passen semantische taal, standaard, informatiemodel of vertaallaag voor een ketencontext of praktijkcase.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{40B6D8B0-ACF4-5C6B-A5FC-8C0CB4F81F57}"
+    }
+  ],
+  "published_structure": {
+    "principles": [
+      {
+        "name": "Objectinformatie is leidend voor informatiebehoeften",
+        "description": "NEDRA vertrekt vanuit herkenbare objecten in de energieketen. De informatiebehoefte wordt steeds gekoppeld aan objectinformatie: over welk object gaat de vraag, welke kenmerken zijn nodig en in welke ketencontext?"
+      },
+      {
+        "name": "Betekenis wordt expliciet en gedeeld vastgelegd",
+        "description": "De betekenis van begrippen, objecten, attributen en statussen wordt expliciet beschreven, zodat partijen dezelfde termen niet verschillend interpreteren."
+      },
+      {
+        "name": "Collectievormen zijn expliciet en reproduceerbaar",
+        "description": "Wanneer informatie betrekking heeft op meerdere objecten, moet duidelijk zijn hoe die collectie tot stand komt en opnieuw kan worden samengesteld."
+      },
+      {
+        "name": "Informatieproducten zijn herleidbaar tot bronobjecten en betekenis",
+        "description": "Een informatieproduct moet herleidbaar zijn tot gebruikte bronobjecten, definities, bewerkingen en aannames, zodat duidelijk blijft wat het betekent en waarvoor het verantwoord kan worden gebruikt."
+      }
+    ],
+    "requirements": [
+      {
+        "name": "Semantische wijzigingen moeten worden geversioneerd en beoordeeld",
+        "description": "Bij wijzigingen in definities, attributen, statussen, collectievormen of informatieproducten moet duidelijk zijn welke versie geldt en wat de impact is."
+      },
+      {
+        "name": "Collectievorm moet selectiecriteria, scope en peilmoment bevatten",
+        "description": "Bij collecties moet expliciet zijn hoe deze zijn samengesteld, bijvoorbeeld op basis van gebied, EAN-codes, deelnemerschap, nettopologie, contractrelatie of tijdvenster."
+      },
+      {
+        "name": "Granulariteit moet passen bij doelbinding en herleidbaarheidsrisico",
+        "description": "Het detailniveau van informatie moet aansluiten op het gebruiksdoel en mag niet gedetailleerder zijn dan nodig."
+      },
+      {
+        "name": "Metadata moet herkomst, kwaliteit, actualiteit en classificatie bevatten",
+        "description": "Informatie bevat metadata over herkomst, actualiteit, kwaliteit, classificatie en gebruikscondities."
+      },
+      {
+        "name": "Objectdefinities moeten context, bron en relaties bevatten",
+        "description": "Een objectdefinitie beschrijft context, leidende bron en relaties met andere objecten, zoals aansluiting, meetpunt, installatie, netvlak of congestiegebied."
+      },
+      {
+        "name": "Objectinformatie moet worden geselecteerd uit de NEDRA-objectcatalogus",
+        "description": "Nieuwe informatiebehoeften worden waar mogelijk gekoppeld aan bestaande objectinformatie. Alleen bij ontbrekende of onvoldoende passende objecten wordt uitbreiding voorgesteld."
+      },
+      {
+        "name": "Samenstellings- en aggregatieregels moeten zijn vastgelegd",
+        "description": "Bij samenstellen, verrijken, aggregeren of afleiden van informatie moeten de regels expliciet zijn, zodat informatieproducten herleidbaar blijven."
+      },
+      {
+        "name": "Semantische standaard of toepassingsprofiel moet zijn aangegeven",
+        "description": "Per informatieproduct of gegevensuitwisseling moet duidelijk zijn welk begrippenkader, informatiemodel, standaard of toepassingsprofiel wordt gebruikt."
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "Standaardisatie- en toepassingsprofiel",
+        "description": "Legt vast welke standaard, welk profiel of welke combinatie van standaarden in een toepassing wordt gebruikt, inclusief verplichte, optionele of niet-toepasselijke delen."
+      },
+      {
+        "name": "Begrippen- en definitieafspraak",
+        "description": "Legt vast welke begrippen worden gebruikt en welke betekenis zij hebben, zodat partijen termen niet verschillend interpreteren."
+      },
+      {
+        "name": "Collectievormprofiel",
+        "description": "Legt vast hoe een collectie van objecten wordt samengesteld, inclusief selectiecriteria, scope, peilmoment, afbakening en aggregatieniveau."
+      },
+      {
+        "name": "Informatieproductprofiel",
+        "description": "Legt vast hoe een informatieproduct wordt samengesteld, geïnterpreteerd en gebruikt, inclusief bronobjecten, betekenis, bewerkingen, aannames, kwaliteit en gebruikscontext."
+      },
+      {
+        "name": "Metadata- en kwaliteitsprofiel",
+        "description": "Legt vast welke metadata en kwaliteitskenmerken bij informatie worden vastgelegd, zoals herkomst, actualiteit, volledigheid, nauwkeurigheid, classificatie en toegangscondities."
+      },
+      {
+        "name": "Objectinformatieprofiel",
+        "description": "Legt vast welke objectinformatie binnen een toepassing relevant is en welke definities, attributen, relaties en identificaties daarbij horen."
+      }
+    ]
+  }
+}

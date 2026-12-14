@@ -1,0 +1,201 @@
+{
+  "package": "Bouwblokken",
+  "diagrams": [
+    {
+      "Name": "Bouwblokken",
+      "Notes": "NEDRA gebruikt bouwblokken om de generieke keteninformatie en ketenafspraken te verbinden met concrete, herbruikbare invullingen uit bestaande standaarden, modellen, methodieken, voorzieningen en technologie&#235;n. De bouwblokken zijn geordend op drie niveaus: \r\n&nbsp;\r\n<ul>\r\n\t<li><b>Procesbouwblokken</b>\r\nBeschrijven herbruikbare werkwijzen in de samenwerking tussen rollen.</li>\r\n\t<li><b>Modelbouwblokken </b>\r\nBeschrijven hoe informatie, objecten, profielen en methodieken eenduidig worden vastgelegd. </li>\r\n\t<li><b>Componentbouwblokken\r\n</b>Componentbouwblokken beschrijven welke standaarden, applicatietypen, interfacetypen en diensttypen de realisatie ondersteunen.</li>\r\n</ul>\r\n\r\nBouwblokken vormen de praktische vertaling van het NEDRA-raamwerk naar toepasbare architectuurkeuzes in praktijktoepassingen."
+    },
+    {
+      "Name": "Componenten",
+      "Notes": ""
+    },
+    {
+      "Name": "Modellen",
+      "Notes": ""
+    },
+    {
+      "Name": "Processen",
+      "Notes": ""
+    }
+  ],
+  "counts": [
+    {
+      "type": "ArchiMate_ApplicationInterface",
+      "count": 15
+    },
+    {
+      "type": "ArchiMate_DataObject",
+      "count": 14
+    },
+    {
+      "type": "ArchiMate_BusinessProcess",
+      "count": 14
+    },
+    {
+      "type": "ArchiMate_ApplicationComponent",
+      "count": 14
+    },
+    {
+      "type": "ArchiMate_Requirement",
+      "count": 6
+    },
+    {
+      "type": "ArchiMate_BusinessObject",
+      "count": 6
+    },
+    {
+      "type": "Text",
+      "count": 5
+    },
+    {
+      "type": "ArchiMate_ApplicationCollaboration",
+      "count": 5
+    },
+    {
+      "type": "ArchiMate_BusinessFunction",
+      "count": 4
+    },
+    {
+      "type": "Package",
+      "count": 3
+    },
+    {
+      "type": "Boundary",
+      "count": 2
+    },
+    {
+      "type": "Artifact",
+      "count": 1
+    },
+    {
+      "type": "ArchiMate_BusinessService",
+      "count": 1
+    },
+    {
+      "type": "ArchiMate_ApplicationService",
+      "count": 1
+    }
+  ],
+  "objects": [
+    {
+      "name": "AS4 en EDIFACT",
+      "type": "ArchiMate_ApplicationInterface",
+      "note": "Beschrijving B2B-berichtuitwisseling en marktcommunicatie, onder meer voor gestructureerde berichten tussen marktpartijen. Oorsprong Data-X en de technische capabilityanalyse. Relatie met referentieketen en stadium Energie transporteren, gebruiken en uitwisselen; stadium marktcommunicatie. Relatie met capabilities Mark"
+    },
+    {
+      "name": "Compliance Engine",
+      "type": "ArchiMate_ApplicationComponent",
+      "note": "Beschrijving Component voor automatische validatie van conformiteit met ecosystemen, standaarden of toelatingseisen. Oorsprong GAIA-X en de technische capabilityanalyse. Relatie met referentieketen en stadium Alle referentieketens; stadium conformiteit aantonen. Relatie met capabilities Conformiteit toetsen, toelating "
+    },
+    {
+      "name": "Componenten",
+      "type": "Package",
+      "note": ""
+    },
+    {
+      "name": "Conformiteits- en validatieprofiel",
+      "type": "ArchiMate_Requirement",
+      "note": "Beschrijving Eisenprofiel voor toetsing van datasets, services, deelnemers en componenten op afgesproken standaarden. Oorsprong GAIA-X CAP/SHACL, ISO/IEC 17000, SGAM, Data-X. Relatie met referentieketen en stadium Alle referentieketens; stadium toetsen, valideren en conformeren. Relatie met capabilities Conformiteit to"
+    },
+    {
+      "name": "CSET / security assessment tooling",
+      "type": "ArchiMate_ApplicationComponent",
+      "note": "Beschrijving Tooling voor beoordeling van cybersecurity, kwetsbaarheden en maturity van smart-grid of OT-omgevingen. Oorsprong MSRA en de technische capabilityanalyse, met name security- en OT-componenten. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadium toetsen en beheren. Relatie met "
+    },
+    {
+      "name": "CTA-2045B device-interface",
+      "type": "ArchiMate_ApplicationInterface",
+      "note": "Beschrijving Interface voor apparaten met verwisselbare communicatie-adapters voor demand response. Oorsprong OpenADR; TCAP. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadium device-aansturing. Relatie met capabilities Device control en demand-response-integratie ondersteunen. Relatie me"
+    },
+    {
+      "name": "D-Prognose en baselinemethodiek",
+      "type": "ArchiMate_DataObject",
+      "note": "Beschrijving Model voor prognoses en baselines voor planning, validatie en verrekening van flexibiliteit. Oorsprong USEF, Data-X. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadia plannen, valideren en verrekenen. Relatie met capabilities Baseline bepalen, voorspellen, validatie uitvoeren"
+    },
+    {
+      "name": "Data Marketplace",
+      "type": "ArchiMate_ApplicationComponent",
+      "note": "Beschrijving Platform voor aanbieden, vinden, verhandelen of afnemen van energiedata en dataproducten. Oorsprong OMEGA-X en bronnen rond data governance, met name datamarktplaatsen en dataspaceconcepten. Relatie met referentieketen en stadium Informatie beschikbaar krijgen en delen; stadium dataproducten beschikbaar st"
+    },
+    {
+      "name": "Data-onboarding en toegang",
+      "type": "ArchiMate_BusinessFunction",
+      "note": "Beschrijving Cluster van procesbouwblokken voor data-onboarding en toegang. Oorsprong NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility, SGAM, USEF, LEAP, MSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR. Relatie met referentieketen en stadium Meerdere referentieketens afhankelijk v"
+    },
+    {
+      "name": "Dataspace en gegevensuitwisseling",
+      "type": "ArchiMate_ApplicationCollaboration",
+      "note": "Beschrijving Cluster van componentbouwblokken voor dataspace en gegevensuitwisseling. Oorsprong NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility, SGAM, USEF, LEAP, MSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR. Relatie met referentieketen en stadium Meerdere referentieketens afh"
+    },
+    {
+      "name": "DCAT dataproductcatalogusprofiel",
+      "type": "ArchiMate_DataObject",
+      "note": "Beschrijving Profiel voor publicatie, vindbaarheid en metadata van datasets en dataproducten. Oorsprong GAIA-X, Data-X en de leidraad data governance. Relatie met referentieketen en stadium Informatie beschikbaar krijgen en delen; stadium data vinden en catalogiseren. Relatie met capabilities Metadata beheren, dataprod"
+    },
+    {
+      "name": "Digital Twin component",
+      "type": "ArchiMate_ApplicationComponent",
+      "note": "Beschrijving Component voor virtuele representatie van fysieke energie-assets, netten of hubs voor analyse, monitoring en sturing. Oorsprong OMEGA-X, Data-X en SGAM-context. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadia ontwerpen, simuleren, monitoren. Relatie met capabilities Systeem"
+    },
+    {
+      "name": "DLMS/COSEM meetdataprofiel",
+      "type": "ArchiMate_DataObject",
+      "note": "Beschrijving Profiel voor slimme-meterdata, meetregisters, objectidentificatie en meetwaarden. Oorsprong SGAM, Data-X, TCAP. Relatie met referentieketen en stadium Informatie beschikbaar krijgen en delen; stadia meten, valideren en leveren. Relatie met capabilities Meetdata beheren, datakwaliteit borgen, gegevensleveri"
+    },
+    {
+      "name": "DNP3",
+      "type": "ArchiMate_ApplicationInterface",
+      "note": "Beschrijving SCADA-communicatieprotocol voor IEDs, RTU’s en EMS-systemen. Oorsprong MSRA en de technische capabilityanalyse, met name security- en OT-componenten. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadium operationele monitoring en besturing. Relatie met capabilities SCADA-integr"
+    },
+    {
+      "name": "Dynamic operating envelope beheer",
+      "type": "ArchiMate_BusinessProcess",
+      "note": "Beschrijving Proces voor dynamisch beheren van import- en exportlimieten voor klanten, hubs of assets. Oorsprong OpenADR, Data-X en SGAM. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadium operationele limietstelling. Relatie met capabilities Capaciteitslimieten bepalen, activeren, monito"
+    },
+    {
+      "name": "EMS / C-EMS component",
+      "type": "ArchiMate_ApplicationComponent",
+      "note": "Beschrijving Energie-managementcomponent voor optimalisatie, sturing, planning en monitoring van assets of collectieven. Oorsprong MSRA, OpenADR, EFI/S2 en het IT-landschap energiehubs. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadia ontwerpen, sturen en exploiteren. Relatie met capabil"
+    },
+    {
+      "name": "EN 13757 M-Bus",
+      "type": "ArchiMate_ApplicationInterface",
+      "note": "Beschrijving Bedrade en draadloze metercommunicatie voor energie- en utiliteitsmeters. Oorsprong Data-X en de technische capabilityanalyse. Relatie met referentieketen en stadium Informatie beschikbaar krijgen en delen; stadium metering en device-integratie. Relatie met capabilities Meterdata ontsluiten, multi-commodit"
+    },
+    {
+      "name": "ESDL energiehubontwerpmodel",
+      "type": "ArchiMate_DataObject",
+      "note": "Beschrijving Model voor systeembeschrijvingen, assets, energiestromen, scenario’s en ontwerpvarianten van energie-arrangementen. Oorsprong Leidraad Data voor Energie-Arrangementen, IT-landschap energiehubs, Data-X. Relatie met referentieketen en stadium Energie beschikbaar krijgen en Energiesysteem sturen en inpassen; "
+    },
+    {
+      "name": "Flexibiliteit en sturing",
+      "type": "ArchiMate_BusinessFunction",
+      "note": "Beschrijving Cluster van procesbouwblokken voor flexibiliteit en sturing. Oorsprong NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility, SGAM, USEF, LEAP, MSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR. Relatie met referentieketen en stadium Meerdere referentieketens afhankelijk van"
+    },
+    {
+      "name": "Flexibiliteits- en marktmodellen",
+      "type": "ArchiMate_BusinessObject",
+      "note": "Beschrijving Cluster van modelbouwblokken voor flexibiliteits- en marktmodellen. Oorsprong NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility, SGAM, USEF, LEAP, MSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR. Relatie met referentieketen en stadium Meerdere referentieketens afhankel"
+    },
+    {
+      "name": "Gaia-X Federation Services",
+      "type": "ArchiMate_ApplicationComponent",
+      "note": "Beschrijving Federatieve voorzieningen voor trust, catalogi, registries, credentials en beleidsmatige data-uitwisseling. Oorsprong GAIA-X, OMEGA-X en de technische capabilityanalyse, met name federatieve dataspacevoorzieningen. Relatie met referentieketen en stadium Informatie beschikbaar krijgen en delen; stadium fede"
+    },
+    {
+      "name": "Gegevensaanvraag en autorisatie",
+      "type": "ArchiMate_BusinessProcess",
+      "note": "Beschrijving Proces voor het aanvragen, beoordelen en autoriseren van toegang tot gegevens of gegevensproducten. Oorsprong GUE-objecten, GAIA-X ODRL/OIDC, Data-X toegang tot slimme meterdata. Relatie met referentieketen en stadium Informatie beschikbaar krijgen en delen; stadia gegevens aanvragen en toegang verlenen. R"
+    },
+    {
+      "name": "GUE gegevensuitwisselingsvoorziening",
+      "type": "ArchiMate_ApplicationComponent",
+      "note": "Beschrijving Voorziening voor gereguleerde identificatie, autorisatie, catalogus, datadeelprocessen en transactiehistorie. Oorsprong GUE bedrijfsobjecten, Energiewet-context, NEDRA objectgerichte datalaag. Relatie met referentieketen en stadium Informatie beschikbaar krijgen en delen; stadia toegang, levering en verant"
+    },
+    {
+      "name": "Identiteit, beleid en conformiteit",
+      "type": "ArchiMate_BusinessObject",
+      "note": "Beschrijving Cluster van modelbouwblokken voor identiteit, beleid en conformiteit. Oorsprong NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility, SGAM, USEF, LEAP, MSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR. Relatie met referentieketen en stadium Meerdere referentieketens afhank"
+    }
+  ]
+}

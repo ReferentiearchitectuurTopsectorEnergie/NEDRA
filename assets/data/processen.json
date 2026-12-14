@@ -1,0 +1,277 @@
+{
+  "package": {
+    "Package_ID": 273,
+    "Name": "Processen",
+    "Notes": null
+  },
+  "recursive": false,
+  "diagrams": [
+    {
+      "name": "Processen",
+      "notes": ""
+    }
+  ],
+  "counts": [
+    {
+      "type": "ArchiMate_BusinessProcess",
+      "count": 14
+    },
+    {
+      "type": "ArchiMate_BusinessFunction",
+      "count": 4
+    },
+    {
+      "type": "ArchiMate_BusinessService",
+      "count": 1
+    }
+  ],
+  "objects": [
+    {
+      "Object_ID": 7259,
+      "Name": "Data-onboarding en toegang",
+      "Object_Type": "Activity",
+      "Stereotype": "ArchiMate_BusinessFunction",
+      "Note": "<b>Beschrijving</b>\r\nCluster van procesbouwblokken voor data-onboarding en toegang.\r\n\r\n<b>Oorsprong</b>\r\nNEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility, SGAM, USEF, LEAP, MSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nMeerdere referentieketens afhankelijk van toepassingscontext.\r\n\r\n<b>Relatie met capabilities</b>\r\nKoppelt concrete bouwblokken aan generieke capabilities zonder de catalogus tot capabilitylijst te reduceren.\r\n\r\n<b>Relatie met rollen</b>\r\nGenerieke NEDRA-informatierollen en relevante stelselrollen.\r\n\r\n<b>Relatie met afspraken</b>\r\nGeeft invulling aan organisatorische, semantische en technische afspraakeisen.",
+      "Package_ID": 273,
+      "PackageName": "Processen",
+      "ea_guid": "{7CFA19A6-4ABF-597B-A7B3-916388F81241}",
+      "note_clean": "Beschrijving Cluster van procesbouwblokken voor data-onboarding en toegang. Oorsprong NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility, SGAM, USEF, LEAP, MSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR. Relatie met referentieketen en stadium Meerdere referentieketens afhankelijk van toepassingscontext. Relatie met capabilities Koppelt concrete bouwblokken aan generieke capabilities zonder de catalogus tot capabilitylijst te reduceren. Relatie met rollen Generieke NEDRA-informatierollen en relevante stelselrollen. Relatie met afspraken Geeft invulling aan organisatorische, semantische en technische afspraakeisen.",
+      "summary": "Beschrijving Cluster van procesbouwblokken voor data-onboarding en toegang. Oorsprong NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility, SGAM, USEF, LEAP, MSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR. Relatie met referentieketen en stadium Meerdere referentieketens afhankelijk van toepassingscontext. Relatie met capabilities Koppelt concrete bouwblokken aan generieke capabilities zonder de catalogus tot capabilitylijst te reduceren. Relatie met rollen Generieke NEDRA-informatierollen en relevante stelselrollen. Relatie met afspraken Geeft invulling aan organisatorische, semantische en technische afspraakeisen.",
+      "kind": "ArchiMate_BusinessFunction"
+    },
+    {
+      "Object_ID": 7226,
+      "Name": "Dynamic operating envelope beheer",
+      "Object_Type": "Activity",
+      "Stereotype": "ArchiMate_BusinessProcess",
+      "Note": "<b>Beschrijving</b>\r\nProces voor dynamisch beheren van import- en exportlimieten voor klanten, hubs of assets.\r\n\r\n<b>Oorsprong</b>\r\nOpenADR, Data-X en SGAM.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nEnergiesysteem sturen en inpassen; stadium operationele limietstelling.\r\n\r\n<b>Relatie met capabilities</b>\r\nCapaciteitslimieten bepalen, activeren, monitoren en aanpassen.\r\n\r\n<b>Relatie met rollen</b>\r\nNetbeheerder, operator, C-EMS, deelnemer.\r\n\r\n<b>Relatie met afspraken</b>\r\nOrganisatorisch: limiet- en escalatieafspraak; technisch: event- en rapportageprofiel.",
+      "Package_ID": 273,
+      "PackageName": "Processen",
+      "ea_guid": "{7DDEC2C1-8A5F-5B58-8A8A-95CF338C1C0A}",
+      "note_clean": "Beschrijving Proces voor dynamisch beheren van import- en exportlimieten voor klanten, hubs of assets. Oorsprong OpenADR, Data-X en SGAM. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadium operationele limietstelling. Relatie met capabilities Capaciteitslimieten bepalen, activeren, monitoren en aanpassen. Relatie met rollen Netbeheerder, operator, C-EMS, deelnemer. Relatie met afspraken Organisatorisch: limiet- en escalatieafspraak; technisch: event- en rapportageprofiel.",
+      "summary": "Beschrijving Proces voor dynamisch beheren van import- en exportlimieten voor klanten, hubs of assets. Oorsprong OpenADR, Data-X en SGAM. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadium operationele limietstelling. Relatie met capabilities Capaciteitslimieten bepalen, activeren, monitoren en aanpassen. Relatie met rollen Netbeheerder, operator, C-EMS, deelnemer. Relatie met afspraken Organisatorisch: limiet- en escalatieafspraak; technisch: event- en rapportageprofiel.",
+      "kind": "ArchiMate_BusinessProcess"
+    },
+    {
+      "Object_ID": 7224,
+      "Name": "Flexibiliteit en sturing",
+      "Object_Type": "Activity",
+      "Stereotype": "ArchiMate_BusinessFunction",
+      "Note": "<b>Beschrijving</b>\r\nCluster van procesbouwblokken voor flexibiliteit en sturing.\r\n\r\n<b>Oorsprong</b>\r\nNEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility, SGAM, USEF, LEAP, MSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nMeerdere referentieketens afhankelijk van toepassingscontext.\r\n\r\n<b>Relatie met capabilities</b>\r\nKoppelt concrete bouwblokken aan generieke capabilities zonder de catalogus tot capabilitylijst te reduceren.\r\n\r\n<b>Relatie met rollen</b>\r\nGenerieke NEDRA-informatierollen en relevante stelselrollen.\r\n\r\n<b>Relatie met afspraken</b>\r\nGeeft invulling aan organisatorische, semantische en technische afspraakeisen.",
+      "Package_ID": 273,
+      "PackageName": "Processen",
+      "ea_guid": "{F83196F5-AE7E-587F-B43E-F241D2D687A3}",
+      "note_clean": "Beschrijving Cluster van procesbouwblokken voor flexibiliteit en sturing. Oorsprong NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility, SGAM, USEF, LEAP, MSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR. Relatie met referentieketen en stadium Meerdere referentieketens afhankelijk van toepassingscontext. Relatie met capabilities Koppelt concrete bouwblokken aan generieke capabilities zonder de catalogus tot capabilitylijst te reduceren. Relatie met rollen Generieke NEDRA-informatierollen en relevante stelselrollen. Relatie met afspraken Geeft invulling aan organisatorische, semantische en technische afspraakeisen.",
+      "summary": "Beschrijving Cluster van procesbouwblokken voor flexibiliteit en sturing. Oorsprong NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility, SGAM, USEF, LEAP, MSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR. Relatie met referentieketen en stadium Meerdere referentieketens afhankelijk van toepassingscontext. Relatie met capabilities Koppelt concrete bouwblokken aan generieke capabilities zonder de catalogus tot capabilitylijst te reduceren. Relatie met rollen Generieke NEDRA-informatierollen en relevante stelselrollen. Relatie met afspraken Geeft invulling aan organisatorische, semantische en technische afspraakeisen.",
+      "kind": "ArchiMate_BusinessFunction"
+    },
+    {
+      "Object_ID": 7262,
+      "Name": "Gegevensaanvraag en autorisatie",
+      "Object_Type": "Activity",
+      "Stereotype": "ArchiMate_BusinessProcess",
+      "Note": "<b>Beschrijving</b>\r\nProces voor het aanvragen, beoordelen en autoriseren van toegang tot gegevens of gegevensproducten.\r\n\r\n<b>Oorsprong</b>\r\nGUE-objecten, GAIA-X ODRL/OIDC, Data-X toegang tot slimme meterdata.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nInformatie beschikbaar krijgen en delen; stadia gegevens aanvragen en toegang verlenen.\r\n\r\n<b>Relatie met capabilities</b>\r\nDoelbinding beoordelen, toegang autoriseren, gegevenslevering faciliteren.\r\n\r\n<b>Relatie met rollen</b>\r\nGegevensafnemer, bronhouder, registerbeheerder, gegevensbemiddelaar, data rechthebbende.\r\n\r\n<b>Relatie met afspraken</b>\r\nOrganisatorisch: doelbinding en grondslag; technisch: autorisatie- en toegangsprofiel.",
+      "Package_ID": 273,
+      "PackageName": "Processen",
+      "ea_guid": "{D643D66C-B874-593E-B7E4-FB45414CD8C9}",
+      "note_clean": "Beschrijving Proces voor het aanvragen, beoordelen en autoriseren van toegang tot gegevens of gegevensproducten. Oorsprong GUE-objecten, GAIA-X ODRL/OIDC, Data-X toegang tot slimme meterdata. Relatie met referentieketen en stadium Informatie beschikbaar krijgen en delen; stadia gegevens aanvragen en toegang verlenen. Relatie met capabilities Doelbinding beoordelen, toegang autoriseren, gegevenslevering faciliteren. Relatie met rollen Gegevensafnemer, bronhouder, registerbeheerder, gegevensbemiddelaar, data rechthebbende. Relatie met afspraken Organisatorisch: doelbinding en grondslag; technisch: autorisatie- en toegangsprofiel.",
+      "summary": "Beschrijving Proces voor het aanvragen, beoordelen en autoriseren van toegang tot gegevens of gegevensproducten. Oorsprong GUE-objecten, GAIA-X ODRL/OIDC, Data-X toegang tot slimme meterdata. Relatie met referentieketen en stadium Informatie beschikbaar krijgen en delen; stadia gegevens aanvragen en toegang verlenen. Relatie met capabilities Doelbinding beoordelen, toegang autoriseren, gegevenslevering faciliteren. Relatie met rollen Gegevensafnemer, bronhouder, registerbeheerder, gegevensbemiddelaar, data rechthebbende. Relatie met afspraken Organisatorisch: doelbinding en grondslag; technisch: autorisatie- en toegangsprofiel.",
+      "kind": "ArchiMate_BusinessProcess"
+    },
+    {
+      "Object_ID": 7293,
+      "Name": "IEC 62559 use-case vastlegging",
+      "Object_Type": "Activity",
+      "Stereotype": "ArchiMate_BusinessProcess",
+      "Note": "<b>Beschrijving</b>\r\nProcesbouwblok voor gestructureerde beschrijving van use-cases, actoren, informatiestromen en requirements.\r\n\r\n<b>Oorsprong</b>\r\nSGAM en IEC 62559 use-case methodiek.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nAlle referentieketens; vooral analyse van ketenstadia en praktijkinterventies.\r\n\r\n<b>Relatie met capabilities</b>\r\nUse-case modelleren, informatiebehoefte specificeren, requirements structureren.\r\n\r\n<b>Relatie met rollen</b>\r\nArchitect, procesregisseur, netbeheerder, marktpartij.\r\n\r\n<b>Relatie met afspraken</b>\r\nSemantisch: use-case template; organisatorisch: rol- en procesafspraken.",
+      "Package_ID": 273,
+      "PackageName": "Processen",
+      "ea_guid": "{283018E8-5CB7-51FF-BD83-DBE9610A044F}",
+      "note_clean": "Beschrijving Procesbouwblok voor gestructureerde beschrijving van use-cases, actoren, informatiestromen en requirements. Oorsprong SGAM en IEC 62559 use-case methodiek. Relatie met referentieketen en stadium Alle referentieketens; vooral analyse van ketenstadia en praktijkinterventies. Relatie met capabilities Use-case modelleren, informatiebehoefte specificeren, requirements structureren. Relatie met rollen Architect, procesregisseur, netbeheerder, marktpartij. Relatie met afspraken Semantisch: use-case template; organisatorisch: rol- en procesafspraken.",
+      "summary": "Beschrijving Procesbouwblok voor gestructureerde beschrijving van use-cases, actoren, informatiestromen en requirements. Oorsprong SGAM en IEC 62559 use-case methodiek. Relatie met referentieketen en stadium Alle referentieketens; vooral analyse van ketenstadia en praktijkinterventies. Relatie met capabilities Use-case modelleren, informatiebehoefte specificeren, requirements structureren. Relatie met rollen Architect, procesregisseur, netbeheerder, marktpartij. Relatie met afspraken Semantisch: use-case template; organisatorisch: rol- en procesafspraken.",
+      "kind": "ArchiMate_BusinessProcess"
+    },
+    {
+      "Object_ID": 7271,
+      "Name": "Inbedrijfsname- en beheerprotocol energiehub",
+      "Object_Type": "Activity",
+      "Stereotype": "ArchiMate_BusinessProcess",
+      "Note": "<b>Beschrijving</b>\r\nProces voor test, acceptatie, inbedrijfname, beheer, wijziging en periodieke rapportage van een energiehub.\r\n\r\n<b>Oorsprong</b>\r\nIT-landschap energiehubs, initiatief harmonisatie GTO inbedrijfsname en beheerprotocol.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nEnergiesysteem sturen en inpassen; stadia realiseren, exploiteren en verbeteren.\r\n\r\n<b>Relatie met capabilities</b>\r\nInbedrijfname borgen, beheerproces uitvoeren, monitoring inrichten.\r\n\r\n<b>Relatie met rollen</b>\r\nGTO, operator, netbeheerder, C-EMS leverancier, installateur.\r\n\r\n<b>Relatie met afspraken</b>\r\nOrganisatorisch: beheerprotocol; technisch: rapportage-, logging- en incidentafspraken.",
+      "Package_ID": 273,
+      "PackageName": "Processen",
+      "ea_guid": "{828BF88B-55F0-5128-94F5-985B163BC4EA}",
+      "note_clean": "Beschrijving Proces voor test, acceptatie, inbedrijfname, beheer, wijziging en periodieke rapportage van een energiehub. Oorsprong IT-landschap energiehubs, initiatief harmonisatie GTO inbedrijfsname en beheerprotocol. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadia realiseren, exploiteren en verbeteren. Relatie met capabilities Inbedrijfname borgen, beheerproces uitvoeren, monitoring inrichten. Relatie met rollen GTO, operator, netbeheerder, C-EMS leverancier, installateur. Relatie met afspraken Organisatorisch: beheerprotocol; technisch: rapportage-, logging- en incidentafspraken.",
+      "summary": "Beschrijving Proces voor test, acceptatie, inbedrijfname, beheer, wijziging en periodieke rapportage van een energiehub. Oorsprong IT-landschap energiehubs, initiatief harmonisatie GTO inbedrijfsname en beheerprotocol. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadia realiseren, exploiteren en verbeteren. Relatie met capabilities Inbedrijfname borgen, beheerproces uitvoeren, monitoring inrichten. Relatie met rollen GTO, operator, netbeheerder, C-EMS leverancier, installateur. Relatie met afspraken Organisatorisch: beheerprotocol; technisch: rapportage-, logging- en incidentafspraken.",
+      "kind": "ArchiMate_BusinessProcess"
+    },
+    {
+      "Object_ID": 7292,
+      "Name": "Inpassingstoets en randvoorwaarden terugkoppelen",
+      "Object_Type": "Activity",
+      "Stereotype": "ArchiMate_BusinessProcess",
+      "Note": "<b>Beschrijving</b>\r\nProces voor toetsing van een energiehubontwerp op netinpassing en het terugleveren van limieten en voorwaarden.\r\n\r\n<b>Oorsprong</b>\r\nIT-landschap energiehubs, SGAM, USEF, NBility.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nEnergiesysteem sturen en inpassen; stadium toetsen en inpassen.\r\n\r\n<b>Relatie met capabilities</b>\r\nInpassing beoordelen, netcapaciteit analyseren, randvoorwaarden bepalen.\r\n\r\n<b>Relatie met rollen</b>\r\nNetbeheerder, procesregisseur, ontwerper, operator.\r\n\r\n<b>Relatie met afspraken</b>\r\nOrganisatorisch: beoordelingsprocedure; semantisch: toetsresultaatprofiel; technisch: retourbericht/profiel.",
+      "Package_ID": 273,
+      "PackageName": "Processen",
+      "ea_guid": "{8CF89A03-2B71-5A39-B8C9-14831DB4937C}",
+      "note_clean": "Beschrijving Proces voor toetsing van een energiehubontwerp op netinpassing en het terugleveren van limieten en voorwaarden. Oorsprong IT-landschap energiehubs, SGAM, USEF, NBility. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadium toetsen en inpassen. Relatie met capabilities Inpassing beoordelen, netcapaciteit analyseren, randvoorwaarden bepalen. Relatie met rollen Netbeheerder, procesregisseur, ontwerper, operator. Relatie met afspraken Organisatorisch: beoordelingsprocedure; semantisch: toetsresultaatprofiel; technisch: retourbericht/profiel.",
+      "summary": "Beschrijving Proces voor toetsing van een energiehubontwerp op netinpassing en het terugleveren van limieten en voorwaarden. Oorsprong IT-landschap energiehubs, SGAM, USEF, NBility. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadium toetsen en inpassen. Relatie met capabilities Inpassing beoordelen, netcapaciteit analyseren, randvoorwaarden bepalen. Relatie met rollen Netbeheerder, procesregisseur, ontwerper, operator. Relatie met afspraken Organisatorisch: beoordelingsprocedure; semantisch: toetsresultaatprofiel; technisch: retourbericht/profiel.",
+      "kind": "ArchiMate_BusinessProcess"
+    },
+    {
+      "Object_ID": 7302,
+      "Name": "Machtiging en toestemming beheren",
+      "Object_Type": "Activity",
+      "Stereotype": "ArchiMate_BusinessProcess",
+      "Note": "<b>Beschrijving</b>\r\nProces voor machtiging, toestemming, intrekking en verantwoording bij gebruik van data van deelnemers of aangeslotenen.\r\n\r\n<b>Oorsprong</b>\r\nGUE, ODA-machtigingen, Data-X, GAIA-X usage policies.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nInformatie beschikbaar krijgen en delen; stadia toestemming en gebruiksvoorwaarden vastleggen.\r\n\r\n<b>Relatie met capabilities</b>\r\nToestemming beheren, gebruiksrechten vastleggen, audittrail onderhouden.\r\n\r\n<b>Relatie met rollen</b>\r\nData rechthebbende, ODA, gegevensafnemer, gegevensverstrekker.\r\n\r\n<b>Relatie met afspraken</b>\r\nOrganisatorisch: machtigingsafspraak; technisch: logging- en transactiegeschiedenis.",
+      "Package_ID": 273,
+      "PackageName": "Processen",
+      "ea_guid": "{B97DBFE0-9C2D-502C-82E3-1DA4BE42B046}",
+      "note_clean": "Beschrijving Proces voor machtiging, toestemming, intrekking en verantwoording bij gebruik van data van deelnemers of aangeslotenen. Oorsprong GUE, ODA-machtigingen, Data-X, GAIA-X usage policies. Relatie met referentieketen en stadium Informatie beschikbaar krijgen en delen; stadia toestemming en gebruiksvoorwaarden vastleggen. Relatie met capabilities Toestemming beheren, gebruiksrechten vastleggen, audittrail onderhouden. Relatie met rollen Data rechthebbende, ODA, gegevensafnemer, gegevensverstrekker. Relatie met afspraken Organisatorisch: machtigingsafspraak; technisch: logging- en transactiegeschiedenis.",
+      "summary": "Beschrijving Proces voor machtiging, toestemming, intrekking en verantwoording bij gebruik van data van deelnemers of aangeslotenen. Oorsprong GUE, ODA-machtigingen, Data-X, GAIA-X usage policies. Relatie met referentieketen en stadium Informatie beschikbaar krijgen en delen; stadia toestemming en gebruiksvoorwaarden vastleggen. Relatie met capabilities Toestemming beheren, gebruiksrechten vastleggen, audittrail onderhouden. Relatie met rollen Data rechthebbende, ODA, gegevensafnemer, gegevensverstrekker. Relatie met afspraken Organisatorisch: machtigingsafspraak; technisch: logging- en transactiegeschiedenis.",
+      "kind": "ArchiMate_BusinessProcess"
+    },
+    {
+      "Object_ID": 7273,
+      "Name": "Meetdata, baseline en validatie",
+      "Object_Type": "Activity",
+      "Stereotype": "ArchiMate_BusinessProcess",
+      "Note": "<b>Beschrijving</b>\r\nProces voor verzamelen, valideren en gebruiken van meetdata en baselines voor monitoring, flexibiliteit en verrekening.\r\n\r\n<b>Oorsprong</b>\r\nData-X, USEF en NBility.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nInformatie beschikbaar krijgen en delen; Energiesysteem sturen en inpassen; stadia monitoren en valideren.\r\n\r\n<b>Relatie met capabilities</b>\r\nMeetdata beheren, baseline bepalen, datakwaliteit valideren.\r\n\r\n<b>Relatie met rollen</b>\r\nMeetverantwoordelijke, MDR, aggregator, netbeheerder, GTO.\r\n\r\n<b>Relatie met afspraken</b>\r\nSemantisch: meetdataprofiel; technisch: DLMS/COSEM en rapportageprofiel.",
+      "Package_ID": 273,
+      "PackageName": "Processen",
+      "ea_guid": "{50F6242D-87EA-5F57-BA95-8208B429CA05}",
+      "note_clean": "Beschrijving Proces voor verzamelen, valideren en gebruiken van meetdata en baselines voor monitoring, flexibiliteit en verrekening. Oorsprong Data-X, USEF en NBility. Relatie met referentieketen en stadium Informatie beschikbaar krijgen en delen; Energiesysteem sturen en inpassen; stadia monitoren en valideren. Relatie met capabilities Meetdata beheren, baseline bepalen, datakwaliteit valideren. Relatie met rollen Meetverantwoordelijke, MDR, aggregator, netbeheerder, GTO. Relatie met afspraken Semantisch: meetdataprofiel; technisch: DLMS/COSEM en rapportageprofiel.",
+      "summary": "Beschrijving Proces voor verzamelen, valideren en gebruiken van meetdata en baselines voor monitoring, flexibiliteit en verrekening. Oorsprong Data-X, USEF en NBility. Relatie met referentieketen en stadium Informatie beschikbaar krijgen en delen; Energiesysteem sturen en inpassen; stadia monitoren en valideren. Relatie met capabilities Meetdata beheren, baseline bepalen, datakwaliteit valideren. Relatie met rollen Meetverantwoordelijke, MDR, aggregator, netbeheerder, GTO. Relatie met afspraken Semantisch: meetdataprofiel; technisch: DLMS/COSEM en rapportageprofiel.",
+      "kind": "ArchiMate_BusinessProcess"
+    },
+    {
+      "Object_ID": 7232,
+      "Name": "Monitoring, validatie en settlement",
+      "Object_Type": "Activity",
+      "Stereotype": "ArchiMate_BusinessFunction",
+      "Note": "<b>Beschrijving</b>\r\nCluster van procesbouwblokken voor monitoring, validatie en settlement.\r\n\r\n<b>Oorsprong</b>\r\nNEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility, SGAM, USEF, LEAP, MSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nMeerdere referentieketens afhankelijk van toepassingscontext.\r\n\r\n<b>Relatie met capabilities</b>\r\nKoppelt concrete bouwblokken aan generieke capabilities zonder de catalogus tot capabilitylijst te reduceren.\r\n\r\n<b>Relatie met rollen</b>\r\nGenerieke NEDRA-informatierollen en relevante stelselrollen.\r\n\r\n<b>Relatie met afspraken</b>\r\nGeeft invulling aan organisatorische, semantische en technische afspraakeisen.",
+      "Package_ID": 273,
+      "PackageName": "Processen",
+      "ea_guid": "{61B484DD-0C91-5350-BCC5-C946FC0939CE}",
+      "note_clean": "Beschrijving Cluster van procesbouwblokken voor monitoring, validatie en settlement. Oorsprong NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility, SGAM, USEF, LEAP, MSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR. Relatie met referentieketen en stadium Meerdere referentieketens afhankelijk van toepassingscontext. Relatie met capabilities Koppelt concrete bouwblokken aan generieke capabilities zonder de catalogus tot capabilitylijst te reduceren. Relatie met rollen Generieke NEDRA-informatierollen en relevante stelselrollen. Relatie met afspraken Geeft invulling aan organisatorische, semantische en technische afspraakeisen.",
+      "summary": "Beschrijving Cluster van procesbouwblokken voor monitoring, validatie en settlement. Oorsprong NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility, SGAM, USEF, LEAP, MSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR. Relatie met referentieketen en stadium Meerdere referentieketens afhankelijk van toepassingscontext. Relatie met capabilities Koppelt concrete bouwblokken aan generieke capabilities zonder de catalogus tot capabilitylijst te reduceren. Relatie met rollen Generieke NEDRA-informatierollen en relevante stelselrollen. Relatie met afspraken Geeft invulling aan organisatorische, semantische en technische afspraakeisen.",
+      "kind": "ArchiMate_BusinessFunction"
+    },
+    {
+      "Object_ID": 7246,
+      "Name": "Netinformatie en congestiecontext leveren",
+      "Object_Type": "Activity",
+      "Stereotype": "ArchiMate_BusinessService",
+      "Note": "<b>Beschrijving</b>\r\nDienst/proces voor het leveren van nettopologie, netburen, transformatorrelaties, beschikbare capaciteit en congestiestatus.\r\n\r\n<b>Oorsprong</b>\r\nIT-landschap energiehubs, NBility, SGAM, Data-X.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nEnergiesysteem sturen en inpassen; stadium netcontext bepalen.\r\n\r\n<b>Relatie met capabilities</b>\r\nNetinformatie beschikbaar stellen, congestie-informatie beheren, objectinformatie koppelen.\r\n\r\n<b>Relatie met rollen</b>\r\nNetbeheerder, procesregisseur, GTO, gegevensafnemer.\r\n\r\n<b>Relatie met afspraken</b>\r\nOrganisatorisch: gegevensdelingsafspraak; semantisch: nettopologieprofiel; technisch: leveringsprofiel.",
+      "Package_ID": 273,
+      "PackageName": "Processen",
+      "ea_guid": "{F705C54C-10CD-5530-BD07-7871A8BDD129}",
+      "note_clean": "Beschrijving Dienst/proces voor het leveren van nettopologie, netburen, transformatorrelaties, beschikbare capaciteit en congestiestatus. Oorsprong IT-landschap energiehubs, NBility, SGAM, Data-X. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadium netcontext bepalen. Relatie met capabilities Netinformatie beschikbaar stellen, congestie-informatie beheren, objectinformatie koppelen. Relatie met rollen Netbeheerder, procesregisseur, GTO, gegevensafnemer. Relatie met afspraken Organisatorisch: gegevensdelingsafspraak; semantisch: nettopologieprofiel; technisch: leveringsprofiel.",
+      "summary": "Beschrijving Dienst/proces voor het leveren van nettopologie, netburen, transformatorrelaties, beschikbare capaciteit en congestiestatus. Oorsprong IT-landschap energiehubs, NBility, SGAM, Data-X. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadium netcontext bepalen. Relatie met capabilities Netinformatie beschikbaar stellen, congestie-informatie beheren, objectinformatie koppelen. Relatie met rollen Netbeheerder, procesregisseur, GTO, gegevensafnemer. Relatie met afspraken Organisatorisch: gegevensdelingsafspraak; semantisch: nettopologieprofiel; technisch: leveringsprofiel.",
+      "kind": "ArchiMate_BusinessService"
+    },
+    {
+      "Object_ID": 7245,
+      "Name": "Netinformatie en ontwerpuitwisseling",
+      "Object_Type": "Activity",
+      "Stereotype": "ArchiMate_BusinessFunction",
+      "Note": "<b>Beschrijving</b>\r\nCluster van procesbouwblokken voor netinformatie en ontwerpuitwisseling.\r\n\r\n<b>Oorsprong</b>\r\nNEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility, SGAM, USEF, LEAP, MSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nMeerdere referentieketens afhankelijk van toepassingscontext.\r\n\r\n<b>Relatie met capabilities</b>\r\nKoppelt concrete bouwblokken aan generieke capabilities zonder de catalogus tot capabilitylijst te reduceren.\r\n\r\n<b>Relatie met rollen</b>\r\nGenerieke NEDRA-informatierollen en relevante stelselrollen.\r\n\r\n<b>Relatie met afspraken</b>\r\nGeeft invulling aan organisatorische, semantische en technische afspraakeisen.",
+      "Package_ID": 273,
+      "PackageName": "Processen",
+      "ea_guid": "{571CB466-D7AE-5973-821B-A2B19735955C}",
+      "note_clean": "Beschrijving Cluster van procesbouwblokken voor netinformatie en ontwerpuitwisseling. Oorsprong NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility, SGAM, USEF, LEAP, MSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR. Relatie met referentieketen en stadium Meerdere referentieketens afhankelijk van toepassingscontext. Relatie met capabilities Koppelt concrete bouwblokken aan generieke capabilities zonder de catalogus tot capabilitylijst te reduceren. Relatie met rollen Generieke NEDRA-informatierollen en relevante stelselrollen. Relatie met afspraken Geeft invulling aan organisatorische, semantische en technische afspraakeisen.",
+      "summary": "Beschrijving Cluster van procesbouwblokken voor netinformatie en ontwerpuitwisseling. Oorsprong NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility, SGAM, USEF, LEAP, MSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR. Relatie met referentieketen en stadium Meerdere referentieketens afhankelijk van toepassingscontext. Relatie met capabilities Koppelt concrete bouwblokken aan generieke capabilities zonder de catalogus tot capabilitylijst te reduceren. Relatie met rollen Generieke NEDRA-informatierollen en relevante stelselrollen. Relatie met afspraken Geeft invulling aan organisatorische, semantische en technische afspraakeisen.",
+      "kind": "ArchiMate_BusinessFunction"
+    },
+    {
+      "Object_ID": 7261,
+      "Name": "Onboarding en authenticatie van deelnemers",
+      "Object_Type": "Activity",
+      "Stereotype": "ArchiMate_BusinessProcess",
+      "Note": "<b>Beschrijving</b>\r\nProces voor registratie, identificatie, credential-uitgifte en toelating van deelnemers, systemen of endpoints.\r\n\r\n<b>Oorsprong</b>\r\nOpenADR, GAIA-X en Data-X.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nInformatie beschikbaar krijgen en delen; stadia toegang organiseren en datadelen voorbereiden.\r\n\r\n<b>Relatie met capabilities</b>\r\nIdentiteit beheren, autorisatie inrichten, deelnemers registreren.\r\n\r\n<b>Relatie met rollen</b>\r\nDeelnemer, data rechthebbende, identity provider, GUE, dataruimtebeheerder.\r\n\r\n<b>Relatie met afspraken</b>\r\nOrganisatorisch: roltoewijzing; technisch: identiteit-, authenticatie- en autorisatieafspraak.",
+      "Package_ID": 273,
+      "PackageName": "Processen",
+      "ea_guid": "{4DC2533F-B692-5E7C-BDDC-ABBF3207F7B3}",
+      "note_clean": "Beschrijving Proces voor registratie, identificatie, credential-uitgifte en toelating van deelnemers, systemen of endpoints. Oorsprong OpenADR, GAIA-X en Data-X. Relatie met referentieketen en stadium Informatie beschikbaar krijgen en delen; stadia toegang organiseren en datadelen voorbereiden. Relatie met capabilities Identiteit beheren, autorisatie inrichten, deelnemers registreren. Relatie met rollen Deelnemer, data rechthebbende, identity provider, GUE, dataruimtebeheerder. Relatie met afspraken Organisatorisch: roltoewijzing; technisch: identiteit-, authenticatie- en autorisatieafspraak.",
+      "summary": "Beschrijving Proces voor registratie, identificatie, credential-uitgifte en toelating van deelnemers, systemen of endpoints. Oorsprong OpenADR, GAIA-X en Data-X. Relatie met referentieketen en stadium Informatie beschikbaar krijgen en delen; stadia toegang organiseren en datadelen voorbereiden. Relatie met capabilities Identiteit beheren, autorisatie inrichten, deelnemers registreren. Relatie met rollen Deelnemer, data rechthebbende, identity provider, GUE, dataruimtebeheerder. Relatie met afspraken Organisatorisch: roltoewijzing; technisch: identiteit-, authenticatie- en autorisatieafspraak.",
+      "kind": "ArchiMate_BusinessProcess"
+    },
+    {
+      "Object_ID": 7260,
+      "Name": "Ontsluiting en vindbaarheid van data-assets",
+      "Object_Type": "Activity",
+      "Stereotype": "ArchiMate_BusinessProcess",
+      "Note": "<b>Beschrijving</b>\r\nProces voor het publiceren, vinden en selecteren van datasets, dataproducten en services via metadata en catalogi.\r\n\r\n<b>Oorsprong</b>\r\nData-X, GAIA-X en OMEGA-X.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nInformatie beschikbaar krijgen en delen; stadia vinden en toegang voorbereiden.\r\n\r\n<b>Relatie met capabilities</b>\r\nDataproducten catalogiseren, metadata beheren, gegevensuitwisseling faciliteren.\r\n\r\n<b>Relatie met rollen</b>\r\nData provider, data consumer, metadata broker, gegevensbemiddelaar.\r\n\r\n<b>Relatie met afspraken</b>\r\nSemantisch: metadata- en kwaliteitsprofiel; technisch: catalogus- en API-profiel; organisatorisch: toegangsvoorwaarden.",
+      "Package_ID": 273,
+      "PackageName": "Processen",
+      "ea_guid": "{EB6DC731-9357-5052-88E3-CFD04A98FFD1}",
+      "note_clean": "Beschrijving Proces voor het publiceren, vinden en selecteren van datasets, dataproducten en services via metadata en catalogi. Oorsprong Data-X, GAIA-X en OMEGA-X. Relatie met referentieketen en stadium Informatie beschikbaar krijgen en delen; stadia vinden en toegang voorbereiden. Relatie met capabilities Dataproducten catalogiseren, metadata beheren, gegevensuitwisseling faciliteren. Relatie met rollen Data provider, data consumer, metadata broker, gegevensbemiddelaar. Relatie met afspraken Semantisch: metadata- en kwaliteitsprofiel; technisch: catalogus- en API-profiel; organisatorisch: toegangsvoorwaarden.",
+      "summary": "Beschrijving Proces voor het publiceren, vinden en selecteren van datasets, dataproducten en services via metadata en catalogi. Oorsprong Data-X, GAIA-X en OMEGA-X. Relatie met referentieketen en stadium Informatie beschikbaar krijgen en delen; stadia vinden en toegang voorbereiden. Relatie met capabilities Dataproducten catalogiseren, metadata beheren, gegevensuitwisseling faciliteren. Relatie met rollen Data provider, data consumer, metadata broker, gegevensbemiddelaar. Relatie met afspraken Semantisch: metadata- en kwaliteitsprofiel; technisch: catalogus- en API-profiel; organisatorisch: toegangsvoorwaarden.",
+      "kind": "ArchiMate_BusinessProcess"
+    },
+    {
+      "Object_ID": 7247,
+      "Name": "Ontwerpuitwisseling energiehub",
+      "Object_Type": "Activity",
+      "Stereotype": "ArchiMate_BusinessProcess",
+      "Note": "<b>Beschrijving</b>\r\nProces voor het delen, beoordelen en hergebruiken van ontwerpdata over assets, profielen, topologie en regelstrategie.\r\n\r\n<b>Oorsprong</b>\r\nIT-landschap energiehubs, CIM/CGMES, ESDL en Data-X.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nEnergiesysteem sturen en inpassen; stadia ontwerpen, toetsen en inpassen.\r\n\r\n<b>Relatie met capabilities</b>\r\nOntwerpgegevens uitwisselen, scenario analyseren, netinformatie koppelen.\r\n\r\n<b>Relatie met rollen</b>\r\nProcesregisseur, ontwerper, netbeheerder, C-EMS leverancier.\r\n\r\n<b>Relatie met afspraken</b>\r\nSemantisch: ontwerpmodel/profiel; technisch: uitwisselingsformaat en koppelvlakprofiel.",
+      "Package_ID": 273,
+      "PackageName": "Processen",
+      "ea_guid": "{B8E5362F-60FB-505A-AAC3-E5DB623D54CC}",
+      "note_clean": "Beschrijving Proces voor het delen, beoordelen en hergebruiken van ontwerpdata over assets, profielen, topologie en regelstrategie. Oorsprong IT-landschap energiehubs, CIM/CGMES, ESDL en Data-X. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadia ontwerpen, toetsen en inpassen. Relatie met capabilities Ontwerpgegevens uitwisselen, scenario analyseren, netinformatie koppelen. Relatie met rollen Procesregisseur, ontwerper, netbeheerder, C-EMS leverancier. Relatie met afspraken Semantisch: ontwerpmodel/profiel; technisch: uitwisselingsformaat en koppelvlakprofiel.",
+      "summary": "Beschrijving Proces voor het delen, beoordelen en hergebruiken van ontwerpdata over assets, profielen, topologie en regelstrategie. Oorsprong IT-landschap energiehubs, CIM/CGMES, ESDL en Data-X. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadia ontwerpen, toetsen en inpassen. Relatie met capabilities Ontwerpgegevens uitwisselen, scenario analyseren, netinformatie koppelen. Relatie met rollen Procesregisseur, ontwerper, netbeheerder, C-EMS leverancier. Relatie met afspraken Semantisch: ontwerpmodel/profiel; technisch: uitwisselingsformaat en koppelvlakprofiel.",
+      "kind": "ArchiMate_BusinessProcess"
+    },
+    {
+      "Object_ID": 7269,
+      "Name": "OpenADR eventdistributie en rapportage",
+      "Object_Type": "Activity",
+      "Stereotype": "ArchiMate_BusinessProcess",
+      "Note": "<b>Beschrijving</b>\r\nProces voor distributie van demand-response-events en terugrapportage tussen VTN, VEN en resources.\r\n\r\n<b>Oorsprong</b>\r\nOpenADR, met name eventdistributie, rapportage en demand-response interactiepatronen.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nEnergiesysteem sturen en inpassen; stadium operationele sturing en activatie.\r\n\r\n<b>Relatie met capabilities</b>\r\nDemand response activeren, rapportage verwerken, sturingssignalen distribueren.\r\n\r\n<b>Relatie met rollen</b>\r\nVTN, VEN, aggregator, C-EMS, resource operator.\r\n\r\n<b>Relatie met afspraken</b>\r\nTechnisch: OpenADR API/eventprofiel; organisatorisch: activatieafspraak.",
+      "Package_ID": 273,
+      "PackageName": "Processen",
+      "ea_guid": "{787B94AC-66C1-5BEF-9E69-754179010BFF}",
+      "note_clean": "Beschrijving Proces voor distributie van demand-response-events en terugrapportage tussen VTN, VEN en resources. Oorsprong OpenADR, met name eventdistributie, rapportage en demand-response interactiepatronen. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadium operationele sturing en activatie. Relatie met capabilities Demand response activeren, rapportage verwerken, sturingssignalen distribueren. Relatie met rollen VTN, VEN, aggregator, C-EMS, resource operator. Relatie met afspraken Technisch: OpenADR API/eventprofiel; organisatorisch: activatieafspraak.",
+      "summary": "Beschrijving Proces voor distributie van demand-response-events en terugrapportage tussen VTN, VEN en resources. Oorsprong OpenADR, met name eventdistributie, rapportage en demand-response interactiepatronen. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadium operationele sturing en activatie. Relatie met capabilities Demand response activeren, rapportage verwerken, sturingssignalen distribueren. Relatie met rollen VTN, VEN, aggregator, C-EMS, resource operator. Relatie met afspraken Technisch: OpenADR API/eventprofiel; organisatorisch: activatieafspraak.",
+      "kind": "ArchiMate_BusinessProcess"
+    },
+    {
+      "Object_ID": 7270,
+      "Name": "S2 flexibiliteitsafstemming",
+      "Object_Type": "Activity",
+      "Stereotype": "ArchiMate_BusinessProcess",
+      "Note": "<b>Beschrijving</b>\r\nProces voor afstemming van flexruimte, operationele limieten en energieafspraken tussen systemen.\r\n\r\n<b>Oorsprong</b>\r\nEFI/S2, Data-X.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nEnergiesysteem sturen en inpassen; stadia flexibiliteit afstemmen en sturen.\r\n\r\n<b>Relatie met capabilities</b>\r\nFlexibiliteit modelleren, regelruimte afstemmen, device-integratie ondersteunen.\r\n\r\n<b>Relatie met rollen</b>\r\nC-EMS, EMS, aggregator, operator, asset owner.\r\n\r\n<b>Relatie met afspraken</b>\r\nSemantisch: flexibiliteitsprofiel; technisch: S2-koppelvlakafspraak.",
+      "Package_ID": 273,
+      "PackageName": "Processen",
+      "ea_guid": "{FFB2F113-D86B-52D9-99D5-917A08152B98}",
+      "note_clean": "Beschrijving Proces voor afstemming van flexruimte, operationele limieten en energieafspraken tussen systemen. Oorsprong EFI/S2, Data-X. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadia flexibiliteit afstemmen en sturen. Relatie met capabilities Flexibiliteit modelleren, regelruimte afstemmen, device-integratie ondersteunen. Relatie met rollen C-EMS, EMS, aggregator, operator, asset owner. Relatie met afspraken Semantisch: flexibiliteitsprofiel; technisch: S2-koppelvlakafspraak.",
+      "summary": "Beschrijving Proces voor afstemming van flexruimte, operationele limieten en energieafspraken tussen systemen. Oorsprong EFI/S2, Data-X. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadia flexibiliteit afstemmen en sturen. Relatie met capabilities Flexibiliteit modelleren, regelruimte afstemmen, device-integratie ondersteunen. Relatie met rollen C-EMS, EMS, aggregator, operator, asset owner. Relatie met afspraken Semantisch: flexibiliteitsprofiel; technisch: S2-koppelvlakafspraak.",
+      "kind": "ArchiMate_BusinessProcess"
+    },
+    {
+      "Object_ID": 7272,
+      "Name": "Transfer of Energy en settlement",
+      "Object_Type": "Activity",
+      "Stereotype": "ArchiMate_BusinessProcess",
+      "Note": "<b>Beschrijving</b>\r\nProces voor energieoverdracht, onbalanscorrectie, verrekening en financi&#235;le afhandeling na flexibiliteitsactivatie.\r\n\r\n<b>Oorsprong</b>\r\nUSEF-framework, met name flexibiliteitsproces, marktrollen en uitwisselingsmodellen.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nEnergie transporteren, gebruiken en uitwisselen; stadia verrekenen en verantwoorden.\r\n\r\n<b>Relatie met capabilities</b>\r\nSettlement uitvoeren, onbalans corrigeren, marktdata verwerken.\r\n\r\n<b>Relatie met rollen</b>\r\nAggregator, supplier, BRP, ISR, MDR.\r\n\r\n<b>Relatie met afspraken</b>\r\nOrganisatorisch: settlementafspraak; semantisch: verrekenmodel; technisch: meet- en transactiehistorie.",
+      "Package_ID": 273,
+      "PackageName": "Processen",
+      "ea_guid": "{6445D42E-7BCF-50CD-92C1-4350B01161A1}",
+      "note_clean": "Beschrijving Proces voor energieoverdracht, onbalanscorrectie, verrekening en financiële afhandeling na flexibiliteitsactivatie. Oorsprong USEF-framework, met name flexibiliteitsproces, marktrollen en uitwisselingsmodellen. Relatie met referentieketen en stadium Energie transporteren, gebruiken en uitwisselen; stadia verrekenen en verantwoorden. Relatie met capabilities Settlement uitvoeren, onbalans corrigeren, marktdata verwerken. Relatie met rollen Aggregator, supplier, BRP, ISR, MDR. Relatie met afspraken Organisatorisch: settlementafspraak; semantisch: verrekenmodel; technisch: meet- en transactiehistorie.",
+      "summary": "Beschrijving Proces voor energieoverdracht, onbalanscorrectie, verrekening en financiële afhandeling na flexibiliteitsactivatie. Oorsprong USEF-framework, met name flexibiliteitsproces, marktrollen en uitwisselingsmodellen. Relatie met referentieketen en stadium Energie transporteren, gebruiken en uitwisselen; stadia verrekenen en verantwoorden. Relatie met capabilities Settlement uitvoeren, onbalans corrigeren, marktdata verwerken. Relatie met rollen Aggregator, supplier, BRP, ISR, MDR. Relatie met afspraken Organisatorisch: settlementafspraak; semantisch: verrekenmodel; technisch: meet- en transactiehistorie.",
+      "kind": "ArchiMate_BusinessProcess"
+    },
+    {
+      "Object_ID": 7225,
+      "Name": "USEF UFTP congestiemanagementproces",
+      "Object_Type": "Activity",
+      "Stereotype": "ArchiMate_BusinessProcess",
+      "Note": "<b>Beschrijving</b>\r\nProces voor marktgebaseerd congestiemanagement met flexibiliteitsverzoeken, aanbiedingen, orders en settlement.\r\n\r\n<b>Oorsprong</b>\r\nUSEF-framework, met name flexibiliteitsproces, marktrollen en uitwisselingsmodellen.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nEnergiesysteem sturen en inpassen; stadia flexibiliteit vragen, aanbieden, activeren en verrekenen.\r\n\r\n<b>Relatie met capabilities</b>\r\nFlexibiliteit co&#246;rdineren, congestie managen, marktinteractie ondersteunen.\r\n\r\n<b>Relatie met rollen</b>\r\nDSO, aggregator, BRP, BSP, CRO, MDR.\r\n\r\n<b>Relatie met afspraken</b>\r\nOrganisatorisch: flexcontract en marktrolafspraken; semantisch: FlexRequest/FlexOffer/FlexOrder profiel.",
+      "Package_ID": 273,
+      "PackageName": "Processen",
+      "ea_guid": "{4E9E0419-7DE2-5212-B9C4-7778644CAD66}",
+      "note_clean": "Beschrijving Proces voor marktgebaseerd congestiemanagement met flexibiliteitsverzoeken, aanbiedingen, orders en settlement. Oorsprong USEF-framework, met name flexibiliteitsproces, marktrollen en uitwisselingsmodellen. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadia flexibiliteit vragen, aanbieden, activeren en verrekenen. Relatie met capabilities Flexibiliteit coördineren, congestie managen, marktinteractie ondersteunen. Relatie met rollen DSO, aggregator, BRP, BSP, CRO, MDR. Relatie met afspraken Organisatorisch: flexcontract en marktrolafspraken; semantisch: FlexRequest/FlexOffer/FlexOrder profiel.",
+      "summary": "Beschrijving Proces voor marktgebaseerd congestiemanagement met flexibiliteitsverzoeken, aanbiedingen, orders en settlement. Oorsprong USEF-framework, met name flexibiliteitsproces, marktrollen en uitwisselingsmodellen. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadia flexibiliteit vragen, aanbieden, activeren en verrekenen. Relatie met capabilities Flexibiliteit coördineren, congestie managen, marktinteractie ondersteunen. Relatie met rollen DSO, aggregator, BRP, BSP, CRO, MDR. Relatie met afspraken Organisatorisch: flexcontract en marktrolafspraken; semantisch: FlexRequest/FlexOffer/FlexOrder profiel.",
+      "kind": "ArchiMate_BusinessProcess"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+
+.ea-source-link{color:#11668f;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px;font-weight:600}
+.ea-source-link:hover{color:#d27824}
+.source-register-list{display:grid;gap:12px}.source-entry{border:1px solid #d5e5eb;background:#fff;scroll-margin-top:90px}
+.source-entry-header{width:100%;display:flex;justify-content:space-between;align-items:center;text-align:left;background:#fff;border:0;border-left:4px solid #ed8c26;cursor:pointer;padding:15px 19px;font:inherit;color:#134d6b;gap:16px}
+.source-entry-header strong{display:block;font-size:1.04rem}.source-entry-header small{display:block;color:#637a87;font-size:.81rem;margin-top:3px}.source-entry-toggle{font-size:.85rem;color:#17668b;white-space:nowrap}
+.source-entry-body{padding:10px 24px 23px;border-top:1px solid #e4ecf1}.source-entry-body h3{margin:18px 0 8px}.source-description{font-size:.95rem;color:#526b79}.source-backlinks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 17px}.source-backlink-row{border-bottom:1px solid #e8f0f3;padding:6px 0}.source-backlink-row a{display:block;font-weight:650}.source-backlink-row small{color:#6b7f8a;font-size:.75rem}
+@media(max-width:720px){.source-backlinks{grid-template-columns:1fr}.source-entry-header{align-items:flex-start}.source-entry-toggle{white-space:normal;text-align:right;max-width:90px}}
+
+/* Expliciete bronverwijzingen bij EA-modelobjecten */
+.explicit-source-section{margin:18px 0;padding:13px 15px;border:1px solid #d5e5eb;background:#f8fbfc}
+.explicit-source-section h3{margin:0 0 7px;color:#164b65;font-size:1.04rem}
+.explicit-source-intro{color:#5d7180;font-size:.86rem;line-height:1.45;margin:0 0 11px}
+.explicit-source-list{display:flex;flex-wrap:wrap;gap:8px}
+.explicit-source-item{display:flex;align-items:center;gap:8px;border:1px solid #d5e4ec;background:#fff;padding:6px 11px;font-size:.88rem}
+.explicit-source-item a{color:#15678c;font-weight:650}
+.explicit-source-type{color:#657b88;font-size:.75rem}
+.source-evidence{color:#637b8a;font-size:.79rem;line-height:1.4;margin:4px 0 8px;overflow-wrap:anywhere}
+@media(max-width:680px){.explicit-source-list{display:grid;grid-template-columns:1fr}.explicit-source-item{justify-content:space-between;flex-wrap:wrap}}
+
+.explainer-nav{margin:12px 0 22px;padding:12px 16px;border-left:3px solid #e48731;background:#f7fafb;color:#35546a;line-height:1.5}.explainer-nav span{font-size:.8rem;margin-right:8px;font-weight:600}.explainer-nav a{color:#156781;font-weight:700}
+
+/* Alleen externe, officiële bronlogo’s; ontbrekende beelden hebben tekst-fallback. */
+.source-entry-identity{display:flex;align-items:center;gap:15px;min-width:0;flex:1}
+.source-entry-identity .source-title{min-width:0}
+.source-logo{display:block;width:60px;height:60px;object-fit:contain;flex:0 0 60px;border-radius:10px}
+.source-logo-disclaimer{margin:12px 0 18px;font-size:.86rem;line-height:1.55;color:#587181}
+.source-entry-header{min-height:88px}
+@media (max-width:720px){.source-logo{width:48px;height:48px;flex-basis:48px}.source-entry-identity{gap:10px}.source-entry-header{padding:10px 12px;min-height:72px}}
+
+.source-logo{background:#fff;object-fit:contain;object-position:center;border-radius:4px;padding:4px;width:96px;max-width:96px;flex-basis:96px;height:60px}
+.source-logo-dark{background:#143d52;padding:8px}
+.source-official a{color:#17668b;font-weight:650;font-size:.88rem}
+@media(max-width:720px){.source-logo{width:64px;max-width:64px;flex-basis:64px;height:48px}}
+
+/* Verrijkt bronregister 2026-12-07 */
+.source-title .source-summary{display:block;color:#4f6979;font-size:.88rem;font-weight:400;line-height:1.55;margin-top:5px;max-width:970px}
+.source-title small{margin-top:7px;line-height:1.5}
+.source-entry-header{min-height:110px;align-items:center}
+.source-detail-heading{font-size:1.05rem!important;margin:12px 0 6px!important;color:#163f58}
+.source-mark-attribution{font-size:.81rem;line-height:1.5;color:#6b7981;border-left:2px solid #d5e5eb;padding-left:9px;margin:12px 0}
+.source-logo{background:#fff}
+.source-logo[src$="sgam-kubus-abstract.png"]{object-fit:contain;background:#123d4c;padding:0}
+.source-logo-fallback{object-fit:contain;padding:12px}
+@media (max-width:680px){.source-entry-header{gap:9px}.source-title .source-summary{font-size:.81rem}.source-logo{width:63px;height:53px;flex-basis:63px}.source-entry-toggle{font-size:.78rem}}
+
+/* Uniforme, vierkante bronmarkeringen – 7 december 2026.
+   Beeldmerken zelf blijven ongewijzigd, alleen de presentatietegel is gestileerd.
+   Hoge-resolutie afbeeldingen worden via hun oorspronkelijke URL geladen; favicons kunnen minder scherp zijn. */
+.source-entry-identity .source-logo-tile{
+  width:96px;height:96px;flex:0 0 96px;display:grid;place-items:center;
+  position:relative;overflow:hidden;border-radius:17px;
+  background:linear-gradient(145deg,#fff 0%,#f4f9fa 100%);
+  border:1px solid #d5e5e9;box-shadow:0 2px 6px rgba(16,54,75,.055);
+}
+.source-logo-tile .source-logo{position:relative;z-index:2;display:block;
+  width:100%!important;height:100%!important;max-width:none!important;
+  flex-basis:auto!important;box-sizing:border-box;object-fit:contain!important;
+  padding:13px!important;border-radius:0!important;background:transparent!important;
+  object-position:center;filter:none;
+}
+.source-logo-tile .source-logo-dark{background:#154257!important;padding:14px!important}
+.source-logo-tile .source-logo[src$="sgam-kubus-abstract.png"]{padding:0!important;background:#143d52!important}
+.source-logo-tile .source-logo-initials{position:absolute;inset:0;display:grid;place-items:center;
+  font-size:1.55rem;font-weight:800;letter-spacing:-.03em;color:#3b7688;z-index:1;
+}
+.source-logo-tile.has-logo .source-logo-initials{opacity:0}
+.source-entry-header{min-height:116px}
+.source-logo-disclaimer{margin-bottom:20px}
+@media (max-width:720px){
+ .source-entry-identity .source-logo-tile{width:72px;height:72px;flex-basis:72px;border-radius:14px}
+ .source-logo-tile .source-logo{padding:9px!important}
+ .source-entry-header{min-height:94px}
+}
+
+
+/* Uniforme lokale bronlogo's – verfijning 2026-12-07 */
+.source-logo-tile{background:linear-gradient(145deg,#fff 0%,#f4f9fa 100%)}
+.source-logo-tile .source-logo{background:transparent!important;padding:10px!important}
+.source-logo[src$="/sgam.png"]{padding:6px!important}
+.source-logo[src$="/dlms-cosem.png"]{padding:16px!important}
+.source-logo[src$="/usef.png"]{padding:12px!important}
+.source-logo[src$="/gaia-x.png"]{padding:12px!important}
+.source-logo[src$="/saref.png"],.source-logo[src$="/saref4ener.png"]{padding:9px!important}
+.source-logo[src$="/openadr.png"],.source-logo[src$="/cim-cgmes.png"],.source-logo[src$="/data-x.png"]{padding:10px!important}
+
+
+/* Correctie scherpere bronlogo's 2026-12-07 */
+.source-logo[src$="/sei.png"]{padding:10px!important}
+.source-logo[src$="/osti.png"]{padding:10px!important}
+.source-logo[src$="/omega-x.png"]{padding:10px!important}
+.source-logo[src$="/efi-s2.png"]{padding:10px!important}
+.source-logo[src$="/dlms-cosem.png"]{padding:8px!important}
+
+
+/* Logo-schaalcorrecties 2026-12-07 */
+.source-logo[src$="/dlms-cosem.png"]{padding:3px!important}
+.source-logo[src$="/rijksoverheid.png"]{padding:4px!important}
+.source-logo[src*="www.esdl.nl/favicon.ico"]{padding:18px!important}
+.source-logo[src*="hetnormo.nl/favicon.ico"]{padding:18px!important}

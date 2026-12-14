@@ -1,0 +1,312 @@
+{
+  "package": {
+    "id": 270,
+    "name": "Organisatorisch",
+    "notes": null,
+    "guid": "{9A3CE631-3D0A-4caa-B638-53E48A208923}"
+  },
+  "diagrams": [
+    {
+      "id": 185,
+      "name": "Organisatorisch",
+      "type": "Logical",
+      "notes": "Dit patroon ordent organisatorische ketenafspraken van richting naar invulling. \n\nAfspraakprincipes geven op referentieniveau richting aan de samenwerking tussen rollen.\n\nAfspraakeisen vertalen deze principes naar concrete voorwaarden waaraan ketensamenwerking moet voldoen.\n\nAfspraakkaders geven vervolgens aan in welke vorm deze eisen in de toepassingspraktijk kunnen worden vastgelegd, bijvoorbeeld als overeenkomst, procedure, mandaat, besluit of leveringsafspraak.\n\nNEDRA blijft hierbij richtinggevend: de referentiearchitectuur benoemt welke typen afspraken nodig zijn, terwijl een toepassingsprofiel of doelarchitectuur de concrete juridische, organisatorische en operationele invulling bepaalt.",
+      "guid": "{1130C07B-DCF2-4cc0-9AC0-DCDACF312489}"
+    },
+    {
+      "id": 206,
+      "name": "Organisatorische afspraakeisen",
+      "type": "Logical",
+      "notes": "De eisen zijn nog steeds geformuleerd op referentieniveau. Ze schrijven dus niet voor welke partij in een specifieke praktijkcase exact welk formulier, systeem of juridisch instrument gebruikt, maar maken wel expliciet welke onderwerpen in een toepassingsprofiel, doelarchitectuur of concrete gegevensdelingsafspraak moeten worden ingevuld.\n\nVerantwoordelijke voor samengestelde informatie moet zijn aangewezen\n\nWanneer objectinformatie uit meerdere bronnen wordt gecombineerd tot een nieuw informatieproduct, moet duidelijk zijn wie verantwoordelijk is voor de samenstelling, interpretatie, kwaliteit en herkomst van dat informatieproduct. Dit voorkomt dat verantwoordelijkheid blijft hangen tussen bronhouders, verwerkers en gebruikers.\n\nAutorisatie, toestemming of machtiging moet vooraf zijn bepaald\n\nVoordat gegevens worden gedeeld, moet duidelijk zijn op basis waarvan toegang wordt verleend. Dat kan bijvoorbeeld autorisatie, toestemming, machtiging, wettelijke taak of een andere grondslag zijn. Deze eis borgt dat toegang niet pas tijdens de uitwisseling wordt geïmproviseerd.\n\nBesluitvorming over leveren, beperken, aggregeren of weigeren moet zijn vastgelegd\n\nNiet iedere informatiebehoefte leidt automatisch tot volledige levering. Vooraf moet duidelijk zijn wie beslist of gegevens worden geleverd, beperkt, geaggregeerd of geweigerd, en op basis van welke criteria. Dit is vooral belangrijk bij gevoelige data, vrije collecties, gebiedsgerichte informatievragen en samengestelde informatieproducten.\n\nBronhouder, registerbeheerder en afnemer moeten zijn aangewezen\n\nPer informatiebehoefte moet duidelijk zijn welke rol verantwoordelijk is voor de broninformatie, wie het register of de voorziening beheert en wie de informatie afneemt. Hiermee wordt de keten van bron tot gebruik traceerbaar.\n\nDoelbinding, grondslag en gebruiksdoel moeten zijn vastgesteld\n\nGegevensdeling moet zijn gekoppeld aan een helder doel en een passende grondslag. Het moet duidelijk zijn waarvoor de informatie nodig is, waarom deze gedeeld mag worden en binnen welk gebruiksdoel de afnemer de informatie mag toepassen.\n\nGebruik, hergebruik, bewaartermijn en verantwoording moeten zijn bepaald\n\nNa levering moet duidelijk zijn wat de afnemer met de informatie mag doen. Dit omvat afspraken over gebruik, hergebruik, bewaartermijn, audit, logging en verantwoording. Daarmee wordt voorkomen dat informatie buiten de oorspronkelijke context of doelbinding wordt gebruikt.\n\nRolverdeling per ketenstadium moet zijn vastgelegd\n\nOmdat rollen per ketenstadium kunnen verschillen, moet per stadium duidelijk zijn wie initieert, beoordeelt, levert, gebruikt, beheert, autoriseert of toezicht houdt. Dit verbindt de afspraken direct met de referentieketens en ketencontexten van NEDRA.\n\nSectorrollen moeten via NEDRA-informatierollen worden gepositioneerd\n\nSectorrollen uit de Energiewet, marktmodellen of praktijkcases worden in NEDRA niet los gemodelleerd, maar gepositioneerd via generieke informatierollen. Zo blijft het model herbruikbaar over use cases heen, terwijl specifieke rollen zoals GUE, registerbeheerder, leverancier, netbeheerder, aggregator of energiehubbeheerder toch herkenbaar blijven.",
+      "guid": "{A952AD29-EB50-40c7-B359-1D31C0B6DD79}"
+    },
+    {
+      "id": 207,
+      "name": "Organisatorische afspraakkaders",
+      "type": "Logical",
+      "notes": "NEDRA definieert deze kaders op referentieniveau. Dat betekent dat NEDRA niet voorschrijft hoe een specifieke overeenkomst juridisch moet worden opgesteld, maar wel zichtbaar maakt welk type afspraak nodig is om samenwerking tussen rollen te organiseren.\n\nVerwerkings- en verantwoordelijkhedenovereenkomst\n\nLegt vast wie welke verantwoordelijkheid draagt bij het verwerken, combineren, verrijken, aggregeren of gebruiken van informatie. Dit kader is vooral relevant wanneer meerdere partijen bijdragen aan een samengesteld informatieproduct of wanneer bronhouderschap, verwerking en gebruik bij verschillende rollen liggen.\n\nDoelbindingsbesluit\n\nLegt vast voor welk doel gegevens mogen worden gedeeld of gebruikt. Dit kader maakt expliciet dat een informatiebehoefte niet alleen technisch mogelijk moet zijn, maar ook moet zijn beoordeeld op doelbinding, noodzakelijkheid, proportionaliteit en toegestaan gebruik.\n\nGegevensdelingsafspraak\n\nLegt vast welke gegevens of informatieproducten tussen partijen worden gedeeld, door wie, voor welk doel en onder welke voorwaarden. Dit is het centrale afspraakkader voor ketensamenwerking rond objectinformatie, gegevensproducten en informatie-uitwisseling.\n\nGovernance- en escalatieafspraak\n\nLegt vast hoe besluiten worden genomen, hoe wijzigingen worden beheerd, hoe conflicten worden opgelost en wie verantwoordelijk is voor escalatie. Dit kader is belangrijk wanneer meerdere partijen gezamenlijk afhankelijk zijn van dezelfde informatie, voorziening of ketenafspraak.\n\nLeveringsafspraak of leveringsplicht\n\nLegt vast welke partij informatie moet leveren, met welke scope, frequentie, kwaliteit, actualiteit en voorwaarden. Een leveringsafspraak is meestal gebaseerd op onderlinge of sectorale afspraken; een leveringsplicht vraagt een formele grondslag, bijvoorbeeld wetgeving, besluit of erkend stelselkader.\n\nMachtigings- en toestemmingsafspraak\n\nLegt vast hoe toestemming, machtiging of autorisatie wordt verkregen, gecontroleerd en toegepast. Dit kader is vooral relevant bij gegevensdeling namens een datarechthebbende, bij toegang tot besloten gegevens of bij gebruik van gegevens door dienstverleners.",
+      "guid": "{B85CEBEE-8BE8-436c-B676-D3FE86BCBEE9}"
+    },
+    {
+      "id": 205,
+      "name": "Organisatorische afspraakprincipes",
+      "type": "Logical",
+      "notes": "De principes zijn bewust generiek geformuleerd. NEDRA bepaalt hiermee niet de volledige juridische of operationele uitwerking, maar geeft aan welke organisatorische uitgangspunten altijd moeten worden meegenomen wanneer een informatiebehoefte in de keten wordt ingevuld.\n\nKetenafspraken zijn herbruikbaar tenzij maatwerk noodzakelijk is\n\nDit principe geeft aan dat NEDRA streeft naar herbruikbare afspraken over ketens en use cases heen. Een praktijkcase, zoals een energiehub of congestiemanagementsituatie, moet waar mogelijk aansluiten op bestaande afspraaktypen, rollen, objectinformatie en voorzieningen. Maatwerk blijft mogelijk, maar moet expliciet worden gemotiveerd.\n\nGegevensdeling volgt uit gevalideerde doelbinding\n\nGegevens worden niet gedeeld omdat ze technisch beschikbaar zijn, maar omdat er een aantoonbaar doel is. De informatiebehoefte moet dus zijn gekoppeld aan een legitiem gebruiksdoel, bijvoorbeeld aansluiten, verkennen, sturen, inpassen, monitoren, verantwoorden of delen. Dit principe voorkomt dat gegevensdeling losraakt van nut, noodzaak en proportionaliteit.\n\nKetenverantwoordelijkheid is expliciet belegd\n\nSamenwerking tussen rollen vraagt duidelijkheid over wie waarvoor verantwoordelijk is. Dit principe maakt zichtbaar dat ketenverantwoordelijkheid niet vanzelf ontstaat uit afzonderlijke rolverantwoordelijkheden. Per informatiebehoefte moet duidelijk zijn wie initieert, beoordeelt, autoriseert, levert, gebruikt, beheert en verantwoordt.\n\nBronhouderschap en gebruiksverantwoordelijkheid zijn gescheiden en traceerbaar\n\nDe partij die informatie aan de bron beheert, is niet altijd dezelfde partij als de partij die de informatie gebruikt of verrijkt. Dit principe maakt daarom onderscheid tussen bronhouderschap, levering, verwerking en gebruik. Daardoor blijft herleidbaar wie verantwoordelijk is voor de oorspronkelijke objectinformatie en wie verantwoordelijk is voor de toepassing ervan in een ketenproces of informatieproduct.",
+      "guid": "{A9E07E4F-2826-4490-BF3F-70E4AF312802}"
+    }
+  ],
+  "objects": [
+    {
+      "id": 7069,
+      "name": "Autorisatie, toestemming of machtiging moet vooraf zijn bepaald",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Requirement",
+      "note": "NEDRA-term\n\nDit element is een afspraakeis. De ArchiMate 4.0-typeaanduiding blijft Requirement, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Organisatorisch\nAfspraaktype: Requirement\n\nVoor levering of gebruik moet zijn vastgesteld of autorisatie, toestemming, machtiging of wettelijke bevoegdheid vereist is en door welke rol deze wordt beheerd.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{F132B9CE-2ECF-5B71-A440-3EB36C51EAF5}"
+    },
+    {
+      "id": 7072,
+      "name": "Besluitvorming over leveren, beperken, aggregeren of weigeren moet zijn vastgelegd",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Requirement",
+      "note": "NEDRA-term\n\nDit element is een afspraakeis. De ArchiMate 4.0-typeaanduiding blijft Requirement, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Organisatorisch\nAfspraaktype: Requirement\n\nVoor informatiebehoeften met gevoeligheid of onduidelijke grondslag moet het besluitpad zijn vastgelegd voor leveren, beperken, aggregeren of weigeren.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{DC088C08-9D72-5856-8302-F32B3AAB9AA9}"
+    },
+    {
+      "id": 7067,
+      "name": "Bronhouder, registerbeheerder en afnemer moeten zijn aangewezen",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Requirement",
+      "note": "NEDRA-term\n\nDit element is een afspraakeis. De ArchiMate 4.0-typeaanduiding blijft Requirement, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Organisatorisch\nAfspraaktype: Requirement\n\nVoor elke gegevenslevering moet duidelijk zijn welke rol bronhouder is, welke rol registerbeheer uitvoert en welke rol gegevens afneemt of gebruikt.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{BD6F656E-1D1F-532A-8F44-CA176E7A83FA}"
+    },
+    {
+      "id": 7061,
+      "name": "Bronhouderschap en gebruiksverantwoordelijkheid zijn gescheiden en traceerbaar",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Principle",
+      "note": "NEDRA-term\n\nDit element is een afspraakprincipe. De ArchiMate 4.0-typeaanduiding blijft Principle, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Organisatorisch\nAfspraaktype: Principle\n\nDe bronhouder blijft herkenbaar voor herkomst en kwaliteit van broninformatie, terwijl de gegevensafnemer verantwoordelijk is voor toegestaan gebruik en interpretatie binnen het afgesproken doel.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{1427BE6F-D939-5DD9-8C66-9D7ED6F18B20}"
+    },
+    {
+      "id": 7068,
+      "name": "Doelbinding, grondslag en gebruiksdoel moeten zijn vastgesteld",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Requirement",
+      "note": "NEDRA-term\n\nDit element is een afspraakeis. De ArchiMate 4.0-typeaanduiding blijft Requirement, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Organisatorisch\nAfspraaktype: Requirement\n\nVoor elke informatiebehoefte moet zijn vastgelegd voor welk doel informatie wordt gedeeld, op welke grondslag of afspraak dit berust en welk gebruik wel of niet is toegestaan.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{8285D3D4-B8D0-5B21-8424-B3F332DC4485}"
+    },
+    {
+      "id": 7056,
+      "name": "Doelbindingsbesluit",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Contract",
+      "note": "NEDRA-term\n\nDit element is een afspraakkader. De ArchiMate 4.0-typeaanduiding blijft Contract, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Organisatorisch\nAfspraaktype: Contract\n\nBesluit of vastlegging waarin een informatiebehoefte wordt toegestaan, beperkt, geaggregeerd of afgewezen op basis van doelbinding, noodzaak en proportionaliteit.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{F5BF8139-EB8B-5E24-9BD9-6FF5E1849BAB}"
+    },
+    {
+      "id": 7071,
+      "name": "Gebruik, hergebruik, bewaartermijn en verantwoording moeten zijn bepaald",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Requirement",
+      "note": "NEDRA-term\n\nDit element is een afspraakeis. De ArchiMate 4.0-typeaanduiding blijft Requirement, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Organisatorisch\nAfspraaktype: Requirement\n\nVoor ieder informatieproduct moeten gebruiksdoel, hergebruik, bewaartermijn, verantwoordingsplicht en beëindiging van toegang zijn bepaald.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{BBCE91C8-D8E9-5A78-A109-C6F935912ED2}"
+    },
+    {
+      "id": 7062,
+      "name": "Gegevensdeling volgt uit gevalideerde doelbinding",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Principle",
+      "note": "NEDRA-term\n\nDit element is een afspraakprincipe. De ArchiMate 4.0-typeaanduiding blijft Principle, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Organisatorisch\nAfspraaktype: Principle\n\nGegevens worden alleen gedeeld wanneer het doel, de noodzaak en de beoogde toepassing expliciet zijn vastgesteld en passend zijn binnen de ketencontext.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{80225B1A-B199-545B-BA28-DCF17872735F}"
+    },
+    {
+      "id": 7057,
+      "name": "Gegevensdelingsafspraak",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Contract",
+      "note": "NEDRA-term\n\nDit element is een afspraakkader. De ArchiMate 4.0-typeaanduiding blijft Contract, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Organisatorisch\nAfspraaktype: Contract\n\nBindende afspraak waarin doel, betrokken rollen, informatieproducten, toegangscondities, gebruiksbeperkingen en verantwoording voor gegevensdeling zijn vastgelegd.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{78D4D155-5F15-58F8-8E29-4E36276226BB}"
+    },
+    {
+      "id": 7060,
+      "name": "Governance- en escalatieafspraak",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Contract",
+      "note": "NEDRA-term\n\nDit element is een afspraakkader. De ArchiMate 4.0-typeaanduiding blijft Contract, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Organisatorisch\nAfspraaktype: Contract\n\nAfspraak waarin besluitvorming, wijzigingsbeheer, escalatie, toezicht en geschilafhandeling rond keteninformatie zijn vastgelegd.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{4B42A41D-2BE1-522F-965C-6954CE931E8C}"
+    },
+    {
+      "id": 7064,
+      "name": "Ketenafspraken zijn herbruikbaar tenzij maatwerk noodzakelijk is",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Principle",
+      "note": "NEDRA-term\n\nDit element is een afspraakprincipe. De ArchiMate 4.0-typeaanduiding blijft Principle, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Organisatorisch\nAfspraaktype: Principle\n\nNEDRA gebruikt generieke afspraaktypen als herbruikbare haakjes; alleen waar de praktijkcase afwijkt, wordt een toepassingsprofiel of specifieke afspraak toegevoegd.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{1A3072B9-2AC9-5AE4-A3AA-A29D4348F949}"
+    },
+    {
+      "id": 7063,
+      "name": "Ketenverantwoordelijkheid is expliciet belegd",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Principle",
+      "note": "NEDRA-term\n\nDit element is een afspraakprincipe. De ArchiMate 4.0-typeaanduiding blijft Principle, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Organisatorisch\nAfspraaktype: Principle\n\nIedere informatie-uitwisseling in de keten heeft expliciet toegewezen verantwoordelijkheden voor behoefte, bron, levering, gebruik, besluitvorming en verantwoording.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{02C41303-731D-52D9-9A4F-B51F537CC794}"
+    },
+    {
+      "id": 7055,
+      "name": "Leveringsafspraak of leveringsplicht",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Contract",
+      "note": "NEDRA-term\n\nDit element is een afspraakkader. De ArchiMate 4.0-typeaanduiding blijft Contract, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Organisatorisch\nAfspraaktype: Contract\n\nAfspraak of verplichting waarin staat welke gegevens of informatieproducten door welke bron- of registerrol aan welke afnemer moeten worden geleverd.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{2AADB120-7FD4-50A8-895D-E9D15A5D0DB2}"
+    },
+    {
+      "id": 7059,
+      "name": "Machtigings- en toestemmingsafspraak",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Contract",
+      "note": "NEDRA-term\n\nDit element is een afspraakkader. De ArchiMate 4.0-typeaanduiding blijft Contract, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Organisatorisch\nAfspraaktype: Contract\n\nAfspraak waarin toestemming, machtiging, vertegenwoordiging of autorisatie namens een datarechthebbende of deelnemer wordt geregeld.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{7381CB73-B7E1-5875-AEE1-9E5B8FC4EE46}"
+    },
+    {
+      "id": 7103,
+      "name": "Organisatorisch : Organisatorische afspraakeisen",
+      "object_type": "Text",
+      "stereotype": null,
+      "note": "Organisatorisch : Organisatorische afspraakeisen",
+      "guid": "{41B20F06-9BAF-4820-9F62-C18CD7DB69C4}"
+    },
+    {
+      "id": 7104,
+      "name": "Organisatorisch : Organisatorische afspraakkaders",
+      "object_type": "Text",
+      "stereotype": null,
+      "note": "Organisatorisch : Organisatorische afspraakkaders",
+      "guid": "{7E3D8FE3-9DBE-46e8-8321-9E5CD76B6376}"
+    },
+    {
+      "id": 7102,
+      "name": "Organisatorisch : Organisatorische afspraakprincipes",
+      "object_type": "Text",
+      "stereotype": null,
+      "note": "Organisatorisch : Organisatorische afspraakprincipes",
+      "guid": "{3A368A79-7986-45b8-94FE-02EC6050634B}"
+    },
+    {
+      "id": 7019,
+      "name": "Organisatorische afspraakeisen",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Requirement",
+      "note": "Doel binnen NEDRA\n\nDit bovenliggende afspraakeis groepeert de afspraakeisen op de organisatorische laag van ketenafspraken. NEDRA gebruikt dit op referentiearchitectuurniveau om richting te geven aan afspraken die in de toepassingspraktijk concreet worden ingevuld.\n\nGebruik\n\nGebruik dit element als ordenend bovenliggend afspraakeis; niet als package.\n\nKoppel concrete afspraakeisen als specialisaties aan dit element.\n\nGebruik de onderliggende afspraken om referentieketens, capabilities, objectinformatie en informatie- of stelselrollen met elkaar te verbinden.\n\nConcretisering in de praktijk\n\nDe toepassingspraktijk, zoals een toepassingsprofiel, doelarchitectuur of praktijkcase, vult dit generieke kader nader in met specifieke procedures, profielen, overeenkomsten, besluiten of uitvoeringsvoorwaarden.",
+      "guid": "{53A0E437-740C-55F5-BD72-8836CD369035}"
+    },
+    {
+      "id": 7018,
+      "name": "Organisatorische afspraakkaders",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Contract",
+      "note": "Doel binnen NEDRA\n\nDit bovenliggende afspraakkader groepeert de afspraakkaders op de organisatorische laag van ketenafspraken. NEDRA gebruikt dit op referentiearchitectuurniveau om richting te geven aan afspraken die in de toepassingspraktijk concreet worden ingevuld.\n\nGebruik\n\nGebruik dit element als ordenend bovenliggend afspraakkader; niet als package.\n\nKoppel concrete afspraakkaders als specialisaties aan dit element.\n\nGebruik de onderliggende afspraken om referentieketens, capabilities, objectinformatie en informatie- of stelselrollen met elkaar te verbinden.\n\nConcretisering in de praktijk\n\nDe toepassingspraktijk, zoals een toepassingsprofiel, doelarchitectuur of praktijkcase, vult dit generieke kader nader in met specifieke procedures, profielen, overeenkomsten, besluiten of uitvoeringsvoorwaarden.",
+      "guid": "{32E5B65C-7BE6-507D-88FE-B671F7A1CE4B}"
+    },
+    {
+      "id": 7020,
+      "name": "Organisatorische afspraakprincipes",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Principle",
+      "note": "Doel binnen NEDRA\n\nDit bovenliggende afspraakprincipe groepeert de afspraakprincipes op de organisatorische laag van ketenafspraken. NEDRA gebruikt dit op referentiearchitectuurniveau om richting te geven aan afspraken die in de toepassingspraktijk concreet worden ingevuld.\n\nGebruik\n\nGebruik dit element als ordenend bovenliggend afspraakprincipe; niet als package.\n\nKoppel concrete afspraakprincipes als specialisaties aan dit element.\n\nGebruik de onderliggende afspraken om referentieketens, capabilities, objectinformatie en informatie- of stelselrollen met elkaar te verbinden.\n\nConcretisering in de praktijk\n\nDe toepassingspraktijk, zoals een toepassingsprofiel, doelarchitectuur of praktijkcase, vult dit generieke kader nader in met specifieke procedures, profielen, overeenkomsten, besluiten of uitvoeringsvoorwaarden.",
+      "guid": "{AF93C651-4B86-5191-98B4-46E5106898CD}"
+    },
+    {
+      "id": 7066,
+      "name": "Rolverdeling per ketenstadium moet zijn vastgelegd",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Requirement",
+      "note": "NEDRA-term\n\nDit element is een afspraakeis. De ArchiMate 4.0-typeaanduiding blijft Requirement, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Organisatorisch\nAfspraaktype: Requirement\n\nVoor ieder relevant ketenstadium moet zijn vastgelegd welke informatie- en stelselrollen betrokken zijn en wie verantwoordelijk, uitvoerend, toetsend of afnemend is.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{748EEBB4-D309-5E5A-AE2F-31C98472ACCB}"
+    },
+    {
+      "id": 7065,
+      "name": "Sectorrollen moeten via NEDRA-informatierollen worden gepositioneerd",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Requirement",
+      "note": "NEDRA-term\n\nDit element is een afspraakeis. De ArchiMate 4.0-typeaanduiding blijft Requirement, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Organisatorisch\nAfspraaktype: Requirement\n\nSector- en stelselrollen worden in NEDRA gekoppeld aan generieke informatierollen zodat verantwoordelijkheden in ketensamenwerking vergelijkbaar en herbruikbaar blijven.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{FD988438-17AD-5849-90F5-5609402C1600}"
+    },
+    {
+      "id": 7070,
+      "name": "Verantwoordelijke voor samengestelde informatie moet zijn aangewezen",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Requirement",
+      "note": "NEDRA-term\n\nDit element is een afspraakeis. De ArchiMate 4.0-typeaanduiding blijft Requirement, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Organisatorisch\nAfspraaktype: Requirement\n\nWanneer informatie wordt gecombineerd, geaggregeerd of afgeleid, moet een verantwoordelijke rol worden aangewezen voor samenstelling, kwaliteit, interpretatie en publicatie.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{A7BDD196-8EF9-5C27-8749-4DD8C499C87C}"
+    },
+    {
+      "id": 7058,
+      "name": "Verwerkings- en verantwoordelijkheidsovereenkomst",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Contract",
+      "note": "NEDRA-term\n\nDit element is een afspraakkader. De ArchiMate 4.0-typeaanduiding blijft Contract, maar in communicatie wordt de gebruiksvriendelijke NEDRA-term gebruikt.\n\nReferentiearchitectuur\n\nNEDRA beschrijft hiermee generiek welk uitgangspunt, welke eis of welk afspraakkader nodig is om ketensamenwerking richting te geven.\n\nToepassingspraktijk\n\nEen toepassingsprofiel of doelarchitectuur concretiseert dit element voor een specifieke use case.\n\nConcrete invulling kan bestaan uit een procedure, profiel, overeenkomst, protocol, besluit, toetsingsregel of uitvoeringsvoorwaarde.\n\nInhoud\n\nNiveau: Organisatorisch\nAfspraaktype: Contract\n\nAfspraak waarin verantwoordelijkheden voor verwerking, verrijking, aggregatie, kwaliteit, hergebruik en verwijdering van gegevens zijn vastgelegd.\n\nReikwijdte: generiek NEDRA-afspraaktype, bedoeld om op een beheersbaar abstractieniveau te koppelen aan referentieketens, capabilityclusters, objectinformatie en informatie- of stelselrollen. In praktijkcases kan dit worden geconcretiseerd in een toepassingsprofiel of doelarchitectuur.",
+      "guid": "{31565B1C-91BE-5991-B46A-3FF91D23445A}"
+    }
+  ],
+  "published_structure": {
+    "principles": [
+      {
+        "name": "Ketenafspraken zijn herbruikbaar tenzij maatwerk noodzakelijk is",
+        "description": "NEDRA streeft naar herbruikbare afspraken over ketens en use cases heen. Maatwerk blijft mogelijk, maar moet expliciet worden gemotiveerd."
+      },
+      {
+        "name": "Gegevensdeling volgt uit gevalideerde doelbinding",
+        "description": "Gegevens worden gedeeld omdat er een aantoonbaar doel is, niet alleen omdat ze technisch beschikbaar zijn. De informatiebehoefte wordt gekoppeld aan nut, noodzaak en proportionaliteit."
+      },
+      {
+        "name": "Ketenverantwoordelijkheid is expliciet belegd",
+        "description": "Per informatiebehoefte moet duidelijk zijn wie initieert, beoordeelt, autoriseert, levert, gebruikt, beheert en verantwoordt."
+      },
+      {
+        "name": "Bronhouderschap en gebruiksverantwoordelijkheid zijn gescheiden en traceerbaar",
+        "description": "Bronhouderschap, levering, verwerking en gebruik worden onderscheiden, zodat herleidbaar blijft wie verantwoordelijk is voor broninformatie en toepassing ervan."
+      }
+    ],
+    "requirements": [
+      {
+        "name": "Verantwoordelijke voor samengestelde informatie moet zijn aangewezen",
+        "description": "Wanneer objectinformatie uit meerdere bronnen wordt gecombineerd, moet duidelijk zijn wie verantwoordelijk is voor samenstelling, interpretatie, kwaliteit en herkomst."
+      },
+      {
+        "name": "Autorisatie, toestemming of machtiging moet vooraf zijn bepaald",
+        "description": "Voordat gegevens worden gedeeld, moet duidelijk zijn op basis waarvan toegang wordt verleend: autorisatie, toestemming, machtiging, wettelijke taak of andere grondslag."
+      },
+      {
+        "name": "Besluitvorming over leveren, beperken, aggregeren of weigeren moet zijn vastgelegd",
+        "description": "Vooraf moet duidelijk zijn wie beslist of gegevens worden geleverd, beperkt, geaggregeerd of geweigerd, en op basis van welke criteria."
+      },
+      {
+        "name": "Bronhouder, registerbeheerder en afnemer moeten zijn aangewezen",
+        "description": "Per informatiebehoefte moet duidelijk zijn wie broninformatie beheert, wie het register of de voorziening beheert en wie de informatie afneemt."
+      },
+      {
+        "name": "Doelbinding, grondslag en gebruiksdoel moeten zijn vastgesteld",
+        "description": "Gegevensdeling is gekoppeld aan een helder doel en passende grondslag. Ook het gebruiksdoel van de afnemer moet zijn bepaald."
+      },
+      {
+        "name": "Gebruik, hergebruik, bewaartermijn en verantwoording moeten zijn bepaald",
+        "description": "Na levering moet duidelijk zijn wat de afnemer met informatie mag doen, inclusief gebruik, hergebruik, bewaartermijn, audit, logging en verantwoording."
+      },
+      {
+        "name": "Rolverdeling per ketenstadium moet zijn vastgelegd",
+        "description": "Per ketenstadium moet duidelijk zijn wie initieert, beoordeelt, levert, gebruikt, beheert, autoriseert of toezicht houdt."
+      },
+      {
+        "name": "Sectorrollen moeten via NEDRA-informatierollen worden gepositioneerd",
+        "description": "Sectorrollen uit wetgeving, marktmodellen of praktijkcases worden gepositioneerd via generieke NEDRA-informatierollen, zodat het model herbruikbaar blijft."
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "Verwerkings- en verantwoordelijkhedenovereenkomst",
+        "description": "Legt vast wie welke verantwoordelijkheid draagt bij verwerken, combineren, verrijken, aggregeren of gebruiken van informatie."
+      },
+      {
+        "name": "Doelbindingsbesluit",
+        "description": "Legt vast voor welk doel gegevens mogen worden gedeeld of gebruikt, inclusief noodzakelijkheid, proportionaliteit en toegestaan gebruik."
+      },
+      {
+        "name": "Gegevensdelingsafspraak",
+        "description": "Legt vast welke gegevens of informatieproducten tussen partijen worden gedeeld, door wie, voor welk doel en onder welke voorwaarden."
+      },
+      {
+        "name": "Governance- en escalatieafspraak",
+        "description": "Legt vast hoe besluiten worden genomen, wijzigingen worden beheerd, conflicten worden opgelost en escalatie wordt belegd."
+      },
+      {
+        "name": "Leveringsafspraak of leveringsplicht",
+        "description": "Legt vast welke partij informatie moet leveren, met welke scope, frequentie, kwaliteit, actualiteit en voorwaarden."
+      },
+      {
+        "name": "Machtigings- en toestemmingsafspraak",
+        "description": "Legt vast hoe toestemming, machtiging of autorisatie wordt verkregen, gecontroleerd en toegepast."
+      }
+    ]
+  }
+}

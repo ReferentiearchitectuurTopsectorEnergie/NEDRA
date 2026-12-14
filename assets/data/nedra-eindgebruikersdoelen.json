@@ -1,0 +1,29 @@
+{
+  "status": "Redactioneel NEDRA-voorstel; geen wijziging in of bestuurlijke vaststelling van het EA-model",
+  "goals": [
+    {
+      "id": "{87DA5A60-5257-5D2D-BF52-201C695B0DD2}",
+      "name": "Energie beschikbaar maken",
+      "goal": "De eindgebruiker kan beschikken over een passende, betrouwbare en toekomstbestendige energievoorziening, met duidelijkheid over aansluitmogelijkheden en beschikbare capaciteit.",
+      "result": "Toegang tot energie en capaciteit"
+    },
+    {
+      "id": "{D8B776E8-3BF1-5E4C-8B56-C8D8CBF9F0D7}",
+      "name": "Energie transporteren, gebruiken en uitwisselen",
+      "goal": "De eindgebruiker kan energie afnemen, invoeden, gebruiken en uitwisselen onder transparante voorwaarden, met een correcte meting en verrekening.",
+      "result": "Energie gebruiken en uitwisselen"
+    },
+    {
+      "id": "{E2C0BB05-CD66-54C7-969B-F81ED13B26AC}",
+      "name": "Energiesysteem sturen en inpassen",
+      "goal": "De eindgebruiker kan energie betrouwbaar en flexibel blijven gebruiken, ook bij veranderende vraag, aanbod en netcapaciteit, met zo min mogelijk onnodige beperkingen.",
+      "result": "Betrouwbaar en flexibel gebruik"
+    },
+    {
+      "id": "{A5884458-B910-5172-8E00-FE6CD81B5BEE}",
+      "name": "Informatie beschikbaar krijgen en delen",
+      "goal": "De eindgebruiker heeft toegang tot juiste, actuele en begrijpelijke energiegegevens en kan zelf bepalen of, met wie en voor welk doel zijn gegevens worden gedeeld, op basis van expliciete en herroepbare toestemming waar dat van toepassing is. De gegevensuitwisseling verloopt veilig en controleerbaar.",
+      "result": "Inzicht, regie en veilige gegevensdeling"
+    }
+  ]
+}

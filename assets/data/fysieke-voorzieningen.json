@@ -1,0 +1,453 @@
+{
+  "package": "Fysieke voorzieningen",
+  "diagrams": [
+    {
+      "id": 135,
+      "name": "Fysieke voorzieningen",
+      "notes": ""
+    }
+  ],
+  "objects": [
+    {
+      "id": 6820,
+      "name": "Aardgasgenerator",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nGenerator die aardgas omzet in elektriciteit of warmte en kan bijdragen aan regelbaar productievermogen.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Energieproductie en conversie.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door productie- en conversiebesturing, energiemanagement, SCADA, prognosevoorzieningen en assetmonitoring, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6848,
+      "name": "Batterij",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nElektrische opslagasset voor het tijdelijk opslaan en leveren van energie.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Energieopslag en compressie.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door energiebeheersystemen, batterijbeheersystemen, optimalisatievoorzieningen en flexibiliteits- of congestiemanagementvoorzieningen, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6925,
+      "name": "Bio-energie met koolstofafvang en -opslag",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nGroep van fysieke voorzieningen voor bio-energie in combinatie met CO2-reductie, afvang, compressie, transport of opslag.\n\nPositionering:\n\nGepositioneerd als bovenliggende groep binnen de fysieke voorzieningenlaag van NEDRA.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\ndeze groep wordt doorgaans gemonitord, gecoördineerd of aangestuurd door procesbesturing, emissie- en CO2-monitoring, assetbewaking, veiligheidsbesturing en energiemanagement."
+    },
+    {
+      "id": 6755,
+      "name": "Biomassasysteem met koolstofafvang en -opslag (BECCS)",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nSamengestelde fysieke voorziening voor energieproductie uit biomassa waarbij CO2 wordt afgevangen, gecomprimeerd, getransporteerd of opgeslagen.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Bio-energie met koolstofafvang en -opslag.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door procesbesturing, emissie- en CO2-monitoring, assetbewaking, veiligheidsbesturing en energiemanagement, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6843,
+      "name": "Brandstofcel",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nConversie-installatie die chemische energie, vaak uit waterstof, omzet in elektriciteit en warmte.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Energieproductie en conversie.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door productie- en conversiebesturing, energiemanagement, SCADA, prognosevoorzieningen en assetmonitoring, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6832,
+      "name": "Brandstofgestuurde HVAC",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nHVAC-systeem dat direct of indirect wordt gevoed door een brandstofgedreven energiebron.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Gebouw- en hulpsystemen.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door gebouwbeheersystemen, energiemanagementsystemen, lokale regelvoorzieningen en comfort- of procesbesturing, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6818,
+      "name": "CO2-compressiestation",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nInstallatie voor het comprimeren van CO2 ten behoeve van transport, opslag of verdere verwerking.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Energieopslag en compressie.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door energiebeheersystemen, batterijbeheersystemen, optimalisatievoorzieningen en flexibiliteits- of congestiemanagementvoorzieningen, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6756,
+      "name": "CO2-monitoringssensor",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nSensor voor het meten of bewaken van CO2-concentraties, emissies of procescondities rond afvang, opslag of veiligheid.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Meet- en regelassets.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door meet- en monitoringsvoorzieningen, lokale regelvoorzieningen, SCADA, IoT-gateways en assetbewakingsvoorzieningen, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6822,
+      "name": "CO2-opslaghub",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nKnooppunt of opslagvoorziening voor het verzamelen, bufferen of opslaan van afgevangen CO2.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Energieopslag en compressie.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door energiebeheersystemen, batterijbeheersystemen, optimalisatievoorzieningen en flexibiliteits- of congestiemanagementvoorzieningen, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6716,
+      "name": "CO2-reductie- en afvangtechnologie",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nTechnologie voor het reduceren of afvangen van CO2-emissies bij energieproductie, conversie of industriële processen.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Bio-energie met koolstofafvang en -opslag.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door procesbesturing, emissie- en CO2-monitoring, assetbewaking, veiligheidsbesturing en energiemanagement, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6754,
+      "name": "Decentrale opslagunit",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nLokale opslagvoorziening bij een gebruiker, installatie of gebied voor flexibiliteit, buffering en ondersteuning van lokale energiebalans.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Energieopslag en compressie.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door energiebeheersystemen, batterijbeheersystemen, optimalisatievoorzieningen en flexibiliteits- of congestiemanagementvoorzieningen, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6893,
+      "name": "Dynamisch netcomponent",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nNetcomponent waarvan eigenschappen, configuratie of inzet dynamisch kunnen worden aangepast aan systeemcondities.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Transmissie en distributie.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door netbesturingssystemen, SCADA, stationsautomatisering, congestiemanagement en assetmonitoring, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6849,
+      "name": "Elektrolyser",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nConversie-installatie die elektriciteit gebruikt om waterstof te produceren uit water.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Energieproductie en conversie.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door productie- en conversiebesturing, energiemanagement, SCADA, prognosevoorzieningen en assetmonitoring, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6918,
+      "name": "Energieopslag en compressie",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nGroep van fysieke voorzieningen voor het opslaan, bufferen of comprimeren van energie of energiedragers.\n\nPositionering:\n\nGepositioneerd als bovenliggende groep binnen de fysieke voorzieningenlaag van NEDRA.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\ndeze groep wordt doorgaans gemonitord, gecoördineerd of aangestuurd door energiebeheersystemen, batterijbeheersystemen, optimalisatievoorzieningen en flexibiliteits- of congestiemanagementvoorzieningen."
+    },
+    {
+      "id": 6791,
+      "name": "Energieopslaghub",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nGeclusterde opslagvoorziening waar meerdere opslagassets of energiedragers worden gecombineerd en gecoördineerd.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Energieopslag en compressie.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door energiebeheersystemen, batterijbeheersystemen, optimalisatievoorzieningen en flexibiliteits- of congestiemanagementvoorzieningen, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6717,
+      "name": "Energieopslagsysteem",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nSysteem voor het opslaan van energie om productie, verbruik, flexibiliteit en netbalancering in de tijd te kunnen afstemmen.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Energieopslag en compressie.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door energiebeheersystemen, batterijbeheersystemen, optimalisatievoorzieningen en flexibiliteits- of congestiemanagementvoorzieningen, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6920,
+      "name": "Energieproductie en conversie",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nGroep van fysieke voorzieningen voor het produceren of omzetten van energie en energiedragers.\n\nPositionering:\n\nGepositioneerd als bovenliggende groep binnen de fysieke voorzieningenlaag van NEDRA.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\ndeze groep wordt doorgaans gemonitord, gecoördineerd of aangestuurd door productie- en conversiebesturing, energiemanagement, SCADA, prognosevoorzieningen en assetmonitoring."
+    },
+    {
+      "id": 6887,
+      "name": "Energiezuinig apparaat",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nApparaat dat energie efficiënt gebruikt en eventueel kan bijdragen aan vraagsturing of flexibel verbruik.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Gebouw- en hulpsystemen.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door gebouwbeheersystemen, energiemanagementsystemen, lokale regelvoorzieningen en comfort- of procesbesturing, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6792,
+      "name": "Flowbatterij",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nBatterijsysteem waarbij energie wordt opgeslagen in vloeibare elektrolyten en geschikt is voor schaalbare stationaire opslag.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Energieopslag en compressie.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door energiebeheersystemen, batterijbeheersystemen, optimalisatievoorzieningen en flexibiliteits- of congestiemanagementvoorzieningen, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6824,
+      "name": "Fysiek veiligheidssysteem",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nFysiek systeem voor beveiliging, noodstop, bescherming of risicoreductie van assets en installaties.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Meet- en regelassets.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door meet- en monitoringsvoorzieningen, lokale regelvoorzieningen, SCADA, IoT-gateways en assetbewakingsvoorzieningen, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6819,
+      "name": "Gascompressor",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nInstallatie voor het verhogen of regelen van gasdruk in transport-, distributie- of opslagprocessen.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Energieopslag en compressie.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door energiebeheersystemen, batterijbeheersystemen, optimalisatievoorzieningen en flexibiliteits- of congestiemanagementvoorzieningen, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6831,
+      "name": "Gasmeter",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nMeetinrichting voor het registreren van gasverbruik, gaslevering of gasstromen.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Meet- en regelassets.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door meet- en monitoringsvoorzieningen, lokale regelvoorzieningen, SCADA, IoT-gateways en assetbewakingsvoorzieningen, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6922,
+      "name": "Gebouw- en hulpsystemen",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nGroep van gebouwgebonden en ondersteunende fysieke installaties die energie gebruiken, leveren, regelen of uitwisselen.\n\nPositionering:\n\nGepositioneerd als bovenliggende groep binnen de fysieke voorzieningenlaag van NEDRA.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\ndeze groep wordt doorgaans gemonitord, gecoördineerd of aangestuurd door gebouwbeheersystemen, energiemanagementsystemen, lokale regelvoorzieningen en comfort- of procesbesturing."
+    },
+    {
+      "id": 6889,
+      "name": "Gecontaineriseerd batterijsysteem",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nModulair batterijsysteem in containeropstelling voor tijdelijke, schaalbare of verplaatsbare opslag.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Modulaire en mobiele assets.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door mobiele assetmonitoring, energiemanagement, dispatchvoorzieningen en integratievoorzieningen voor tijdelijke of verplaatsbare assets, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6830,
+      "name": "Geothermische warmtegenerator",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nInstallatie die aardwarmte benut voor warmtevoorziening of energieproductie.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Energieproductie en conversie.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door productie- en conversiebesturing, energiemanagement, SCADA, prognosevoorzieningen en assetmonitoring, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6892,
+      "name": "Hogetemperatuurwarmtewisselaar",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nWarmtewisselaar voor overdracht van warmte bij hoge temperaturen in industriële of energiesystemen.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Gebouw- en hulpsystemen.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door gebouwbeheersystemen, energiemanagementsystemen, lokale regelvoorzieningen en comfort- of procesbesturing, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6833,
+      "name": "Hoogspanningsstation",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nStation voor schakelen, transformeren, beveiligen of verdelen van elektriciteit op hoogspanningsniveau.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Transmissie en distributie.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door netbesturingssystemen, SCADA, stationsautomatisering, congestiemanagement en assetmonitoring, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6828,
+      "name": "HVAC",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nSysteem voor verwarming, ventilatie en airconditioning in gebouwen of installaties.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Gebouw- en hulpsystemen.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door gebouwbeheersystemen, energiemanagementsystemen, lokale regelvoorzieningen en comfort- of procesbesturing, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6895,
+      "name": "Hybride transformator",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nTransformator of transformatoropstelling waarin klassieke netfunctie wordt gecombineerd met regel-, conversie- of vermogenselektronica.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Transmissie en distributie.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door netbesturingssystemen, SCADA, stationsautomatisering, congestiemanagement en assetmonitoring, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6896,
+      "name": "Hybride warmtepomp",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nWarmtepompsysteem dat elektrische warmtepomptechniek combineert met een aanvullende warmtebron.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Gebouw- en hulpsystemen.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door gebouwbeheersystemen, energiemanagementsystemen, lokale regelvoorzieningen en comfort- of procesbesturing, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6884,
+      "name": "IoT-actuator",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nActuator die fysieke handelingen uitvoert op basis van digitale stuursignalen.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Meet- en regelassets.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door meet- en monitoringsvoorzieningen, lokale regelvoorzieningen, SCADA, IoT-gateways en assetbewakingsvoorzieningen, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6880,
+      "name": "IoT-sensor",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nSensorasset die meetwaarden, status of gebeurtenissen verzamelt en beschikbaar maakt voor monitoring of sturing.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Meet- en regelassets.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door meet- en monitoringsvoorzieningen, lokale regelvoorzieningen, SCADA, IoT-gateways en assetbewakingsvoorzieningen, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6823,
+      "name": "Kerncentralegenerator",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nGeneratorinstallatie die kernenergie omzet in elektriciteit en daarmee regelbare of basislastproductie levert.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Energieproductie en conversie.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door productie- en conversiebesturing, energiemanagement, SCADA, prognosevoorzieningen en assetmonitoring, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6821,
+      "name": "Kolengenerator",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nGenerator die steenkool omzet in elektriciteit of warmte en onderdeel kan zijn van conventionele productiecapaciteit.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Energieproductie en conversie.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door productie- en conversiebesturing, energiemanagement, SCADA, prognosevoorzieningen en assetmonitoring, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6891,
+      "name": "Koolstof-naar-brandstofeenheid",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nConversie-installatie die koolstofhoudende stromen omzet naar brandstoffen of energiedragers.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Energieproductie en conversie.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door productie- en conversiebesturing, energiemanagement, SCADA, prognosevoorzieningen en assetmonitoring, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6825,
+      "name": "Lekdetectiesysteem",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nSysteem voor het detecteren van lekkages in leidingen, installaties of opslagvoorzieningen.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Meet- en regelassets.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door meet- en monitoringsvoorzieningen, lokale regelvoorzieningen, SCADA, IoT-gateways en assetbewakingsvoorzieningen, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6919,
+      "name": "Meet- en regelassets",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nGroep van fysieke assets die meting, waarneming, lokale regeling, activering of beveiliging van het energiesysteem mogelijk maken.\n\nPositionering:\n\nGepositioneerd als bovenliggende groep binnen de fysieke voorzieningenlaag van NEDRA.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\ndeze groep wordt doorgaans gemonitord, gecoördineerd of aangestuurd door meet- en monitoringsvoorzieningen, lokale regelvoorzieningen, SCADA, IoT-gateways en assetbewakingsvoorzieningen."
+    },
+    {
+      "id": 6753,
+      "name": "Microgridcontroller",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nLokale regelvoorziening voor het coördineren van opwek, opslag, verbruik en netkoppeling binnen een microgrid.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Meet- en regelassets.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door meet- en monitoringsvoorzieningen, lokale regelvoorzieningen, SCADA, IoT-gateways en assetbewakingsvoorzieningen, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6834,
+      "name": "Middenspanningsstation",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nStation voor schakelen, transformeren, beveiligen of verdelen van elektriciteit op middenspanningsniveau.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Transmissie en distributie.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door netbesturingssystemen, SCADA, stationsautomatisering, congestiemanagement en assetmonitoring, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6888,
+      "name": "Mobiele waterstofopslageenheid",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nVerplaatsbare opslagvoorziening voor waterstof die tijdelijk of flexibel kan worden ingezet.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Modulaire en mobiele assets.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door mobiele assetmonitoring, energiemanagement, dispatchvoorzieningen en integratievoorzieningen voor tijdelijke of verplaatsbare assets, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6921,
+      "name": "Modulaire en mobiele assets",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nGroep van verplaatsbare of modulair inzetbare fysieke voorzieningen voor tijdelijke, schaalbare of gebiedsgerichte toepassingen.\n\nPositionering:\n\nGepositioneerd als bovenliggende groep binnen de fysieke voorzieningenlaag van NEDRA.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\ndeze groep wordt doorgaans gemonitord, gecoördineerd of aangestuurd door mobiele assetmonitoring, energiemanagement, dispatchvoorzieningen en integratievoorzieningen voor tijdelijke of verplaatsbare assets."
+    },
+    {
+      "id": 6890,
+      "name": "Modulaire windturbine",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nVerplaatsbare of modulair opgebouwde windturbine voor tijdelijke of schaalbare opwek.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Modulaire en mobiele assets.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door mobiele assetmonitoring, energiemanagement, dispatchvoorzieningen en integratievoorzieningen voor tijdelijke of verplaatsbare assets, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6752,
+      "name": "Netvormende omvormers",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nOmvormers die spanning en frequentie kunnen vormen of ondersteunen en daarmee bijdragen aan stabiliteit in netten met veel vermogenselektronica.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Meet- en regelassets.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door meet- en monitoringsvoorzieningen, lokale regelvoorzieningen, SCADA, IoT-gateways en assetbewakingsvoorzieningen, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6827,
+      "name": "Nooddieselgenerator",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nDieselgenerator voor noodstroomvoorziening wanneer reguliere voeding of netaansluiting niet beschikbaar is.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Energieproductie en conversie.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door productie- en conversiebesturing, energiemanagement, SCADA, prognosevoorzieningen en assetmonitoring, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6788,
+      "name": "Persluchtopslag (CAES)",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nOpslagvoorziening waarbij energie wordt opgeslagen als gecomprimeerde lucht en later weer kan worden omgezet naar bruikbare energie.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Energieopslag en compressie.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door energiebeheersystemen, batterijbeheersystemen, optimalisatievoorzieningen en flexibiliteits- of congestiemanagementvoorzieningen, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6886,
+      "name": "Pijpleiding",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nFysieke leiding voor transport van gassen, vloeistoffen, warmte of andere energiedragers.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Transmissie en distributie.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door netbesturingssystemen, SCADA, stationsautomatisering, congestiemanagement en assetmonitoring, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6882,
+      "name": "Slimme meter",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nMeetinrichting die verbruik, teruglevering of andere meetgegevens digitaal registreert en beschikbaar maakt.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Meet- en regelassets.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door meet- en monitoringsvoorzieningen, lokale regelvoorzieningen, SCADA, IoT-gateways en assetbewakingsvoorzieningen, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6883,
+      "name": "Slimme regeltechnologie",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nRegeltechnologie waarmee assets of installaties automatisch kunnen reageren op meetwaarden, planningen of stuursignalen.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Meet- en regelassets.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door meet- en monitoringsvoorzieningen, lokale regelvoorzieningen, SCADA, IoT-gateways en assetbewakingsvoorzieningen, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6841,
+      "name": "Slimme thermostaat",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nRegelasset waarmee temperatuur, comfort en energiegebruik op basis van instellingen of signalen kunnen worden gestuurd.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Meet- en regelassets.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door meet- en monitoringsvoorzieningen, lokale regelvoorzieningen, SCADA, IoT-gateways en assetbewakingsvoorzieningen, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6789,
+      "name": "Supercondensator",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nOpslagcomponent voor zeer snelle opname en afgifte van elektrische energie, bijvoorbeeld voor piekvermogen of stabilisatie.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Energieopslag en compressie.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door energiebeheersystemen, batterijbeheersystemen, optimalisatievoorzieningen en flexibiliteits- of congestiemanagementvoorzieningen, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6790,
+      "name": "Thermische batterij",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nOpslagvoorziening voor warmte of koude waarmee energie tijdelijk kan worden opgeslagen en later benut.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Energieopslag en compressie.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door energiebeheersystemen, batterijbeheersystemen, optimalisatievoorzieningen en flexibiliteits- of congestiemanagementvoorzieningen, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6924,
+      "name": "Transmissie en distributie",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nGroep van fysieke voorzieningen voor transport, distributie, transformatie, schakeling en verdeling van energie.\n\nPositionering:\n\nGepositioneerd als bovenliggende groep binnen de fysieke voorzieningenlaag van NEDRA.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\ndeze groep wordt doorgaans gemonitord, gecoördineerd of aangestuurd door netbesturingssystemen, SCADA, stationsautomatisering, congestiemanagement en assetmonitoring."
+    },
+    {
+      "id": 6817,
+      "name": "Transmissielijn",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nFysieke verbinding voor transport van grote hoeveelheden elektriciteit over langere afstanden.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Transmissie en distributie.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door netbesturingssystemen, SCADA, stationsautomatisering, congestiemanagement en assetmonitoring, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6829,
+      "name": "Warmtekrachtkoppeling-generator (WKK)",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nInstallatie die gelijktijdig elektriciteit en nuttige warmte produceert uit één energiebron.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Energieproductie en conversie.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door productie- en conversiebesturing, energiemanagement, SCADA, prognosevoorzieningen en assetmonitoring, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6885,
+      "name": "Warmtenetten",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nFysieke infrastructuur voor distributie van warmte of koude tussen bronnen, opslag en afnemers.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Transmissie en distributie.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door netbesturingssystemen, SCADA, stationsautomatisering, congestiemanagement en assetmonitoring, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6881,
+      "name": "Warmtepomp",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nInstallatie die warmte verplaatst of opwaardeert voor verwarming, koeling of proceswarmte.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Gebouw- en hulpsystemen.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door gebouwbeheersystemen, energiemanagementsystemen, lokale regelvoorzieningen en comfort- of procesbesturing, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6894,
+      "name": "Warmtewisselaar",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nInstallatiecomponent voor overdracht van warmte tussen twee media zonder directe vermenging.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Gebouw- en hulpsystemen.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door gebouwbeheersystemen, energiemanagementsystemen, lokale regelvoorzieningen en comfort- of procesbesturing, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6923,
+      "name": "Waterstof-, gas- en CO2-infrastructuur",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nGroep van fysieke infrastructuur voor waterstof, gas en CO2, inclusief opslag, transport, drukregeling en veiligheidsbewaking.\n\nPositionering:\n\nGepositioneerd als bovenliggende groep binnen de fysieke voorzieningenlaag van NEDRA.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\ndeze groep wordt doorgaans gemonitord, gecoördineerd of aangestuurd door infrastructuurmonitoring, druk- en flowbewaking, veiligheidsbesturing en assetbewakingsvoorzieningen."
+    },
+    {
+      "id": 6816,
+      "name": "Waterstofbijmengstation",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nInstallatie voor het gecontroleerd bijmengen van waterstof in gasinfrastructuur of een daarmee verbonden energiesysteem.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Transmissie en distributie.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door netbesturingssystemen, SCADA, stationsautomatisering, congestiemanagement en assetmonitoring, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6840,
+      "name": "Waterstofopslagsysteem",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nOpslagvoorziening voor waterstof als energiedrager voor flexibiliteit, buffering of levering.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Energieopslag en compressie.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door energiebeheersystemen, batterijbeheersystemen, optimalisatievoorzieningen en flexibiliteits- of congestiemanagementvoorzieningen, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6751,
+      "name": "Waterstoftankinfrastructuur",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nFysieke infrastructuur voor het tanken of distribueren van waterstof naar voertuigen, installaties of andere afnemers.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Waterstof-, gas- en CO2-infrastructuur.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door infrastructuurmonitoring, druk- en flowbewaking, veiligheidsbesturing en assetbewakingsvoorzieningen, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6847,
+      "name": "Windturbine",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nOpwekasset die windenergie omzet in elektrische energie.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Energieproductie en conversie.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door productie- en conversiebesturing, energiemanagement, SCADA, prognosevoorzieningen en assetmonitoring, afhankelijk van de toepassing en ketencontext."
+    },
+    {
+      "id": 6846,
+      "name": "Zonnepaneel",
+      "object_type": "Class",
+      "stereotype": "ArchiMate_Equipment",
+      "note": "Beschrijving:\n\nOpwekasset die zonlicht omzet in elektrische energie.\n\nPositionering:\n\nGepositioneerd als fysieke voorziening onder Energieproductie en conversie.\n\nRelatie met bovenliggende sturingsvoorzieningen:\n\nwordt doorgaans gemonitord, beveiligd, gecoördineerd of aangestuurd door productie- en conversiebesturing, energiemanagement, SCADA, prognosevoorzieningen en assetmonitoring, afhankelijk van de toepassing en ketencontext."
+    }
+  ]
+}

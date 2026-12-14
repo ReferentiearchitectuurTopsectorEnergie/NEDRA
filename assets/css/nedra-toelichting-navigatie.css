@@ -1,0 +1,17 @@
+/* NEDRA 2.0.0 — uniforme navigatie vanuit toelichtingspagina’s */
+.nedra-explain-nav{margin:16px 0 24px;padding:22px;border:1px solid #d6e5ec;background:#f8fbfc;border-left:4px solid #e78c32;box-shadow:0 3px 12px rgba(13,57,79,.04)}
+.nedra-explain-nav-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:14px}
+.nedra-explain-nav-heading h2{color:#174a64;font-size:1.26rem;margin:0 0 5px;line-height:1.25}
+.nedra-explain-nav-heading p{color:#516a7b;font-size:.90rem;line-height:1.55;margin:0;max-width:760px}
+.nedra-explain-nav-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:11px}
+.nedra-explain-nav-card{display:flex;align-items:flex-start;gap:12px;background:#fff;border:1px solid #d6e3eb;padding:15px 14px;min-width:0;text-decoration:none!important;color:#163f58!important;transition:border-color .15s,background .15s,transform .15s;min-height:108px}
+.nedra-explain-nav-card:hover,.nedra-explain-nav-card:focus-visible{background:#f0f8fc;border-color:#70a9c5;transform:translateY(-1px)}
+.nedra-explain-nav-mark{display:grid;place-items:center;flex:0 0 34px;width:34px;height:34px;border-radius:6px;color:#186482;background:#e8f4f9;font-size:1.13rem;line-height:1;font-weight:800}
+.nedra-explain-nav-card:nth-child(3n+2) .nedra-explain-nav-mark{color:#a66125;background:#fff0df}
+.nedra-explain-nav-copy{display:grid;gap:5px;min-width:0}
+.nedra-explain-nav-title{font-size:.95rem;font-weight:750;line-height:1.35;color:#174e68}
+.nedra-explain-nav-text{font-size:.81rem;line-height:1.5;color:#516c7c}
+.nedra-explain-nav-arrow{margin-left:auto;color:#5291aa;font-size:1.2rem;font-weight:700;line-height:1}
+.nedra-explain-nav-note{margin:12px 0 0;font-size:.78rem;color:#718391;line-height:1.5}
+@media(max-width:680px){.nedra-explain-nav{padding:15px}.nedra-explain-nav-grid{grid-template-columns:1fr}.nedra-explain-nav-card{min-height:0}}
+@media(prefers-reduced-motion:reduce){.nedra-explain-nav-card{transition:none}.nedra-explain-nav-card:hover{transform:none}}

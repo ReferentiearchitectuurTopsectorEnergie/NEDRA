@@ -1,0 +1,500 @@
+{
+  "metadata": {
+    "release": "NEDRA_2.0.0",
+    "source_file": "NEDRA_2.0.0_KETENCONTEXTRELATIES_NATIVE_EA_EXPORT.zip",
+    "source_xml_sha256": "57dbed1e5cfc502444d8454d10e3eb2fb5e44d1aed4cca9fa02537e21c82fde7",
+    "source_connector_count": 664,
+    "source_object_count": 1390,
+    "published_count": 919,
+    "new_context_relations": 26,
+    "method": "EA XML, GUID-gebonden; geen indirecte verbindingen als directe relatie gepresenteerd"
+  },
+  "chains": [
+    {
+      "guid": "{87DA5A60-5257-5D2D-BF52-201C695B0DD2}",
+      "name": "Energie beschikbaar maken",
+      "notes": "Referentieketen voor het beschikbaar maken van energiebronnen, infrastructuur en systeemcapaciteit, zodat energie betrouwbaar kan worden geleverd, ingevoed of benut.\n\nDe oorsprong:\nNEDRA-referentieketen, aangescherpt met Energiewet-haakjes rond beleid, bronkwalificatie, aansluiting, leveringszekerheid, systeembeheer en verantwoording.\n\nRelatie met capability-clusters:\nSysteembeheer, infrastructuur & aansluitingen; Bijzondere systemen & infrastructuren; Meten, alloceren & garanties; Toezicht, handhaving, beleid & governance; Gegevens, registers & gegevensuitwisseling.\n\nRelatie met bedrijfsobjecten:\nEnergiebron; transmissie-/distributiesysteem; aansluiting; aansluitgebied; investeringsplan; projectbesluit; garantie van oorsprong; register; systeembeheerinformatie.\n\nRelatie met rollen:\nMinister; ACM; systeembeheerder; beheerder gesloten systeem; producent; aangeslotene; registerbeheerder; gegevensuitwisselingsentiteit.",
+      "status": "Proposed",
+      "contextGuid": "{08914AA9-7BCF-489f-958D-E026584DF8E8}",
+      "stages": [
+        {
+          "guid": "{FCA41E77-70A5-57F3-A310-60C8462333C6}",
+          "name": "Aansluiten en toegang verzorgen",
+          "notes": "Fase waarin fysieke en administratieve toegang tot het energiesysteem wordt gerealiseerd, in werking gesteld en beheersbaar gemaakt.\n\nDe oorsprong:\nAfgeleid uit wettelijke taken rond aansluitgebieden, elektriciteits- en gasaansluitingen, inwerkingstelling en offshore aansluiting.\n\nRelatie met capability-clusters:\nSysteembeheer, infrastructuur & aansluitingen; Gegevens, registers & gegevensuitwisseling; Tarieven, voorwaarden & regulering.\n\nRelatie met bedrijfsobjecten:\nAansluiting; aansluitgebied; overdrachtspunt; allocatiepunt; aansluitovereenkomst; registergegeven; technische voorwaarden.\n\nRelatie met rollen:\nAangeslotene; systeembeheerder; beheerder gesloten systeem; meetverantwoordelijke partij; gegevensuitwisselingsentiteit.\n\nContextuele positionering binnen NEDRA 2.0.0 (via de bovenliggende referentieketen):\nInformatiecontext: Informatie over energiepotentieel en realisatie ({BE952A05-8D85-596B-8E6D-0F46978DC1E4}).\nRolcontext: Rollen voor energiepotentieel, infrastructuur en realisatie ({C4827C8A-9724-516B-8BCA-3441DC78EBE4}).\nDeze contextverwijzingen maken de referenties van de keten navolgbaar, maar wijzen niet automatisch alle onderliggende objecten of rollen aan dit stadium toe. De hiervoor genoemde rol- en bedrijfsobjecttermen zijn inhoudelijke aanwijzingen; directe modelrelaties worden pas na afzonderlijke semantische beoordeling aangebracht.",
+          "alias": "Provide connection and access",
+          "status": "Proposed"
+        },
+        {
+          "guid": "{86B4BC99-4472-5CD5-990E-A32ECC1130F6}",
+          "name": "Administreren en verantwoorden",
+          "notes": "Fase waarin beschikbaarheid, bronnen, infrastructuur en wettelijke verplichtingen administratief worden vastgelegd, verantwoord en openbaar gemaakt.\n\nDe oorsprong:\nAfgeleid uit wettelijke taken rond registers, garanties van oorsprong, systeembeheerinformatie, rapportage en openbaarmaking.\n\nRelatie met capability-clusters:\nGegevens, registers & gegevensuitwisseling; Meten, alloceren & garanties; Toezicht, handhaving, beleid & governance.\n\nRelatie met bedrijfsobjecten:\nRegister; garantie van oorsprong; systeembeheerinformatie; rapportage; openbaarmakingsinformatie; verantwoordingsgegeven.\n\nRelatie met rollen:\nRegisterbeheerder; systeembeheerder; gegevensuitwisselingsentiteit; ACM; Minister; marktdeelnemer.\n\nContextuele positionering binnen NEDRA 2.0.0 (via de bovenliggende referentieketen):\nInformatiecontext: Informatie over energiepotentieel en realisatie ({BE952A05-8D85-596B-8E6D-0F46978DC1E4}).\nRolcontext: Rollen voor energiepotentieel, infrastructuur en realisatie ({C4827C8A-9724-516B-8BCA-3441DC78EBE4}).\nDeze contextverwijzingen maken de referenties van de keten navolgbaar, maar wijzen niet automatisch alle onderliggende objecten of rollen aan dit stadium toe. De hiervoor genoemde rol- en bedrijfsobjecttermen zijn inhoudelijke aanwijzingen; directe modelrelaties worden pas na afzonderlijke semantische beoordeling aangebracht.",
+          "alias": "Administer and account",
+          "status": "Proposed"
+        },
+        {
+          "guid": "{7F88D415-8F69-53D0-991B-52BF29641C85}",
+          "name": "Behoefte en beleid bepalen",
+          "notes": "Fase waarin maatschappelijke, beleidsmatige en systeembehoeften worden bepaald en vertaald naar planvorming, besluitvorming en investeringsrichting.\n\nDe oorsprong:\nAfgeleid uit NEDRA-ketenfasering en Energiewet-instrumenten zoals Nationaal Plan Energiesysteem, projectbesluitvorming, investeringsplannen en leveringszekerheidsanalyse.\n\nRelatie met capability-clusters:\nToezicht, handhaving, beleid & governance; Systeembeheer, infrastructuur & aansluitingen; Tarieven, voorwaarden & regulering.\n\nRelatie met bedrijfsobjecten:\nNationaal Plan Energiesysteem; projectbesluit; investeringsplan; capaciteitsbehoefte; kwaliteitsnorm; beleidsdoel.\n\nRelatie met rollen:\nMinister; decentrale overheden; ACM; systeembeheerder; Raad voor Energie.\n\nContextuele positionering binnen NEDRA 2.0.0 (via de bovenliggende referentieketen):\nInformatiecontext: Informatie over energiepotentieel en realisatie ({BE952A05-8D85-596B-8E6D-0F46978DC1E4}).\nRolcontext: Rollen voor energiepotentieel, infrastructuur en realisatie ({C4827C8A-9724-516B-8BCA-3441DC78EBE4}).\nDeze contextverwijzingen maken de referenties van de keten navolgbaar, maar wijzen niet automatisch alle onderliggende objecten of rollen aan dit stadium toe. De hiervoor genoemde rol- en bedrijfsobjecttermen zijn inhoudelijke aanwijzingen; directe modelrelaties worden pas na afzonderlijke semantische beoordeling aangebracht.",
+          "alias": "Determine need and policy",
+          "status": "Proposed"
+        },
+        {
+          "guid": "{501F5393-B85A-5AEC-B114-108949F88F87}",
+          "name": "Beschikbaarheid borgen",
+          "notes": "Fase waarin beschikbaarheid, leveringszekerheid en weerbaarheid van energie en infrastructuur worden geborgd.\n\nDe oorsprong:\nAfgeleid uit wettelijke taken rond strategische reserve, pieklevering gas, risicoparaatheid, calamiteitenplanning en beschermingsmaatregelen.\n\nRelatie met capability-clusters:\nToezicht, handhaving, beleid & governance; Systeembeheer, infrastructuur & aansluitingen; Bijzondere systemen & infrastructuren.\n\nRelatie met bedrijfsobjecten:\nStrategische reserve; calamiteitenplan; risicoparaatheidsplan; leveringszekerheidsanalyse; beschermingsmaatregel; storingsreserve.\n\nRelatie met rollen:\nMinister; ACM; systeembeheerder; leverancier; beheerder bijzondere infrastructuur; marktdeelnemer.\n\nContextuele positionering binnen NEDRA 2.0.0 (via de bovenliggende referentieketen):\nInformatiecontext: Informatie over energiepotentieel en realisatie ({BE952A05-8D85-596B-8E6D-0F46978DC1E4}).\nRolcontext: Rollen voor energiepotentieel, infrastructuur en realisatie ({C4827C8A-9724-516B-8BCA-3441DC78EBE4}).\nDeze contextverwijzingen maken de referenties van de keten navolgbaar, maar wijzen niet automatisch alle onderliggende objecten of rollen aan dit stadium toe. De hiervoor genoemde rol- en bedrijfsobjecttermen zijn inhoudelijke aanwijzingen; directe modelrelaties worden pas na afzonderlijke semantische beoordeling aangebracht.",
+          "alias": "Safeguard availability",
+          "status": "Proposed"
+        },
+        {
+          "guid": "{15CF51B4-4F0D-5F25-BDEE-A9245B4F1FB8}",
+          "name": "Bron en infrastructuur kwalificeren",
+          "notes": "Fase waarin bronnen, installaties, systemen en bijzondere infrastructuren worden gekwalificeerd voor gebruik binnen het energiesysteem.\n\nDe oorsprong:\nAfgeleid uit wettelijke taken rond hernieuwbare bron/WKK-vaststelling, garanties van oorsprong, opslag, LNG, gasopslag, interconnectoren en offshore systemen.\n\nRelatie met capability-clusters:\nBijzondere systemen & infrastructuren; Meten, alloceren & garanties; Systeembeheer, infrastructuur & aansluitingen.\n\nRelatie met bedrijfsobjecten:\nEnergiebron; WKK-installatie; garantie van oorsprong; opslaginstallatie; LNG-systeem; gasopslagsysteem; interconnector; offshore transmissiesysteem.\n\nRelatie met rollen:\nProducent; systeembeheerder; beheerder bijzondere infrastructuur; registerbeheerder; ACM; Minister.\n\nContextuele positionering binnen NEDRA 2.0.0 (via de bovenliggende referentieketen):\nInformatiecontext: Informatie over energiepotentieel en realisatie ({BE952A05-8D85-596B-8E6D-0F46978DC1E4}).\nRolcontext: Rollen voor energiepotentieel, infrastructuur en realisatie ({C4827C8A-9724-516B-8BCA-3441DC78EBE4}).\nDeze contextverwijzingen maken de referenties van de keten navolgbaar, maar wijzen niet automatisch alle onderliggende objecten of rollen aan dit stadium toe. De hiervoor genoemde rol- en bedrijfsobjecttermen zijn inhoudelijke aanwijzingen; directe modelrelaties worden pas na afzonderlijke semantische beoordeling aangebracht.",
+          "alias": "Qualify source and infrastructure",
+          "status": "Proposed"
+        }
+      ],
+      "contextRoots": [
+        {
+          "name": "primaire informatiecontext",
+          "target": "{BE952A05-8D85-596B-8E6D-0F46978DC1E4}",
+          "targetName": "Informatie over energiepotentieel en realisatie"
+        },
+        {
+          "name": "primaire capabilitycontext",
+          "target": "{9AC3D4C9-8B9B-54C3-BAFB-C7FD8F51A3D0}",
+          "targetName": "Capabilities voor energiepotentieel, infrastructuur en realisatie"
+        },
+        {
+          "name": "primaire rolcontext",
+          "target": "{C4827C8A-9724-516B-8BCA-3441DC78EBE4}",
+          "targetName": "Rollen voor energiepotentieel, infrastructuur en realisatie"
+        }
+      ],
+      "newLinks": [
+        {
+          "guid": "{28A5893C-5035-566E-9A86-686AAF6C82D1}",
+          "name": "Marktdeelnemer",
+          "family": "informatierollen",
+          "connector_guid": "{4CCD3BF5-CE85-518F-8A6D-7FEF6BADA390}",
+          "relation": "betrekt rol",
+          "relationType": "ArchiMate_Association",
+          "notes": "NEDRA 2.0.0 | generieke contextrelevantie. Marktdeelnemer wordt in 2 verschillende stadia van de keten energie beschikbaar maken genoemd. De associatie is indicatief en legt geen verplicht betrokken partij, gegevensoverdracht of implementatie vast. Bron: bestaande stadiumtoelichtingen; beoordeling in semantisch reviewregister."
+        },
+        {
+          "guid": "{F47DE238-1F14-4495-9B88-70B42B547844}",
+          "name": "Registerbeheerder",
+          "family": "informatierollen",
+          "connector_guid": "{88781AC9-9D74-535B-B187-D863539959BE}",
+          "relation": "betrekt rol",
+          "relationType": "ArchiMate_Association",
+          "notes": "NEDRA 2.0.0 | generieke contextrelevantie. Registerbeheerder wordt in 2 verschillende stadia van de keten energie beschikbaar maken genoemd. De associatie is indicatief en legt geen verplicht betrokken partij, gegevensoverdracht of implementatie vast. Bron: bestaande stadiumtoelichtingen; beoordeling in semantisch reviewregister."
+        },
+        {
+          "guid": "{C004219E-04CC-561D-B841-03B80AEFA559}",
+          "name": "Garantie van oorsprong",
+          "family": "objectinformatie",
+          "connector_guid": "{BF0EB2F2-F53E-53F1-ACA2-863A23C61B32}",
+          "relation": "betrekt objectinformatie",
+          "relationType": "ArchiMate_Association",
+          "notes": "NEDRA 2.0.0 | generieke contextrelevantie. Garantie van oorsprong wordt in 2 verschillende stadia van de keten energie beschikbaar maken genoemd. De associatie is indicatief en legt geen verplicht betrokken partij, gegevensoverdracht of implementatie vast. Bron: bestaande stadiumtoelichtingen; beoordeling in semantisch reviewregister."
+        }
+      ]
+    },
+    {
+      "guid": "{D8B776E8-3BF1-5E4C-8B56-C8D8CBF9F0D7}",
+      "name": "Energie transporteren, gebruiken en uitwisselen",
+      "notes": "Referentieketen voor markttoegang, contractering, transport, levering, gebruik, uitwisseling, meting en verrekening van energie.\n\nDe oorsprong:\nNEDRA-referentieketen, aangescherpt met Energiewet-haakjes rond levering, actieve afnemers, energie delen, transport, meting, allocatie en consumentenbescherming.\n\nRelatie met capability-clusters:\nMarkt, levering & actieve afnemers; Systeembeheer, infrastructuur & aansluitingen; Meten, alloceren & garanties; Tarieven, voorwaarden & regulering; Gegevens, registers & gegevensuitwisseling.\n\nRelatie met bedrijfsobjecten:\nLeveringsovereenkomst; aansluiting; allocatiepunt; overdrachtspunt; meetinrichting; meetgegevens; dynamisch prijscontract; aggregatieovereenkomst; peer-to-peer-overeenkomst; tarief.\n\nRelatie met rollen:\nAangeslotene; actieve afnemer; leverancier; aggregator; energiegemeenschap; systeembeheerder; meetverantwoordelijke partij; ACM; gegevensuitwisselingsentiteit.",
+      "status": "Proposed",
+      "contextGuid": "{D70910D2-1985-47e1-B890-B6E1D97D7B8D}",
+      "stages": [
+        {
+          "guid": "{F991237A-A3E2-574D-A647-092D1EBEC67D}",
+          "name": "Markttoegang en rollen organiseren",
+          "notes": "Fase waarin partijen, rollen, vergunningen en markttoegang worden vastgesteld zodat deelname aan levering, uitwisseling of gebruik mogelijk wordt.\n\nDe oorsprong:\nAfgeleid uit wettelijke rollen en instrumenten zoals leverancier, leveringsvergunning, energiegemeenschap, aggregator en meetverantwoordelijke partij.\n\nRelatie met capability-clusters:\nMarkt, levering & actieve afnemers; Gegevens, registers & gegevensuitwisseling; Tarieven, voorwaarden & regulering.\n\nRelatie met bedrijfsobjecten:\nMarktdeelnemer; leveringsvergunning; energiegemeenschap; aggregatierol; meetverantwoordelijkheid; registratie.\n\nRelatie met rollen:\nLeverancier; actieve afnemer; aggregator; energiegemeenschap; meetverantwoordelijke partij; ACM; registerbeheerder.\n\nContextuele positionering binnen NEDRA 2.0.0 (via de bovenliggende referentieketen):\nInformatiecontext: Informatie over aansluiting, gebruik en uitwisseling ({52CFE67F-711C-58BC-8EE4-BA4798B8A8BD}).\nRolcontext: Rollen voor aansluiting, gebruik, levering en uitwisseling ({EDBC1DFD-3A77-560B-92C5-36B5EB1BCD63}).\nDeze contextverwijzingen maken de referenties van de keten navolgbaar, maar wijzen niet automatisch alle onderliggende objecten of rollen aan dit stadium toe. De hiervoor genoemde rol- en bedrijfsobjecttermen zijn inhoudelijke aanwijzingen; directe modelrelaties worden pas na afzonderlijke semantische beoordeling aangebracht.",
+          "alias": "Organize market access and roles",
+          "status": "Proposed"
+        },
+        {
+          "guid": "{0DA7707C-B026-54F5-9B6D-0E15701CC331}",
+          "name": "Contracteren en afspraken vastleggen",
+          "notes": "Fase waarin levering, uitwisseling, energie delen, aggregatie en voorwaarden contractueel en procedureel worden vastgelegd.\n\nDe oorsprong:\nAfgeleid uit wettelijke bepalingen rond leveringsovereenkomst, peer-to-peer-handel, energie delen, dynamische contracten, algemene voorwaarden en methoden en voorwaarden.\n\nRelatie met capability-clusters:\nMarkt, levering & actieve afnemers; Tarieven, voorwaarden & regulering; Gegevens, registers & gegevensuitwisseling.\n\nRelatie met bedrijfsobjecten:\nLeveringsovereenkomst; aggregatieovereenkomst; peer-to-peer-overeenkomst; dynamisch prijscontract; algemene voorwaarden; gegevensuitwisselingsprocedure.\n\nRelatie met rollen:\nLeverancier; aangeslotene; actieve afnemer; aggregator; energiegemeenschap; systeembeheerder; ACM.\n\nContextuele positionering binnen NEDRA 2.0.0 (via de bovenliggende referentieketen):\nInformatiecontext: Informatie over aansluiting, gebruik en uitwisseling ({52CFE67F-711C-58BC-8EE4-BA4798B8A8BD}).\nRolcontext: Rollen voor aansluiting, gebruik, levering en uitwisseling ({EDBC1DFD-3A77-560B-92C5-36B5EB1BCD63}).\nDeze contextverwijzingen maken de referenties van de keten navolgbaar, maar wijzen niet automatisch alle onderliggende objecten of rollen aan dit stadium toe. De hiervoor genoemde rol- en bedrijfsobjecttermen zijn inhoudelijke aanwijzingen; directe modelrelaties worden pas na afzonderlijke semantische beoordeling aangebracht.",
+          "alias": "Contract and establish agreements",
+          "status": "Proposed"
+        },
+        {
+          "guid": "{6209ED7E-0808-515A-93D5-1012DE5713E3}",
+          "name": "Transporteren en leveren",
+          "notes": "Fase waarin energie fysiek en administratief wordt getransporteerd, geleverd, ingevoed, afgenomen of uitgewisseld.\n\nDe oorsprong:\nAfgeleid uit wettelijke taken rond transport elektriciteit/gas, overdrachtspunten, allocatiepunten, interconnectoren, LNG en gasopslag.\n\nRelatie met capability-clusters:\nSysteembeheer, infrastructuur & aansluitingen; Bijzondere systemen & infrastructuren; Markt, levering & actieve afnemers.\n\nRelatie met bedrijfsobjecten:\nTransmissie-/distributiesysteem; overdrachtspunt; allocatiepunt; interconnector; LNG-systeem; gasopslag; transportdienst; levering.\n\nRelatie met rollen:\nSysteembeheerder; leverancier; aangeslotene; actieve afnemer; beheerder interconnector; beheerder LNG/gasopslag.\n\nContextuele positionering binnen NEDRA 2.0.0 (via de bovenliggende referentieketen):\nInformatiecontext: Informatie over aansluiting, gebruik en uitwisseling ({52CFE67F-711C-58BC-8EE4-BA4798B8A8BD}).\nRolcontext: Rollen voor aansluiting, gebruik, levering en uitwisseling ({EDBC1DFD-3A77-560B-92C5-36B5EB1BCD63}).\nDeze contextverwijzingen maken de referenties van de keten navolgbaar, maar wijzen niet automatisch alle onderliggende objecten of rollen aan dit stadium toe. De hiervoor genoemde rol- en bedrijfsobjecttermen zijn inhoudelijke aanwijzingen; directe modelrelaties worden pas na afzonderlijke semantische beoordeling aangebracht.",
+          "alias": "Transport and deliver",
+          "status": "Proposed"
+        },
+        {
+          "guid": "{59512874-2F83-51ED-AE58-CD3ED88CFE09}",
+          "name": "Meten en verrekenen",
+          "notes": "Fase waarin energiegebruik, invoeding en uitwisseling worden gemeten, gevalideerd, toegerekend en financieel of administratief verrekend.\n\nDe oorsprong:\nAfgeleid uit wettelijke taken rond meetinrichting, meetgegevens, allocatie, eindafrekening, tarieven en publicatie van tarieven.\n\nRelatie met capability-clusters:\nMeten, alloceren & garanties; Tarieven, voorwaarden & regulering; Gegevens, registers & gegevensuitwisseling.\n\nRelatie met bedrijfsobjecten:\nMeetinrichting; meetgegeven; allocatiepunt; tarief; factuur; eindafrekening; verrekeningsgegeven.\n\nRelatie met rollen:\nMeetverantwoordelijke partij; systeembeheerder; leverancier; aangeslotene; gegevensuitwisselingsentiteit; ACM.\n\nContextuele positionering binnen NEDRA 2.0.0 (via de bovenliggende referentieketen):\nInformatiecontext: Informatie over aansluiting, gebruik en uitwisseling ({52CFE67F-711C-58BC-8EE4-BA4798B8A8BD}).\nRolcontext: Rollen voor aansluiting, gebruik, levering en uitwisseling ({EDBC1DFD-3A77-560B-92C5-36B5EB1BCD63}).\nDeze contextverwijzingen maken de referenties van de keten navolgbaar, maar wijzen niet automatisch alle onderliggende objecten of rollen aan dit stadium toe. De hiervoor genoemde rol- en bedrijfsobjecttermen zijn inhoudelijke aanwijzingen; directe modelrelaties worden pas na afzonderlijke semantische beoordeling aangebracht.",
+          "alias": "Measure and settle",
+          "status": "Proposed"
+        },
+        {
+          "guid": "{86ECBED2-D082-57B4-97A0-3DCCE8FDC7BC}",
+          "name": "Wijzigen en beëindigen",
+          "notes": "Fase waarin marktrelaties, levering, contracten of toegang worden gewijzigd, beëindigd, overgezet of afgehandeld.\n\nDe oorsprong:\nAfgeleid uit wettelijke taken rond overstappen, eindafrekening, klachten, leveringszekerheid markt en geschillenbeslechting.\n\nRelatie met capability-clusters:\nMarkt, levering & actieve afnemers; Toezicht, handhaving, beleid & governance; Gegevens, registers & gegevensuitwisseling.\n\nRelatie met bedrijfsobjecten:\nLeveringsrelatie; overstapverzoek; eindafrekening; klacht; geschil; leveringszekerheidsmaatregel.\n\nRelatie met rollen:\nAangeslotene; actieve afnemer; leverancier; aggregator; ACM; geschilleninstantie; gegevensuitwisselingsentiteit.\n\nContextuele positionering binnen NEDRA 2.0.0 (via de bovenliggende referentieketen):\nInformatiecontext: Informatie over aansluiting, gebruik en uitwisseling ({52CFE67F-711C-58BC-8EE4-BA4798B8A8BD}).\nRolcontext: Rollen voor aansluiting, gebruik, levering en uitwisseling ({EDBC1DFD-3A77-560B-92C5-36B5EB1BCD63}).\nDeze contextverwijzingen maken de referenties van de keten navolgbaar, maar wijzen niet automatisch alle onderliggende objecten of rollen aan dit stadium toe. De hiervoor genoemde rol- en bedrijfsobjecttermen zijn inhoudelijke aanwijzingen; directe modelrelaties worden pas na afzonderlijke semantische beoordeling aangebracht.",
+          "alias": "Change and terminate",
+          "status": "Proposed"
+        }
+      ],
+      "contextRoots": [
+        {
+          "name": "primaire informatiecontext",
+          "target": "{52CFE67F-711C-58BC-8EE4-BA4798B8A8BD}",
+          "targetName": "Informatie over aansluiting, gebruik en uitwisseling"
+        },
+        {
+          "name": "primaire rolcontext",
+          "target": "{EDBC1DFD-3A77-560B-92C5-36B5EB1BCD63}",
+          "targetName": "Rollen voor aansluiting, gebruik, levering en uitwisseling"
+        },
+        {
+          "name": "primaire capabilitycontext",
+          "target": "{F1FE814F-52E7-52DC-90AD-3B909B53E018}",
+          "targetName": "Capabilities voor aansluiting, gebruik, levering en uitwisseling"
+        }
+      ],
+      "newLinks": [
+        {
+          "guid": "{35CC9B04-AA2B-56DB-B924-D8A028DE18E4}",
+          "name": "Aggregator",
+          "family": "informatierollen",
+          "connector_guid": "{0802CA45-08AC-5292-A5D3-01F5E86FC88D}",
+          "relation": "betrekt rol",
+          "relationType": "ArchiMate_Association",
+          "notes": "NEDRA 2.0.0 | generieke contextrelevantie. Aggregator wordt in 3 verschillende stadia van de keten Energie transporteren, gebruiken en uitwisselen genoemd. De associatie is indicatief en legt geen verplicht betrokken partij, gegevensoverdracht of implementatie vast. Bron: bestaande stadiumtoelichtingen; beoordeling in semantisch reviewregister."
+        },
+        {
+          "guid": "{17A23E91-71D1-5960-ACF9-095A3E374DB7}",
+          "name": "Leverancier",
+          "family": "informatierollen",
+          "connector_guid": "{3DC325E4-BF1B-5A57-A8A2-6ACF84D3CEF3}",
+          "relation": "betrekt rol",
+          "relationType": "ArchiMate_Association",
+          "notes": "NEDRA 2.0.0 | generieke contextrelevantie. Leverancier wordt in 5 verschillende stadia van de keten Energie transporteren, gebruiken en uitwisselen genoemd. De associatie is indicatief en legt geen verplicht betrokken partij, gegevensoverdracht of implementatie vast. Bron: bestaande stadiumtoelichtingen; beoordeling in semantisch reviewregister."
+        },
+        {
+          "guid": "{470F5D53-3B3E-59A1-BD98-ADA0887BE8F5}",
+          "name": "Meetverantwoordelijke partij",
+          "family": "informatierollen",
+          "connector_guid": "{4F71EA9E-BC54-5C2D-9E27-87AEB3CAA1CB}",
+          "relation": "betrekt rol",
+          "relationType": "ArchiMate_Association",
+          "notes": "NEDRA 2.0.0 | generieke contextrelevantie. Meetverantwoordelijke partij wordt in 2 verschillende stadia van de keten Energie transporteren, gebruiken en uitwisselen genoemd. De associatie is indicatief en legt geen verplicht betrokken partij, gegevensoverdracht of implementatie vast. Bron: bestaande stadiumtoelichtingen; beoordeling in semantisch reviewregister."
+        },
+        {
+          "guid": "{27B18853-00EA-5F9F-8645-6B7006B1D7D8}",
+          "name": "Aangeslotene",
+          "family": "informatierollen",
+          "connector_guid": "{553E6654-2A03-5DF3-A15F-9E096182DB0D}",
+          "relation": "betrekt rol",
+          "relationType": "ArchiMate_Association",
+          "notes": "NEDRA 2.0.0 | generieke contextrelevantie. Aangeslotene wordt in 4 verschillende stadia van de keten Energie transporteren, gebruiken en uitwisselen genoemd. De associatie is indicatief en legt geen verplicht betrokken partij, gegevensoverdracht of implementatie vast. Bron: bestaande stadiumtoelichtingen; beoordeling in semantisch reviewregister."
+        },
+        {
+          "guid": "{B7019E6F-A385-55E8-BCCF-BB6DB6F0B00F}",
+          "name": "Energiegemeenschap",
+          "family": "informatierollen",
+          "connector_guid": "{BA4EC7D1-95B6-5FE1-BC9B-959CF891D05B}",
+          "relation": "betrekt rol",
+          "relationType": "ArchiMate_Association",
+          "notes": "NEDRA 2.0.0 | generieke contextrelevantie. Energiegemeenschap wordt in 2 verschillende stadia van de keten Energie transporteren, gebruiken en uitwisselen genoemd. De associatie is indicatief en legt geen verplicht betrokken partij, gegevensoverdracht of implementatie vast. Bron: bestaande stadiumtoelichtingen; beoordeling in semantisch reviewregister."
+        },
+        {
+          "guid": "{185F8679-DE31-5A7C-8A2D-099C65AE4378}",
+          "name": "Actieve afnemer",
+          "family": "informatierollen",
+          "connector_guid": "{C0F2F880-D255-5008-A0AF-BBA0C2552AD5}",
+          "relation": "betrekt rol",
+          "relationType": "ArchiMate_Association",
+          "notes": "NEDRA 2.0.0 | generieke contextrelevantie. Actieve afnemer wordt in 4 verschillende stadia van de keten Energie transporteren, gebruiken en uitwisselen genoemd. De associatie is indicatief en legt geen verplicht betrokken partij, gegevensoverdracht of implementatie vast. Bron: bestaande stadiumtoelichtingen; beoordeling in semantisch reviewregister."
+        },
+        {
+          "guid": "{631F68C0-1272-5D42-90CA-18B2B101DE20}",
+          "name": "Allocatiepunt",
+          "family": "objectinformatie",
+          "connector_guid": "{D1F25704-AF92-5713-A303-3B784D997F96}",
+          "relation": "betrekt objectinformatie",
+          "relationType": "ArchiMate_Association",
+          "notes": "NEDRA 2.0.0 | generieke contextrelevantie. Allocatiepunt wordt in 2 verschillende stadia van de keten Energie transporteren, gebruiken en uitwisselen genoemd. De associatie is indicatief en legt geen verplicht betrokken partij, gegevensoverdracht of implementatie vast. Bron: bestaande stadiumtoelichtingen; beoordeling in semantisch reviewregister."
+        },
+        {
+          "guid": "{81328AEF-3A5F-5D1E-9211-FA36E1E92AD7}",
+          "name": "Systeembeheerder",
+          "family": "informatierollen",
+          "connector_guid": "{E625A15E-568B-543E-A98A-A45F85AB8A32}",
+          "relation": "betrekt rol",
+          "relationType": "ArchiMate_Association",
+          "notes": "NEDRA 2.0.0 | generieke contextrelevantie. Systeembeheerder wordt in 3 verschillende stadia van de keten Energie transporteren, gebruiken en uitwisselen genoemd. De associatie is indicatief en legt geen verplicht betrokken partij, gegevensoverdracht of implementatie vast. Bron: bestaande stadiumtoelichtingen; beoordeling in semantisch reviewregister."
+        },
+        {
+          "guid": "{D7A3AC3E-BC08-4ad1-9481-BB20233E8436}",
+          "name": "Gegevensuitwisselingsentiteit",
+          "family": "informatierollen",
+          "connector_guid": "{9048EE0C-2973-5279-A685-ECA0EE5742C2}",
+          "relation": "betrekt rol",
+          "relationType": "ArchiMate_Association",
+          "notes": "NEDRA 2.0.0 | generieke contextrelevantie. Gegevensuitwisselingsentiteit wordt in 2 verschillende stadia van de keten Energie transporteren, gebruiken en uitwisselen genoemd. De associatie is indicatief en legt geen verplicht betrokken partij, gegevensoverdracht of implementatie vast. Bron: bestaande stadiumtoelichtingen; beoordeling in semantisch reviewregister."
+        }
+      ]
+    },
+    {
+      "guid": "{E2C0BB05-CD66-54C7-969B-F81ED13B26AC}",
+      "name": "Energiesysteem sturen en inpassen",
+      "notes": "Referentieketen voor het bepalen van de systeemtoestand, organiseren van flexibiliteit, balanceren, herstellen en structureel inpassen van veranderingen in het energiesysteem.\n\nDe oorsprong:\nNEDRA-referentieketen, aangescherpt met Energiewet-haakjes rond systeembeheer, investeringsplanning, congestiebeheer, balancering, ondersteunende diensten, calamiteiten en structurele ontwikkeling.\n\nRelatie met capability-clusters:\nSysteembeheer, infrastructuur & aansluitingen; Markt, levering & actieve afnemers; Bijzondere systemen & infrastructuren; Toezicht, handhaving, beleid & governance; Gegevens, registers & gegevensuitwisseling.\n\nRelatie met bedrijfsobjecten:\nSysteemtoestand; capaciteitsinformatie; congestiegebied; flexibiliteitsdienst; ondersteunende dienst; balanceringsinformatie; investeringsplan; calamiteitenplan; systeemcomponent.\n\nRelatie met rollen:\nSysteembeheerder; aangeslotene; actieve afnemer; aggregator; leverancier; beheerder bijzondere infrastructuur; ACM; Minister.",
+      "status": "Proposed",
+      "contextGuid": "{6334F480-CD4F-4166-BC3A-560C32146D55}",
+      "stages": [
+        {
+          "guid": "{E2361D45-F4CD-5038-B2A3-2A471B5369A8}",
+          "name": "Systeemtoestand bewaken",
+          "notes": "Fase waarin actuele en toekomstige toestand, capaciteit, kwaliteit, risico en ontwikkelbehoefte van het energiesysteem worden vastgesteld.\n\nDe oorsprong:\nAfgeleid uit wettelijke taken rond systeem beheren, onderhouden, ontwikkelen, investeringsplan, capaciteit, kwaliteit en risicoanalyse.\n\nRelatie met capability-clusters:\nSysteembeheer, infrastructuur & aansluitingen; Gegevens, registers & gegevensuitwisseling; Toezicht, handhaving, beleid & governance.\n\nRelatie met bedrijfsobjecten:\nSysteemtoestand; capaciteitsinformatie; kwaliteitsindicator; investeringsplan; risicoanalyse; netmodel.\n\nRelatie met rollen:\nSysteembeheerder; ACM; Minister; beheerder gesloten systeem; marktdeelnemer.\n\nContextuele positionering binnen NEDRA 2.0.0 (via de bovenliggende referentieketen):\nInformatiecontext: Informatie over systeemsturing en flexibiliteit ({484DDFB4-174B-55EE-A344-E47FC9C812ED}).\nRolcontext: Rollen voor systeemsturing, flexibiliteit en inpassing ({E1513425-ECF9-59B3-AA27-F788D8D8C307}).\nDeze contextverwijzingen maken de referenties van de keten navolgbaar, maar wijzen niet automatisch alle onderliggende objecten of rollen aan dit stadium toe. De hiervoor genoemde rol- en bedrijfsobjecttermen zijn inhoudelijke aanwijzingen; directe modelrelaties worden pas na afzonderlijke semantische beoordeling aangebracht.",
+          "alias": "Determine system state",
+          "status": "Proposed"
+        },
+        {
+          "guid": "{6B45819A-76E2-594F-A01D-B71B129D750C}",
+          "name": "Flexibiliteit organiseren",
+          "notes": "Fase waarin flexibiliteitsopties, vraagrespons, aggregatie en congestiebeheersdiensten worden georganiseerd om het systeem inpasbaar te houden.\n\nDe oorsprong:\nAfgeleid uit wettelijke taken rond congestiebeheersdiensten, congestie oplossen, ondersteunende diensten, aggregatie en vraagrespons.\n\nRelatie met capability-clusters:\nSysteembeheer, infrastructuur & aansluitingen; Markt, levering & actieve afnemers; Tarieven, voorwaarden & regulering.\n\nRelatie met bedrijfsobjecten:\nFlexibiliteitsdienst; congestiebeheersdienst; vraagresponsafspraak; aggregatieovereenkomst; congestiegebied; marktbericht.\n\nRelatie met rollen:\nSysteembeheerder; aggregator; actieve afnemer; leverancier; aangeslotene; ACM.\n\nContextuele positionering binnen NEDRA 2.0.0 (via de bovenliggende referentieketen):\nInformatiecontext: Informatie over systeemsturing en flexibiliteit ({484DDFB4-174B-55EE-A344-E47FC9C812ED}).\nRolcontext: Rollen voor systeemsturing, flexibiliteit en inpassing ({E1513425-ECF9-59B3-AA27-F788D8D8C307}).\nDeze contextverwijzingen maken de referenties van de keten navolgbaar, maar wijzen niet automatisch alle onderliggende objecten of rollen aan dit stadium toe. De hiervoor genoemde rol- en bedrijfsobjecttermen zijn inhoudelijke aanwijzingen; directe modelrelaties worden pas na afzonderlijke semantische beoordeling aangebracht.",
+          "alias": "Organize flexibility",
+          "status": "Proposed"
+        },
+        {
+          "guid": "{B0343DEA-E0EE-5148-A344-6904E2FEB2E5}",
+          "name": "Balanceren en ondersteunende diensten inzetten",
+          "notes": "Fase waarin balancerings- en ondersteunende diensten worden ingezet om systeemevenwicht en operationele betrouwbaarheid te waarborgen.\n\nDe oorsprong:\nAfgeleid uit wettelijke taken rond balanceren elektriciteit/gas, ondersteunende diensten en minimaliseren van systeemverliezen.\n\nRelatie met capability-clusters:\nSysteembeheer, infrastructuur & aansluitingen; Markt, levering & actieve afnemers; Gegevens, registers & gegevensuitwisseling.\n\nRelatie met bedrijfsobjecten:\nBalanceringspositie; ondersteunende dienst; systeemverlies; inzetopdracht; meetgegeven; programmaverantwoordelijkheid.\n\nRelatie met rollen:\nSysteembeheerder; balansverantwoordelijke; aggregator; leverancier; actieve afnemer; meetverantwoordelijke partij.\n\nContextuele positionering binnen NEDRA 2.0.0 (via de bovenliggende referentieketen):\nInformatiecontext: Informatie over systeemsturing en flexibiliteit ({484DDFB4-174B-55EE-A344-E47FC9C812ED}).\nRolcontext: Rollen voor systeemsturing, flexibiliteit en inpassing ({E1513425-ECF9-59B3-AA27-F788D8D8C307}).\nDeze contextverwijzingen maken de referenties van de keten navolgbaar, maar wijzen niet automatisch alle onderliggende objecten of rollen aan dit stadium toe. De hiervoor genoemde rol- en bedrijfsobjecttermen zijn inhoudelijke aanwijzingen; directe modelrelaties worden pas na afzonderlijke semantische beoordeling aangebracht.",
+          "alias": "Balance and deploy ancillary services",
+          "status": "Proposed"
+        },
+        {
+          "guid": "{88CD789D-C6AF-54CF-B484-549C5E373A79}",
+          "name": "Operationeel herstellen",
+          "notes": "Fase waarin storingen, calamiteiten, vitale procesverstoringen en systeemafwijkingen operationeel worden hersteld of beheerst.\n\nDe oorsprong:\nAfgeleid uit wettelijke taken rond storingsreserve, bescherming van vitale processen, calamiteitenplanning en bijsturing van het functioneren van systeembeheerders.\n\nRelatie met capability-clusters:\nSysteembeheer, infrastructuur & aansluitingen; Toezicht, handhaving, beleid & governance; Bijzondere systemen & infrastructuren.\n\nRelatie met bedrijfsobjecten:\nStoring; calamiteitenplan; storingsreserve; beschermingsmaatregel; incidentmelding; herstelmaatregel.\n\nRelatie met rollen:\nSysteembeheerder; Minister; ACM; beheerder bijzondere infrastructuur; marktdeelnemer; veiligheidsregio waar relevant.\n\nContextuele positionering binnen NEDRA 2.0.0 (via de bovenliggende referentieketen):\nInformatiecontext: Informatie over systeemsturing en flexibiliteit ({484DDFB4-174B-55EE-A344-E47FC9C812ED}).\nRolcontext: Rollen voor systeemsturing, flexibiliteit en inpassing ({E1513425-ECF9-59B3-AA27-F788D8D8C307}).\nDeze contextverwijzingen maken de referenties van de keten navolgbaar, maar wijzen niet automatisch alle onderliggende objecten of rollen aan dit stadium toe. De hiervoor genoemde rol- en bedrijfsobjecttermen zijn inhoudelijke aanwijzingen; directe modelrelaties worden pas na afzonderlijke semantische beoordeling aangebracht.",
+          "alias": "Restore operations",
+          "status": "Proposed"
+        },
+        {
+          "guid": "{CA773B7B-5A36-5E06-AACC-6AA22EC1490E}",
+          "name": "Structureel inpassen",
+          "notes": "Fase waarin structurele ontwikkelbehoeften van het energiesysteem worden vertaald naar samenhangende maatregelen voor systeemcapaciteit, infrastructuur en systeeminrichting, inclusief afhankelijkheden, verantwoordelijkheden en randvoorwaarden voor besluitvorming en latere realisatie. Projectmatige uitvoering van infrastructuuraanpassingen valt buiten dit stadium.\n\nDe oorsprong:\nAfgeleid uit wettelijke taken rond structurele systeemontwikkeling, verplaatsen of verkabelen, offshore ontwikkeling, laagcalorisch-gasomschakeling en projectbesluitvorming.\n\nRelatie met capability-clusters:\nSysteembeheer, infrastructuur & aansluitingen; Bijzondere systemen & infrastructuren; Toezicht, handhaving, beleid & governance.\n\nRelatie met bedrijfsobjecten:\nInvesteringsplan; projectbesluit; systeemuitbreiding; verkabelingsmaatregel; offshore transmissiesysteem; omschakelplan laagcalorisch gas.\n\nRelatie met rollen:\nSysteembeheerder; Minister; decentrale overheid; ACM; beheerder offshore systeem; aangeslotene.\n\nContextuele positionering binnen NEDRA 2.0.0 (via de bovenliggende referentieketen):\nInformatiecontext: Informatie over systeemsturing en flexibiliteit ({484DDFB4-174B-55EE-A344-E47FC9C812ED}).\nRolcontext: Rollen voor systeemsturing, flexibiliteit en inpassing ({E1513425-ECF9-59B3-AA27-F788D8D8C307}).\nDeze contextverwijzingen maken de referenties van de keten navolgbaar, maar wijzen niet automatisch alle onderliggende objecten of rollen aan dit stadium toe. De hiervoor genoemde rol- en bedrijfsobjecttermen zijn inhoudelijke aanwijzingen; directe modelrelaties worden pas na afzonderlijke semantische beoordeling aangebracht.",
+          "alias": "Structurally integrate",
+          "status": "Proposed"
+        }
+      ],
+      "contextRoots": [
+        {
+          "name": "primaire capabilitycontext",
+          "target": "{B10B6172-44FD-5D82-9D12-44F38218401D}",
+          "targetName": "Capabilities voor systeemsturing, flexibiliteit en inpassing"
+        },
+        {
+          "name": "primaire informatiecontext",
+          "target": "{484DDFB4-174B-55EE-A344-E47FC9C812ED}",
+          "targetName": "Informatie over systeemsturing en flexibiliteit"
+        },
+        {
+          "name": "primaire rolcontext",
+          "target": "{E1513425-ECF9-59B3-AA27-F788D8D8C307}",
+          "targetName": "Rollen voor systeemsturing, flexibiliteit en inpassing"
+        }
+      ],
+      "newLinks": [
+        {
+          "guid": "{251F7E8D-B0E4-5381-920A-18D298740184}",
+          "name": "Investeringsplan",
+          "family": "objectinformatie",
+          "connector_guid": "{0E63E21E-9F56-50B2-BCB3-940ED148580C}",
+          "relation": "betrekt objectinformatie",
+          "relationType": "ArchiMate_Association",
+          "notes": "NEDRA 2.0.0 | generieke contextrelevantie. Investeringsplan wordt in 2 verschillende stadia van de keten Energiesysteem sturen en inpassen genoemd. De associatie is indicatief en legt geen verplicht betrokken partij, gegevensoverdracht of implementatie vast. Bron: bestaande stadiumtoelichtingen; beoordeling in semantisch reviewregister."
+        },
+        {
+          "guid": "{17A23E91-71D1-5960-ACF9-095A3E374DB7}",
+          "name": "Leverancier",
+          "family": "informatierollen",
+          "connector_guid": "{15935806-F513-5E1E-871E-DA664D40E392}",
+          "relation": "betrekt rol",
+          "relationType": "ArchiMate_Association",
+          "notes": "NEDRA 2.0.0 | generieke contextrelevantie. Leverancier wordt in 2 verschillende stadia van de keten Energiesysteem sturen en inpassen genoemd. De associatie is indicatief en legt geen verplicht betrokken partij, gegevensoverdracht of implementatie vast. Bron: bestaande stadiumtoelichtingen; beoordeling in semantisch reviewregister."
+        },
+        {
+          "guid": "{35CC9B04-AA2B-56DB-B924-D8A028DE18E4}",
+          "name": "Aggregator",
+          "family": "informatierollen",
+          "connector_guid": "{32E0EF72-E735-5052-8953-DDA79B0371A1}",
+          "relation": "betrekt rol",
+          "relationType": "ArchiMate_Association",
+          "notes": "NEDRA 2.0.0 | generieke contextrelevantie. Aggregator wordt in 2 verschillende stadia van de keten Energiesysteem sturen en inpassen genoemd. De associatie is indicatief en legt geen verplicht betrokken partij, gegevensoverdracht of implementatie vast. Bron: bestaande stadiumtoelichtingen; beoordeling in semantisch reviewregister."
+        },
+        {
+          "guid": "{27B18853-00EA-5F9F-8645-6B7006B1D7D8}",
+          "name": "Aangeslotene",
+          "family": "informatierollen",
+          "connector_guid": "{D2A7053B-0012-5631-ACC2-2682537D11C1}",
+          "relation": "betrekt rol",
+          "relationType": "ArchiMate_Association",
+          "notes": "NEDRA 2.0.0 | generieke contextrelevantie. Aangeslotene wordt in 2 verschillende stadia van de keten Energiesysteem sturen en inpassen genoemd. De associatie is indicatief en legt geen verplicht betrokken partij, gegevensoverdracht of implementatie vast. Bron: bestaande stadiumtoelichtingen; beoordeling in semantisch reviewregister."
+        },
+        {
+          "guid": "{185F8679-DE31-5A7C-8A2D-099C65AE4378}",
+          "name": "Actieve afnemer",
+          "family": "informatierollen",
+          "connector_guid": "{DFC717E2-1FF7-53B4-AEA9-5E64D7D3017A}",
+          "relation": "betrekt rol",
+          "relationType": "ArchiMate_Association",
+          "notes": "NEDRA 2.0.0 | generieke contextrelevantie. Actieve afnemer wordt in 2 verschillende stadia van de keten Energiesysteem sturen en inpassen genoemd. De associatie is indicatief en legt geen verplicht betrokken partij, gegevensoverdracht of implementatie vast. Bron: bestaande stadiumtoelichtingen; beoordeling in semantisch reviewregister."
+        },
+        {
+          "guid": "{28A5893C-5035-566E-9A86-686AAF6C82D1}",
+          "name": "Marktdeelnemer",
+          "family": "informatierollen",
+          "connector_guid": "{E69B7246-755E-5F0F-A067-4681DADCF98C}",
+          "relation": "betrekt rol",
+          "relationType": "ArchiMate_Association",
+          "notes": "NEDRA 2.0.0 | generieke contextrelevantie. Marktdeelnemer wordt in 2 verschillende stadia van de keten Energiesysteem sturen en inpassen genoemd. De associatie is indicatief en legt geen verplicht betrokken partij, gegevensoverdracht of implementatie vast. Bron: bestaande stadiumtoelichtingen; beoordeling in semantisch reviewregister."
+        },
+        {
+          "guid": "{81328AEF-3A5F-5D1E-9211-FA36E1E92AD7}",
+          "name": "Systeembeheerder",
+          "family": "informatierollen",
+          "connector_guid": "{EA6D9C1B-C611-503E-B04E-84EE39B04836}",
+          "relation": "betrekt rol",
+          "relationType": "ArchiMate_Association",
+          "notes": "NEDRA 2.0.0 | generieke contextrelevantie. Systeembeheerder wordt in 5 verschillende stadia van de keten Energiesysteem sturen en inpassen genoemd. De associatie is indicatief en legt geen verplicht betrokken partij, gegevensoverdracht of implementatie vast. Bron: bestaande stadiumtoelichtingen; beoordeling in semantisch reviewregister."
+        }
+      ]
+    },
+    {
+      "guid": "{A5884458-B910-5172-8E00-FE6CD81B5BEE}",
+      "name": "Informatie beschikbaar krijgen en delen",
+      "notes": "Referentieketen voor het definiëren, registreren, verzamelen, valideren, ontsluiten, beschermen en verantwoorden van informatie in ketensamenwerking.\n\nDe oorsprong:\nNEDRA-referentieketen, aangescherpt met Energiewet-haakjes rond gegevensprocessen, registers, identificatie, gegevensuitwisselingsentiteit, toegang, verstrekking, beveiliging en klachten.\n\nRelatie met capability-clusters:\nGegevens, registers & gegevensuitwisseling; Meten, alloceren & garanties; Systeembeheer, infrastructuur & aansluitingen; Toezicht, handhaving, beleid & governance; Markt, levering & actieve afnemers.\n\nRelatie met bedrijfsobjecten:\nGegevensproces; register; partij-identiteit; meetgegeven; registergegeven; toegangsverzoek; gegevensproduct; gegevensuitwisselingsprocedure; incidentmelding; klacht.\n\nRelatie met rollen:\nGegevensuitwisselingsentiteit; registerbeheerder; systeembeheerder; meetverantwoordelijke partij; leverancier; aangeslotene; actieve afnemer; ACM; Minister.",
+      "status": "Proposed",
+      "contextGuid": "{3A955873-6D49-4c19-9DCE-4DA5562955D0}",
+      "stages": [
+        {
+          "guid": "{0F9D99F3-2E37-5708-8405-4D6E2A5FFA5B}",
+          "name": "Informatiebehoefte bepalen",
+          "notes": "Fase waarin de informatiebehoefte, gegevensprocessen, afspraken en rapportageverplichtingen voor ketensamenwerking worden bepaald.\n\nDe oorsprong:\nAfgeleid uit wettelijke taken rond gegevensprocessen definiëren, overleg en afspraken, toegang organiseren en rapportage aan overheid en Europese instanties.\n\nRelatie met capability-clusters:\nGegevens, registers & gegevensuitwisseling; Toezicht, handhaving, beleid & governance; Tarieven, voorwaarden & regulering.\n\nRelatie met bedrijfsobjecten:\nGegevensbehoefte; gegevensproces; rapportageverplichting; gegevensuitwisselingsafspraak; toegangsvoorwaarde.\n\nRelatie met rollen:\nGegevensuitwisselingsentiteit; systeembeheerder; ACM; Minister; marktdeelnemer; registerbeheerder.\n\nContextuele positionering binnen NEDRA 2.0.0 (via de bovenliggende referentieketen):\nInformatiecontext: Informatie over datadeling en betekenis ({CBF03E2E-0823-5331-A30C-0402B0380998}).\nRolcontext: Rollen voor gegevens, registers en gegevensuitwisseling ({11114DF7-B163-568D-891A-B2DC91FB0EC9}).\nDeze contextverwijzingen maken de referenties van de keten navolgbaar, maar wijzen niet automatisch alle onderliggende objecten of rollen aan dit stadium toe. De hiervoor genoemde rol- en bedrijfsobjecttermen zijn inhoudelijke aanwijzingen; directe modelrelaties worden pas na afzonderlijke semantische beoordeling aangebracht.",
+          "alias": "Determine information need",
+          "status": "Proposed"
+        },
+        {
+          "guid": "{A366AE6F-693F-571F-85F4-4481BC825723}",
+          "name": "Registers en identiteit beheren",
+          "notes": "Fase waarin registers, partijidentificatie en kernobjectregistraties worden ingericht en beheerd.\n\nDe oorsprong:\nAfgeleid uit wettelijke taken rond registers beheren, partijen identificeren en allocatie- en overdrachtspunten registreren.\n\nRelatie met capability-clusters:\nGegevens, registers & gegevensuitwisseling; Systeembeheer, infrastructuur & aansluitingen; Meten, alloceren & garanties.\n\nRelatie met bedrijfsobjecten:\nRegister; partij-identiteit; allocatiepunt; overdrachtspunt; aansluiting; meetverantwoordelijke registratie; registergegeven.\n\nRelatie met rollen:\nRegisterbeheerder; gegevensuitwisselingsentiteit; systeembeheerder; meetverantwoordelijke partij; marktdeelnemer.\n\nContextuele positionering binnen NEDRA 2.0.0 (via de bovenliggende referentieketen):\nInformatiecontext: Informatie over datadeling en betekenis ({CBF03E2E-0823-5331-A30C-0402B0380998}).\nRolcontext: Rollen voor gegevens, registers en gegevensuitwisseling ({11114DF7-B163-568D-891A-B2DC91FB0EC9}).\nDeze contextverwijzingen maken de referenties van de keten navolgbaar, maar wijzen niet automatisch alle onderliggende objecten of rollen aan dit stadium toe. De hiervoor genoemde rol- en bedrijfsobjecttermen zijn inhoudelijke aanwijzingen; directe modelrelaties worden pas na afzonderlijke semantische beoordeling aangebracht.",
+          "alias": "Manage registers and identity",
+          "status": "Proposed"
+        },
+        {
+          "guid": "{23B0E442-2EB0-597A-89DB-F8B9805ED2C1}",
+          "name": "Gegevens verzamelen en valideren",
+          "notes": "Fase waarin gegevens worden verzameld, aangeleverd, gecontroleerd, gevalideerd en gecorrigeerd voordat ze verder worden gebruikt of gedeeld.\n\nDe oorsprong:\nAfgeleid uit wettelijke taken rond gegevens verzamelen, gegevens controleren, registergegevens aanleveren en meetdata valideren.\n\nRelatie met capability-clusters:\nGegevens, registers & gegevensuitwisseling; Meten, alloceren & garanties; Systeembeheer, infrastructuur & aansluitingen.\n\nRelatie met bedrijfsobjecten:\nMeetgegeven; registergegeven; kwaliteitscontrole; validatieresultaat; correctie; aanlevering.\n\nRelatie met rollen:\nMeetverantwoordelijke partij; systeembeheerder; registerbeheerder; gegevensuitwisselingsentiteit; leverancier; aangeslotene.\n\nContextuele positionering binnen NEDRA 2.0.0 (via de bovenliggende referentieketen):\nInformatiecontext: Informatie over datadeling en betekenis ({CBF03E2E-0823-5331-A30C-0402B0380998}).\nRolcontext: Rollen voor gegevens, registers en gegevensuitwisseling ({11114DF7-B163-568D-891A-B2DC91FB0EC9}).\nDeze contextverwijzingen maken de referenties van de keten navolgbaar, maar wijzen niet automatisch alle onderliggende objecten of rollen aan dit stadium toe. De hiervoor genoemde rol- en bedrijfsobjecttermen zijn inhoudelijke aanwijzingen; directe modelrelaties worden pas na afzonderlijke semantische beoordeling aangebracht.",
+          "alias": "Collect and validate data",
+          "status": "Proposed"
+        },
+        {
+          "guid": "{5E963560-DC31-5377-85EC-8EDB80998C61}",
+          "name": "Gegevens ontsluiten en verstrekken",
+          "notes": "Fase waarin gegevens via voorzieningen, procedures en toegangsbesluiten beschikbaar worden gesteld aan bevoegde partijen.\n\nDe oorsprong:\nAfgeleid uit wettelijke taken rond gegevensuitwisselingsentiteit, toegang verlenen of weigeren, gegevens verstrekken en openbaarmaking.\n\nRelatie met capability-clusters:\nGegevens, registers & gegevensuitwisseling; Toezicht, handhaving, beleid & governance; Markt, levering & actieve afnemers.\n\nRelatie met bedrijfsobjecten:\nGegevensproduct; toegangsverzoek; toegangsbesluit; verstrekking; openbaarmakingsinformatie; gegevensuitwisselingsprocedure.\n\nRelatie met rollen:\nGegevensuitwisselingsentiteit; registerbeheerder; systeembeheerder; leverancier; aangeslotene; actieve afnemer; ACM; Minister.\n\nContextuele positionering binnen NEDRA 2.0.0 (via de bovenliggende referentieketen):\nInformatiecontext: Informatie over datadeling en betekenis ({CBF03E2E-0823-5331-A30C-0402B0380998}).\nRolcontext: Rollen voor gegevens, registers en gegevensuitwisseling ({11114DF7-B163-568D-891A-B2DC91FB0EC9}).\nDeze contextverwijzingen maken de referenties van de keten navolgbaar, maar wijzen niet automatisch alle onderliggende objecten of rollen aan dit stadium toe. De hiervoor genoemde rol- en bedrijfsobjecttermen zijn inhoudelijke aanwijzingen; directe modelrelaties worden pas na afzonderlijke semantische beoordeling aangebracht.",
+          "alias": "Disclose and provide data",
+          "status": "Proposed"
+        },
+        {
+          "guid": "{6B5956B6-8F2C-5C1A-84DC-E92088853297}",
+          "name": "Gegevens beschermen en verantwoorden",
+          "notes": "Fase waarin gegevensbescherming, beveiliging, incidentafhandeling, klachten en verantwoording over gegevensuitwisseling worden geborgd.\n\nDe oorsprong:\nAfgeleid uit wettelijke taken rond gegevensbescherming, gegevensbeveiliging, incidentmelding, klachtenprocedure en handhaving.\n\nRelatie met capability-clusters:\nGegevens, registers & gegevensuitwisseling; Toezicht, handhaving, beleid & governance; Tarieven, voorwaarden & regulering.\n\nRelatie met bedrijfsobjecten:\nBeveiligingsmaatregel; incidentmelding; klacht; auditspoor; verantwoording; handhavingsdossier; toegangslog.\n\nRelatie met rollen:\nGegevensuitwisselingsentiteit; registerbeheerder; systeembeheerder; ACM; Minister; betrokkene; marktdeelnemer.\n\nContextuele positionering binnen NEDRA 2.0.0 (via de bovenliggende referentieketen):\nInformatiecontext: Informatie over datadeling en betekenis ({CBF03E2E-0823-5331-A30C-0402B0380998}).\nRolcontext: Rollen voor gegevens, registers en gegevensuitwisseling ({11114DF7-B163-568D-891A-B2DC91FB0EC9}).\nDeze contextverwijzingen maken de referenties van de keten navolgbaar, maar wijzen niet automatisch alle onderliggende objecten of rollen aan dit stadium toe. De hiervoor genoemde rol- en bedrijfsobjecttermen zijn inhoudelijke aanwijzingen; directe modelrelaties worden pas na afzonderlijke semantische beoordeling aangebracht.",
+          "alias": "Protect and account for data",
+          "status": "Proposed"
+        }
+      ],
+      "contextRoots": [
+        {
+          "name": "primaire informatiecontext",
+          "target": "{CBF03E2E-0823-5331-A30C-0402B0380998}",
+          "targetName": "Informatie over datadeling en betekenis"
+        },
+        {
+          "name": "primaire rolcontext",
+          "target": "{11114DF7-B163-568D-891A-B2DC91FB0EC9}",
+          "targetName": "Rollen voor gegevens, registers en gegevensuitwisseling"
+        },
+        {
+          "name": "primaire capabilitycontext",
+          "target": "{1D612B79-F24C-5271-8CA6-927EA5DB9186}",
+          "targetName": "Capabilities voor gegevens, registers en gegevensuitwisseling"
+        }
+      ],
+      "newLinks": [
+        {
+          "guid": "{17A23E91-71D1-5960-ACF9-095A3E374DB7}",
+          "name": "Leverancier",
+          "family": "informatierollen",
+          "connector_guid": "{47AC5B0E-593B-5858-B1EB-B7EB3CEFBFB8}",
+          "relation": "betrekt rol",
+          "relationType": "ArchiMate_Association",
+          "notes": "NEDRA 2.0.0 | generieke contextrelevantie. Leverancier wordt in 2 verschillende stadia van de keten Informatie beschikbaar krijgen en delen genoemd. De associatie is indicatief en legt geen verplicht betrokken partij, gegevensoverdracht of implementatie vast. Bron: bestaande stadiumtoelichtingen; beoordeling in semantisch reviewregister."
+        },
+        {
+          "guid": "{28A5893C-5035-566E-9A86-686AAF6C82D1}",
+          "name": "Marktdeelnemer",
+          "family": "informatierollen",
+          "connector_guid": "{88584FFD-18CE-5E5F-BAAA-C8996FADBDF6}",
+          "relation": "betrekt rol",
+          "relationType": "ArchiMate_Association",
+          "notes": "NEDRA 2.0.0 | generieke contextrelevantie. Marktdeelnemer wordt in 3 verschillende stadia van de keten Informatie beschikbaar krijgen en delen genoemd. De associatie is indicatief en legt geen verplicht betrokken partij, gegevensoverdracht of implementatie vast. Bron: bestaande stadiumtoelichtingen; beoordeling in semantisch reviewregister."
+        },
+        {
+          "guid": "{81328AEF-3A5F-5D1E-9211-FA36E1E92AD7}",
+          "name": "Systeembeheerder",
+          "family": "informatierollen",
+          "connector_guid": "{BCFD7ABF-B466-564B-9948-78AEE506DDA6}",
+          "relation": "betrekt rol",
+          "relationType": "ArchiMate_Association",
+          "notes": "NEDRA 2.0.0 | generieke contextrelevantie. Systeembeheerder wordt in 5 verschillende stadia van de keten Informatie beschikbaar krijgen en delen genoemd. De associatie is indicatief en legt geen verplicht betrokken partij, gegevensoverdracht of implementatie vast. Bron: bestaande stadiumtoelichtingen; beoordeling in semantisch reviewregister."
+        },
+        {
+          "guid": "{D7A3AC3E-BC08-4ad1-9481-BB20233E8436}",
+          "name": "Gegevensuitwisselingsentiteit",
+          "family": "informatierollen",
+          "connector_guid": "{BD359745-13D4-5E9D-A43F-3CA02F9FC54A}",
+          "relation": "betrekt rol",
+          "relationType": "ArchiMate_Association",
+          "notes": "NEDRA 2.0.0 | generieke contextrelevantie. Gegevensuitwisselingsentiteit wordt in 5 verschillende stadia van de keten Informatie beschikbaar krijgen en delen genoemd. De associatie is indicatief en legt geen verplicht betrokken partij, gegevensoverdracht of implementatie vast. Bron: bestaande stadiumtoelichtingen; beoordeling in semantisch reviewregister."
+        },
+        {
+          "guid": "{470F5D53-3B3E-59A1-BD98-ADA0887BE8F5}",
+          "name": "Meetverantwoordelijke partij",
+          "family": "informatierollen",
+          "connector_guid": "{C040BFA3-4C99-590F-8C39-31A331EA2EBC}",
+          "relation": "betrekt rol",
+          "relationType": "ArchiMate_Association",
+          "notes": "NEDRA 2.0.0 | generieke contextrelevantie. Meetverantwoordelijke partij wordt in 2 verschillende stadia van de keten Informatie beschikbaar krijgen en delen genoemd. De associatie is indicatief en legt geen verplicht betrokken partij, gegevensoverdracht of implementatie vast. Bron: bestaande stadiumtoelichtingen; beoordeling in semantisch reviewregister."
+        },
+        {
+          "guid": "{F47DE238-1F14-4495-9B88-70B42B547844}",
+          "name": "Registerbeheerder",
+          "family": "informatierollen",
+          "connector_guid": "{CCB98846-8B01-542F-9FED-1608299F0E32}",
+          "relation": "betrekt rol",
+          "relationType": "ArchiMate_Association",
+          "notes": "NEDRA 2.0.0 | generieke contextrelevantie. Registerbeheerder wordt in 5 verschillende stadia van de keten Informatie beschikbaar krijgen en delen genoemd. De associatie is indicatief en legt geen verplicht betrokken partij, gegevensoverdracht of implementatie vast. Bron: bestaande stadiumtoelichtingen; beoordeling in semantisch reviewregister."
+        },
+        {
+          "guid": "{27B18853-00EA-5F9F-8645-6B7006B1D7D8}",
+          "name": "Aangeslotene",
+          "family": "informatierollen",
+          "connector_guid": "{D5E58C35-A6FF-5FD4-B228-75977BE26CF8}",
+          "relation": "betrekt rol",
+          "relationType": "ArchiMate_Association",
+          "notes": "NEDRA 2.0.0 | generieke contextrelevantie. Aangeslotene wordt in 2 verschillende stadia van de keten Informatie beschikbaar krijgen en delen genoemd. De associatie is indicatief en legt geen verplicht betrokken partij, gegevensoverdracht of implementatie vast. Bron: bestaande stadiumtoelichtingen; beoordeling in semantisch reviewregister."
+        }
+      ]
+    }
+  ]
+}

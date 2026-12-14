@@ -1,0 +1,320 @@
+{
+  "package": {
+    "Package_ID": 274,
+    "Name": "Modellen",
+    "Notes": null
+  },
+  "recursive": false,
+  "diagrams": [
+    {
+      "name": "Modellen",
+      "notes": ""
+    }
+  ],
+  "counts": [
+    {
+      "type": "ArchiMate_DataObject",
+      "count": 14
+    },
+    {
+      "type": "ArchiMate_BusinessObject",
+      "count": 6
+    },
+    {
+      "type": "ArchiMate_Requirement",
+      "count": 1
+    },
+    {
+      "type": "Artifact",
+      "count": 1
+    }
+  ],
+  "objects": [
+    {
+      "Object_ID": 7294,
+      "Name": "Conformiteits- en validatieprofiel",
+      "Object_Type": "Class",
+      "Stereotype": "ArchiMate_Requirement",
+      "Note": "<b>Beschrijving</b>\r\nEisenprofiel voor toetsing van datasets, services, deelnemers en componenten op afgesproken standaarden.\r\n\r\n<b>Oorsprong</b>\r\nGAIA-X CAP/SHACL, ISO/IEC 17000, SGAM, Data-X.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nAlle referentieketens; stadium toetsen, valideren en conformeren.\r\n\r\n<b>Relatie met capabilities</b>\r\nConformiteit toetsen, kwaliteitscriteria meten, afwijkingen registreren.\r\n\r\n<b>Relatie met rollen</b>\r\nValidator, certificerende partij, dataruimtebeheerder, architect.\r\n\r\n<b>Relatie met afspraken</b>\r\nTechnisch: conformiteits- en validatieafspraak; organisatorisch: certificering/erkenning.",
+      "Package_ID": 274,
+      "PackageName": "Modellen",
+      "ea_guid": "{225B666D-F82F-56D1-ADB0-D581188D0408}",
+      "note_clean": "Beschrijving Eisenprofiel voor toetsing van datasets, services, deelnemers en componenten op afgesproken standaarden. Oorsprong GAIA-X CAP/SHACL, ISO/IEC 17000, SGAM, Data-X. Relatie met referentieketen en stadium Alle referentieketens; stadium toetsen, valideren en conformeren. Relatie met capabilities Conformiteit toetsen, kwaliteitscriteria meten, afwijkingen registreren. Relatie met rollen Validator, certificerende partij, dataruimtebeheerder, architect. Relatie met afspraken Technisch: conformiteits- en validatieafspraak; organisatorisch: certificering/erkenning.",
+      "summary": "Beschrijving Eisenprofiel voor toetsing van datasets, services, deelnemers en componenten op afgesproken standaarden. Oorsprong GAIA-X CAP/SHACL, ISO/IEC 17000, SGAM, Data-X. Relatie met referentieketen en stadium Alle referentieketens; stadium toetsen, valideren en conformeren. Relatie met capabilities Conformiteit toetsen, kwaliteitscriteria meten, afwijkingen registreren. Relatie met rollen Validator, certificerende partij, dataruimtebeheerder, architect. Relatie met afspraken Technisch: conformiteits- en validatieafspraak; organisatorisch: certificering/erkenning.",
+      "kind": "ArchiMate_Requirement"
+    },
+    {
+      "Object_ID": 7230,
+      "Name": "D-Prognose en baselinemethodiek",
+      "Object_Type": "Class",
+      "Stereotype": "ArchiMate_DataObject",
+      "Note": "<b>Beschrijving</b>\r\nModel voor prognoses en baselines voor planning, validatie en verrekening van flexibiliteit.\r\n\r\n<b>Oorsprong</b>\r\nUSEF, Data-X.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nEnergiesysteem sturen en inpassen; stadia plannen, valideren en verrekenen.\r\n\r\n<b>Relatie met capabilities</b>\r\nBaseline bepalen, voorspellen, validatie uitvoeren.\r\n\r\n<b>Relatie met rollen</b>\r\nAggregator, DSO, MDR, BRP, GTO.\r\n\r\n<b>Relatie met afspraken</b>\r\nSemantisch: baselineprofiel; organisatorisch: validatieafspraak.",
+      "Package_ID": 274,
+      "PackageName": "Modellen",
+      "ea_guid": "{6397BC87-C8AD-50C3-B0A3-A2CEAA594094}",
+      "note_clean": "Beschrijving Model voor prognoses en baselines voor planning, validatie en verrekening van flexibiliteit. Oorsprong USEF, Data-X. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadia plannen, valideren en verrekenen. Relatie met capabilities Baseline bepalen, voorspellen, validatie uitvoeren. Relatie met rollen Aggregator, DSO, MDR, BRP, GTO. Relatie met afspraken Semantisch: baselineprofiel; organisatorisch: validatieafspraak.",
+      "summary": "Beschrijving Model voor prognoses en baselines voor planning, validatie en verrekening van flexibiliteit. Oorsprong USEF, Data-X. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadia plannen, valideren en verrekenen. Relatie met capabilities Baseline bepalen, voorspellen, validatie uitvoeren. Relatie met rollen Aggregator, DSO, MDR, BRP, GTO. Relatie met afspraken Semantisch: baselineprofiel; organisatorisch: validatieafspraak.",
+      "kind": "ArchiMate_DataObject"
+    },
+    {
+      "Object_ID": 7257,
+      "Name": "DCAT dataproductcatalogusprofiel",
+      "Object_Type": "Class",
+      "Stereotype": "ArchiMate_DataObject",
+      "Note": "<b>Beschrijving</b>\r\nProfiel voor publicatie, vindbaarheid en metadata van datasets en dataproducten.\r\n\r\n<b>Oorsprong</b>\r\nGAIA-X, Data-X en de leidraad data governance.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nInformatie beschikbaar krijgen en delen; stadium data vinden en catalogiseren.\r\n\r\n<b>Relatie met capabilities</b>\r\nMetadata beheren, dataproducten catalogiseren, data-assets vindbaar maken.\r\n\r\n<b>Relatie met rollen</b>\r\nData provider, metadata broker, data consumer, dataruimtebeheerder.\r\n\r\n<b>Relatie met afspraken</b>\r\nSemantisch: metadata- en catalogusprofiel; technisch: catalogus-API.",
+      "Package_ID": 274,
+      "PackageName": "Modellen",
+      "ea_guid": "{EBF72238-1F51-52E1-BA9D-D5F01269F2AE}",
+      "note_clean": "Beschrijving Profiel voor publicatie, vindbaarheid en metadata van datasets en dataproducten. Oorsprong GAIA-X, Data-X en de leidraad data governance. Relatie met referentieketen en stadium Informatie beschikbaar krijgen en delen; stadium data vinden en catalogiseren. Relatie met capabilities Metadata beheren, dataproducten catalogiseren, data-assets vindbaar maken. Relatie met rollen Data provider, metadata broker, data consumer, dataruimtebeheerder. Relatie met afspraken Semantisch: metadata- en catalogusprofiel; technisch: catalogus-API.",
+      "summary": "Beschrijving Profiel voor publicatie, vindbaarheid en metadata van datasets en dataproducten. Oorsprong GAIA-X, Data-X en de leidraad data governance. Relatie met referentieketen en stadium Informatie beschikbaar krijgen en delen; stadium data vinden en catalogiseren. Relatie met capabilities Metadata beheren, dataproducten catalogiseren, data-assets vindbaar maken. Relatie met rollen Data provider, metadata broker, data consumer, dataruimtebeheerder. Relatie met afspraken Semantisch: metadata- en catalogusprofiel; technisch: catalogus-API.",
+      "kind": "ArchiMate_DataObject"
+    },
+    {
+      "Object_ID": 7254,
+      "Name": "DLMS/COSEM meetdataprofiel",
+      "Object_Type": "Class",
+      "Stereotype": "ArchiMate_DataObject",
+      "Note": "<b>Beschrijving</b>\r\nProfiel voor slimme-meterdata, meetregisters, objectidentificatie en meetwaarden.\r\n\r\n<b>Oorsprong</b>\r\nSGAM, Data-X, TCAP.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nInformatie beschikbaar krijgen en delen; stadia meten, valideren en leveren.\r\n\r\n<b>Relatie met capabilities</b>\r\nMeetdata beheren, datakwaliteit borgen, gegevenslevering uitvoeren.\r\n\r\n<b>Relatie met rollen</b>\r\nMeetverantwoordelijke, meterbeheerder, gegevensafnemer, GUE.\r\n\r\n<b>Relatie met afspraken</b>\r\nSemantisch: meetdataprofiel; technisch: DLMS/COSEM-uitwisselingsprofiel.",
+      "Package_ID": 274,
+      "PackageName": "Modellen",
+      "ea_guid": "{88DDD031-5106-5406-8B86-884CEE455579}",
+      "note_clean": "Beschrijving Profiel voor slimme-meterdata, meetregisters, objectidentificatie en meetwaarden. Oorsprong SGAM, Data-X, TCAP. Relatie met referentieketen en stadium Informatie beschikbaar krijgen en delen; stadia meten, valideren en leveren. Relatie met capabilities Meetdata beheren, datakwaliteit borgen, gegevenslevering uitvoeren. Relatie met rollen Meetverantwoordelijke, meterbeheerder, gegevensafnemer, GUE. Relatie met afspraken Semantisch: meetdataprofiel; technisch: DLMS/COSEM-uitwisselingsprofiel.",
+      "summary": "Beschrijving Profiel voor slimme-meterdata, meetregisters, objectidentificatie en meetwaarden. Oorsprong SGAM, Data-X, TCAP. Relatie met referentieketen en stadium Informatie beschikbaar krijgen en delen; stadia meten, valideren en leveren. Relatie met capabilities Meetdata beheren, datakwaliteit borgen, gegevenslevering uitvoeren. Relatie met rollen Meetverantwoordelijke, meterbeheerder, gegevensafnemer, GUE. Relatie met afspraken Semantisch: meetdataprofiel; technisch: DLMS/COSEM-uitwisselingsprofiel.",
+      "kind": "ArchiMate_DataObject"
+    },
+    {
+      "Object_ID": 7278,
+      "Name": "ESDL energiehubontwerpmodel",
+      "Object_Type": "Class",
+      "Stereotype": "ArchiMate_DataObject",
+      "Note": "<b>Beschrijving</b>\r\nModel voor systeembeschrijvingen, assets, energiestromen, scenario’s en ontwerpvarianten van energie-arrangementen.\r\n\r\n<b>Oorsprong</b>\r\nLeidraad Data voor Energie-Arrangementen, IT-landschap energiehubs, Data-X.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nEnergie beschikbaar krijgen en Energiesysteem sturen en inpassen; stadia ontwerpen en scenario analyseren.\r\n\r\n<b>Relatie met capabilities</b>\r\nSysteemontwerp vastleggen, scenario simuleren, ontwerpuitwisseling ondersteunen.\r\n\r\n<b>Relatie met rollen</b>\r\nOntwerper, procesregisseur, GTO, kennisplatform, netbeheerder.\r\n\r\n<b>Relatie met afspraken</b>\r\nSemantisch: ESDL-toepassingsprofiel; technisch: profielbestand of template.",
+      "Package_ID": 274,
+      "PackageName": "Modellen",
+      "ea_guid": "{C35D9398-55F9-590B-906D-ADEF9ACE042A}",
+      "note_clean": "Beschrijving Model voor systeembeschrijvingen, assets, energiestromen, scenario’s en ontwerpvarianten van energie-arrangementen. Oorsprong Leidraad Data voor Energie-Arrangementen, IT-landschap energiehubs, Data-X. Relatie met referentieketen en stadium Energie beschikbaar krijgen en Energiesysteem sturen en inpassen; stadia ontwerpen en scenario analyseren. Relatie met capabilities Systeemontwerp vastleggen, scenario simuleren, ontwerpuitwisseling ondersteunen. Relatie met rollen Ontwerper, procesregisseur, GTO, kennisplatform, netbeheerder. Relatie met afspraken Semantisch: ESDL-toepassingsprofiel; technisch: profielbestand of template.",
+      "summary": "Beschrijving Model voor systeembeschrijvingen, assets, energiestromen, scenario’s en ontwerpvarianten van energie-arrangementen. Oorsprong Leidraad Data voor Energie-Arrangementen, IT-landschap energiehubs, Data-X. Relatie met referentieketen en stadium Energie beschikbaar krijgen en Energiesysteem sturen en inpassen; stadia ontwerpen en scenario analyseren. Relatie met capabilities Systeemontwerp vastleggen, scenario simuleren, ontwerpuitwisseling ondersteunen. Relatie met rollen Ontwerper, procesregisseur, GTO, kennisplatform, netbeheerder. Relatie met afspraken Semantisch: ESDL-toepassingsprofiel; technisch: profielbestand of template.",
+      "kind": "ArchiMate_DataObject"
+    },
+    {
+      "Object_ID": 7227,
+      "Name": "Flexibiliteits- en marktmodellen",
+      "Object_Type": "Class",
+      "Stereotype": "ArchiMate_BusinessObject",
+      "Note": "<b>Beschrijving</b>\r\nCluster van modelbouwblokken voor flexibiliteits- en marktmodellen.\r\n\r\n<b>Oorsprong</b>\r\nNEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility, SGAM, USEF, LEAP, MSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nMeerdere referentieketens afhankelijk van toepassingscontext.\r\n\r\n<b>Relatie met capabilities</b>\r\nKoppelt concrete bouwblokken aan generieke capabilities zonder de catalogus tot capabilitylijst te reduceren.\r\n\r\n<b>Relatie met rollen</b>\r\nGenerieke NEDRA-informatierollen en relevante stelselrollen.\r\n\r\n<b>Relatie met afspraken</b>\r\nGeeft invulling aan organisatorische, semantische en technische afspraakeisen.",
+      "Package_ID": 274,
+      "PackageName": "Modellen",
+      "ea_guid": "{1FF16082-E5C8-571D-B5FF-A6373C9E4B75}",
+      "note_clean": "Beschrijving Cluster van modelbouwblokken voor flexibiliteits- en marktmodellen. Oorsprong NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility, SGAM, USEF, LEAP, MSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR. Relatie met referentieketen en stadium Meerdere referentieketens afhankelijk van toepassingscontext. Relatie met capabilities Koppelt concrete bouwblokken aan generieke capabilities zonder de catalogus tot capabilitylijst te reduceren. Relatie met rollen Generieke NEDRA-informatierollen en relevante stelselrollen. Relatie met afspraken Geeft invulling aan organisatorische, semantische en technische afspraakeisen.",
+      "summary": "Beschrijving Cluster van modelbouwblokken voor flexibiliteits- en marktmodellen. Oorsprong NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility, SGAM, USEF, LEAP, MSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR. Relatie met referentieketen en stadium Meerdere referentieketens afhankelijk van toepassingscontext. Relatie met capabilities Koppelt concrete bouwblokken aan generieke capabilities zonder de catalogus tot capabilitylijst te reduceren. Relatie met rollen Generieke NEDRA-informatierollen en relevante stelselrollen. Relatie met afspraken Geeft invulling aan organisatorische, semantische en technische afspraakeisen.",
+      "kind": "ArchiMate_BusinessObject"
+    },
+    {
+      "Object_ID": 7248,
+      "Name": "Identiteit, beleid en conformiteit",
+      "Object_Type": "Class",
+      "Stereotype": "ArchiMate_BusinessObject",
+      "Note": "<b>Beschrijving</b>\r\nCluster van modelbouwblokken voor identiteit, beleid en conformiteit.\r\n\r\n<b>Oorsprong</b>\r\nNEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility, SGAM, USEF, LEAP, MSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nMeerdere referentieketens afhankelijk van toepassingscontext.\r\n\r\n<b>Relatie met capabilities</b>\r\nKoppelt concrete bouwblokken aan generieke capabilities zonder de catalogus tot capabilitylijst te reduceren.\r\n\r\n<b>Relatie met rollen</b>\r\nGenerieke NEDRA-informatierollen en relevante stelselrollen.\r\n\r\n<b>Relatie met afspraken</b>\r\nGeeft invulling aan organisatorische, semantische en technische afspraakeisen.",
+      "Package_ID": 274,
+      "PackageName": "Modellen",
+      "ea_guid": "{2AB64C7E-8DC3-5702-89FD-454B9F3D8479}",
+      "note_clean": "Beschrijving Cluster van modelbouwblokken voor identiteit, beleid en conformiteit. Oorsprong NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility, SGAM, USEF, LEAP, MSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR. Relatie met referentieketen en stadium Meerdere referentieketens afhankelijk van toepassingscontext. Relatie met capabilities Koppelt concrete bouwblokken aan generieke capabilities zonder de catalogus tot capabilitylijst te reduceren. Relatie met rollen Generieke NEDRA-informatierollen en relevante stelselrollen. Relatie met afspraken Geeft invulling aan organisatorische, semantische en technische afspraakeisen.",
+      "summary": "Beschrijving Cluster van modelbouwblokken voor identiteit, beleid en conformiteit. Oorsprong NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility, SGAM, USEF, LEAP, MSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR. Relatie met referentieketen en stadium Meerdere referentieketens afhankelijk van toepassingscontext. Relatie met capabilities Koppelt concrete bouwblokken aan generieke capabilities zonder de catalogus tot capabilitylijst te reduceren. Relatie met rollen Generieke NEDRA-informatierollen en relevante stelselrollen. Relatie met afspraken Geeft invulling aan organisatorische, semantische en technische afspraakeisen.",
+      "kind": "ArchiMate_BusinessObject"
+    },
+    {
+      "Object_ID": 7277,
+      "Name": "IEC 61968 / IEC 61970 CIM",
+      "Object_Type": "Class",
+      "Stereotype": "ArchiMate_DataObject",
+      "Note": "<b>Beschrijving</b>\r\nCommon Information Model voor applicatie-integratie, netmodellen, EMS/DMS en uitwisseling van netinformatie.\r\n\r\n<b>Oorsprong</b>\r\nSGAM, Data-X, USEF optioneel, TCAP.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nEnergiesysteem sturen en inpassen; stadia netinformatie, ontwerp en inpassing.\r\n\r\n<b>Relatie met capabilities</b>\r\nNettopologie modelleren, netcapaciteit analyseren, ontwerpdata uitwisselen.\r\n\r\n<b>Relatie met rollen</b>\r\nNetbeheerder, ontwerper, GTO, C-EMS leverancier.\r\n\r\n<b>Relatie met afspraken</b>\r\nSemantisch: CIM/CGMES-profiel; technisch: uitwisselingsspecificatie.",
+      "Package_ID": 274,
+      "PackageName": "Modellen",
+      "ea_guid": "{49F5F051-8BD0-5213-9817-8A8F852D5E0D}",
+      "note_clean": "Beschrijving Common Information Model voor applicatie-integratie, netmodellen, EMS/DMS en uitwisseling van netinformatie. Oorsprong SGAM, Data-X, USEF optioneel, TCAP. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadia netinformatie, ontwerp en inpassing. Relatie met capabilities Nettopologie modelleren, netcapaciteit analyseren, ontwerpdata uitwisselen. Relatie met rollen Netbeheerder, ontwerper, GTO, C-EMS leverancier. Relatie met afspraken Semantisch: CIM/CGMES-profiel; technisch: uitwisselingsspecificatie.",
+      "summary": "Beschrijving Common Information Model voor applicatie-integratie, netmodellen, EMS/DMS en uitwisseling van netinformatie. Oorsprong SGAM, Data-X, USEF optioneel, TCAP. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadia netinformatie, ontwerp en inpassing. Relatie met capabilities Nettopologie modelleren, netcapaciteit analyseren, ontwerpdata uitwisselen. Relatie met rollen Netbeheerder, ontwerper, GTO, C-EMS leverancier. Relatie met afspraken Semantisch: CIM/CGMES-profiel; technisch: uitwisselingsspecificatie.",
+      "kind": "ArchiMate_DataObject"
+    },
+    {
+      "Object_ID": 7301,
+      "Name": "IEC 62559 use-case template",
+      "Object_Type": "Artifact",
+      "Stereotype": null,
+      "Note": "<b>Beschrijving</b>\r\nVastgelegde template/specificatie voor use-cases, actoren, informatiestromen, preconditions, requirements en scenario’s.\r\n\r\n<b>Oorsprong</b>\r\nSGAM, IEC 62559.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nAlle referentieketens; stadium informatiebehoefte en toepassingsprofiel beschrijven.\r\n\r\n<b>Relatie met capabilities</b>\r\nUse-case documenteren, requirements expliciteren, interacties beschrijven.\r\n\r\n<b>Relatie met rollen</b>\r\nArchitect, procesregisseur, netbeheerder, marktpartij.\r\n\r\n<b>Relatie met afspraken</b>\r\nSemantisch: use-case afspraak; organisatorisch: afbakening en rolverdeling.",
+      "Package_ID": 274,
+      "PackageName": "Modellen",
+      "ea_guid": "{1404B4CA-8700-57F2-8745-430C34605479}",
+      "note_clean": "Beschrijving Vastgelegde template/specificatie voor use-cases, actoren, informatiestromen, preconditions, requirements en scenario’s. Oorsprong SGAM, IEC 62559. Relatie met referentieketen en stadium Alle referentieketens; stadium informatiebehoefte en toepassingsprofiel beschrijven. Relatie met capabilities Use-case documenteren, requirements expliciteren, interacties beschrijven. Relatie met rollen Architect, procesregisseur, netbeheerder, marktpartij. Relatie met afspraken Semantisch: use-case afspraak; organisatorisch: afbakening en rolverdeling.",
+      "summary": "Beschrijving Vastgelegde template/specificatie voor use-cases, actoren, informatiestromen, preconditions, requirements en scenario’s. Oorsprong SGAM, IEC 62559. Relatie met referentieketen en stadium Alle referentieketens; stadium informatiebehoefte en toepassingsprofiel beschrijven. Relatie met capabilities Use-case documenteren, requirements expliciteren, interacties beschrijven. Relatie met rollen Architect, procesregisseur, netbeheerder, marktpartij. Relatie met afspraken Semantisch: use-case afspraak; organisatorisch: afbakening en rolverdeling.",
+      "kind": "Artifact"
+    },
+    {
+      "Object_ID": 7239,
+      "Name": "NBility bedrijfsobjectenmodel",
+      "Object_Type": "Class",
+      "Stereotype": "ArchiMate_BusinessObject",
+      "Note": "<b>Beschrijving</b>\r\nDomeinmodel met bedrijfsobjecten zoals aansluiting, netcomponent, meter, meting, marktpartij en congestiegebied.\r\n\r\n<b>Oorsprong</b>\r\nNBility, bedrijfsobjecten en objectgerichte datalaag.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nAlle referentieketens; stadium objectinformatie identificeren.\r\n\r\n<b>Relatie met capabilities</b>\r\nObjectinformatie beheren, capabilities koppelen aan objecten.\r\n\r\n<b>Relatie met rollen</b>\r\nBronhouder, registerbeheerder, gegevensafnemer, domeinarchitect.\r\n\r\n<b>Relatie met afspraken</b>\r\nSemantisch: objectdefinities, bronhouderschap, context en relaties.",
+      "Package_ID": 274,
+      "PackageName": "Modellen",
+      "ea_guid": "{EE5CE789-F7DE-5077-BD01-2C310AF68C13}",
+      "note_clean": "Beschrijving Domeinmodel met bedrijfsobjecten zoals aansluiting, netcomponent, meter, meting, marktpartij en congestiegebied. Oorsprong NBility, bedrijfsobjecten en objectgerichte datalaag. Relatie met referentieketen en stadium Alle referentieketens; stadium objectinformatie identificeren. Relatie met capabilities Objectinformatie beheren, capabilities koppelen aan objecten. Relatie met rollen Bronhouder, registerbeheerder, gegevensafnemer, domeinarchitect. Relatie met afspraken Semantisch: objectdefinities, bronhouderschap, context en relaties.",
+      "summary": "Beschrijving Domeinmodel met bedrijfsobjecten zoals aansluiting, netcomponent, meter, meting, marktpartij en congestiegebied. Oorsprong NBility, bedrijfsobjecten en objectgerichte datalaag. Relatie met referentieketen en stadium Alle referentieketens; stadium objectinformatie identificeren. Relatie met capabilities Objectinformatie beheren, capabilities koppelen aan objecten. Relatie met rollen Bronhouder, registerbeheerder, gegevensafnemer, domeinarchitect. Relatie met afspraken Semantisch: objectdefinities, bronhouderschap, context en relaties.",
+      "kind": "ArchiMate_BusinessObject"
+    },
+    {
+      "Object_ID": 7276,
+      "Name": "Nettopologie- en netcapaciteitsprofiel",
+      "Object_Type": "Class",
+      "Stereotype": "ArchiMate_DataObject",
+      "Note": "<b>Beschrijving</b>\r\nProfiel voor het vastleggen van netdelen, transformatoren, aansluitingen, congestiegebieden, capaciteit en netburen.\r\n\r\n<b>Oorsprong</b>\r\nCIM/CGMES, IT-landschap energiehubs, NBility objecten.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nEnergiesysteem sturen en inpassen; stadium netcontext bepalen.\r\n\r\n<b>Relatie met capabilities</b>\r\nNetinformatie beschikbaar stellen, objectinformatie koppelen, congestie analyseren.\r\n\r\n<b>Relatie met rollen</b>\r\nNetbeheerder, procesregisseur, GTO, dataconsumer.\r\n\r\n<b>Relatie met afspraken</b>\r\nSemantisch: nettopologieprofiel; organisatorisch: gegevensdelingsafspraak.",
+      "Package_ID": 274,
+      "PackageName": "Modellen",
+      "ea_guid": "{962BC68A-E830-5400-8BEE-70A5D3AFBCD3}",
+      "note_clean": "Beschrijving Profiel voor het vastleggen van netdelen, transformatoren, aansluitingen, congestiegebieden, capaciteit en netburen. Oorsprong CIM/CGMES, IT-landschap energiehubs, NBility objecten. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadium netcontext bepalen. Relatie met capabilities Netinformatie beschikbaar stellen, objectinformatie koppelen, congestie analyseren. Relatie met rollen Netbeheerder, procesregisseur, GTO, dataconsumer. Relatie met afspraken Semantisch: nettopologieprofiel; organisatorisch: gegevensdelingsafspraak.",
+      "summary": "Beschrijving Profiel voor het vastleggen van netdelen, transformatoren, aansluitingen, congestiegebieden, capaciteit en netburen. Oorsprong CIM/CGMES, IT-landschap energiehubs, NBility objecten. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadium netcontext bepalen. Relatie met capabilities Netinformatie beschikbaar stellen, objectinformatie koppelen, congestie analyseren. Relatie met rollen Netbeheerder, procesregisseur, GTO, dataconsumer. Relatie met afspraken Semantisch: nettopologieprofiel; organisatorisch: gegevensdelingsafspraak.",
+      "kind": "ArchiMate_DataObject"
+    },
+    {
+      "Object_ID": 7238,
+      "Name": "Objectinformatie en domeinmodellen",
+      "Object_Type": "Class",
+      "Stereotype": "ArchiMate_BusinessObject",
+      "Note": "<b>Beschrijving</b>\r\nCluster van modelbouwblokken voor objectinformatie en domeinmodellen.\r\n\r\n<b>Oorsprong</b>\r\nNEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility, SGAM, USEF, LEAP, MSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nMeerdere referentieketens afhankelijk van toepassingscontext.\r\n\r\n<b>Relatie met capabilities</b>\r\nKoppelt concrete bouwblokken aan generieke capabilities zonder de catalogus tot capabilitylijst te reduceren.\r\n\r\n<b>Relatie met rollen</b>\r\nGenerieke NEDRA-informatierollen en relevante stelselrollen.\r\n\r\n<b>Relatie met afspraken</b>\r\nGeeft invulling aan organisatorische, semantische en technische afspraakeisen.",
+      "Package_ID": 274,
+      "PackageName": "Modellen",
+      "ea_guid": "{53532655-085F-5DAF-8803-3F8F8D7DF5C9}",
+      "note_clean": "Beschrijving Cluster van modelbouwblokken voor objectinformatie en domeinmodellen. Oorsprong NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility, SGAM, USEF, LEAP, MSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR. Relatie met referentieketen en stadium Meerdere referentieketens afhankelijk van toepassingscontext. Relatie met capabilities Koppelt concrete bouwblokken aan generieke capabilities zonder de catalogus tot capabilitylijst te reduceren. Relatie met rollen Generieke NEDRA-informatierollen en relevante stelselrollen. Relatie met afspraken Geeft invulling aan organisatorische, semantische en technische afspraakeisen.",
+      "summary": "Beschrijving Cluster van modelbouwblokken voor objectinformatie en domeinmodellen. Oorsprong NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility, SGAM, USEF, LEAP, MSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR. Relatie met referentieketen en stadium Meerdere referentieketens afhankelijk van toepassingscontext. Relatie met capabilities Koppelt concrete bouwblokken aan generieke capabilities zonder de catalogus tot capabilitylijst te reduceren. Relatie met rollen Generieke NEDRA-informatierollen en relevante stelselrollen. Relatie met afspraken Geeft invulling aan organisatorische, semantische en technische afspraakeisen.",
+      "kind": "ArchiMate_BusinessObject"
+    },
+    {
+      "Object_ID": 7296,
+      "Name": "ODRL gebruiksbeleidmodel",
+      "Object_Type": "Class",
+      "Stereotype": "ArchiMate_DataObject",
+      "Note": "<b>Beschrijving</b>\r\nModel voor toegangs-, gebruiks- en beleidsregels rond dataproducten en services.\r\n\r\n<b>Oorsprong</b>\r\nGAIA-X, met name identity, trust, policy en dataspace-specificaties.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nInformatie beschikbaar krijgen en delen; stadium gebruiksvoorwaarden vastleggen.\r\n\r\n<b>Relatie met capabilities</b>\r\nGebruikspolicy beheren, toegangsvoorwaarden publiceren, compliance toetsen.\r\n\r\n<b>Relatie met rollen</b>\r\nData provider, data consumer, dataruimtebeheerder, GUE.\r\n\r\n<b>Relatie met afspraken</b>\r\nOrganisatorisch: gebruiksvoorwaarden; technisch: policy enforcement.",
+      "Package_ID": 274,
+      "PackageName": "Modellen",
+      "ea_guid": "{ED37A42B-FCC4-5AA1-8AED-0D21AA64EBED}",
+      "note_clean": "Beschrijving Model voor toegangs-, gebruiks- en beleidsregels rond dataproducten en services. Oorsprong GAIA-X, met name identity, trust, policy en dataspace-specificaties. Relatie met referentieketen en stadium Informatie beschikbaar krijgen en delen; stadium gebruiksvoorwaarden vastleggen. Relatie met capabilities Gebruikspolicy beheren, toegangsvoorwaarden publiceren, compliance toetsen. Relatie met rollen Data provider, data consumer, dataruimtebeheerder, GUE. Relatie met afspraken Organisatorisch: gebruiksvoorwaarden; technisch: policy enforcement.",
+      "summary": "Beschrijving Model voor toegangs-, gebruiks- en beleidsregels rond dataproducten en services. Oorsprong GAIA-X, met name identity, trust, policy en dataspace-specificaties. Relatie met referentieketen en stadium Informatie beschikbaar krijgen en delen; stadium gebruiksvoorwaarden vastleggen. Relatie met capabilities Gebruikspolicy beheren, toegangsvoorwaarden publiceren, compliance toetsen. Relatie met rollen Data provider, data consumer, dataruimtebeheerder, GUE. Relatie met afspraken Organisatorisch: gebruiksvoorwaarden; technisch: policy enforcement.",
+      "kind": "ArchiMate_DataObject"
+    },
+    {
+      "Object_ID": 7255,
+      "Name": "OpenADR programma-, event- en rapportmodel",
+      "Object_Type": "Class",
+      "Stereotype": "ArchiMate_DataObject",
+      "Note": "<b>Beschrijving</b>\r\nDatamodel voor programma’s, events, rapporten, targets, resources en notificaties in demand response.\r\n\r\n<b>Oorsprong</b>\r\nOpenADR, met name eventdistributie, rapportage en demand-response interactiepatronen.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nEnergiesysteem sturen en inpassen; stadium activatie en rapportage.\r\n\r\n<b>Relatie met capabilities</b>\r\nDR-events modelleren, rapportage specificeren, resource targeting ondersteunen.\r\n\r\n<b>Relatie met rollen</b>\r\nVTN, VEN, aggregator, operator, resource owner.\r\n\r\n<b>Relatie met afspraken</b>\r\nSemantisch: event- en rapportprofiel; technisch: JSON/OpenAPI-specificatie.",
+      "Package_ID": 274,
+      "PackageName": "Modellen",
+      "ea_guid": "{6D85A41F-35AF-5C0B-B729-A63850771A60}",
+      "note_clean": "Beschrijving Datamodel voor programma’s, events, rapporten, targets, resources en notificaties in demand response. Oorsprong OpenADR, met name eventdistributie, rapportage en demand-response interactiepatronen. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadium activatie en rapportage. Relatie met capabilities DR-events modelleren, rapportage specificeren, resource targeting ondersteunen. Relatie met rollen VTN, VEN, aggregator, operator, resource owner. Relatie met afspraken Semantisch: event- en rapportprofiel; technisch: JSON/OpenAPI-specificatie.",
+      "summary": "Beschrijving Datamodel voor programma’s, events, rapporten, targets, resources en notificaties in demand response. Oorsprong OpenADR, met name eventdistributie, rapportage en demand-response interactiepatronen. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadium activatie en rapportage. Relatie met capabilities DR-events modelleren, rapportage specificeren, resource targeting ondersteunen. Relatie met rollen VTN, VEN, aggregator, operator, resource owner. Relatie met afspraken Semantisch: event- en rapportprofiel; technisch: JSON/OpenAPI-specificatie.",
+      "kind": "ArchiMate_DataObject"
+    },
+    {
+      "Object_ID": 7256,
+      "Name": "RDF/OWL/SHACL/JSON-LD profiel",
+      "Object_Type": "Class",
+      "Stereotype": "ArchiMate_DataObject",
+      "Note": "<b>Beschrijving</b>\r\nProfiel voor linked-data representatie, ontologie, validatieregels en JSON-LD uitwisseling.\r\n\r\n<b>Oorsprong</b>\r\nGAIA-X, SAREF en SAREF4ENER, met name IoT-, energie- en apparaatsemantiek.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nInformatie beschikbaar krijgen en delen; stadium semantiek en validatie.\r\n\r\n<b>Relatie met capabilities</b>\r\nSemantische interoperabiliteit borgen, data valideren, profielen publiceren.\r\n\r\n<b>Relatie met rollen</b>\r\nSemantisch beheerder, data provider, validator, dataruimtebeheerder.\r\n\r\n<b>Relatie met afspraken</b>\r\nSemantisch: ontologie- en validatieprofiel; technisch: SHACL-validatie.",
+      "Package_ID": 274,
+      "PackageName": "Modellen",
+      "ea_guid": "{D2F99617-8273-5C6F-BCB0-D13CEDC8457C}",
+      "note_clean": "Beschrijving Profiel voor linked-data representatie, ontologie, validatieregels en JSON-LD uitwisseling. Oorsprong GAIA-X, SAREF en SAREF4ENER, met name IoT-, energie- en apparaatsemantiek. Relatie met referentieketen en stadium Informatie beschikbaar krijgen en delen; stadium semantiek en validatie. Relatie met capabilities Semantische interoperabiliteit borgen, data valideren, profielen publiceren. Relatie met rollen Semantisch beheerder, data provider, validator, dataruimtebeheerder. Relatie met afspraken Semantisch: ontologie- en validatieprofiel; technisch: SHACL-validatie.",
+      "summary": "Beschrijving Profiel voor linked-data representatie, ontologie, validatieregels en JSON-LD uitwisseling. Oorsprong GAIA-X, SAREF en SAREF4ENER, met name IoT-, energie- en apparaatsemantiek. Relatie met referentieketen en stadium Informatie beschikbaar krijgen en delen; stadium semantiek en validatie. Relatie met capabilities Semantische interoperabiliteit borgen, data valideren, profielen publiceren. Relatie met rollen Semantisch beheerder, data provider, validator, dataruimtebeheerder. Relatie met afspraken Semantisch: ontologie- en validatieprofiel; technisch: SHACL-validatie.",
+      "kind": "ArchiMate_DataObject"
+    },
+    {
+      "Object_ID": 7231,
+      "Name": "S2 flexruimte- en energieafsprakenmodel",
+      "Object_Type": "Class",
+      "Stereotype": "ArchiMate_DataObject",
+      "Note": "<b>Beschrijving</b>\r\nModel voor het beschrijven van flexruimte, operationele beperkingen en afspraken tussen energiebeheersystemen.\r\n\r\n<b>Oorsprong</b>\r\nEFI/S2, met name flexruimte-, energieafspraak- en device-afstemmingsmodellen.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nEnergiesysteem sturen en inpassen; stadium sturen en limietafstemming.\r\n\r\n<b>Relatie met capabilities</b>\r\nFlexruimte modelleren, sturingsafspraken vastleggen, device-integratie ondersteunen.\r\n\r\n<b>Relatie met rollen</b>\r\nC-EMS, EMS, operator, aggregator, asset owner.\r\n\r\n<b>Relatie met afspraken</b>\r\nSemantisch: S2-profiel; technisch: S2-interfaceafspraak.",
+      "Package_ID": 274,
+      "PackageName": "Modellen",
+      "ea_guid": "{15257653-ECAA-5AC0-BC53-3F595965BBA4}",
+      "note_clean": "Beschrijving Model voor het beschrijven van flexruimte, operationele beperkingen en afspraken tussen energiebeheersystemen. Oorsprong EFI/S2, met name flexruimte-, energieafspraak- en device-afstemmingsmodellen. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadium sturen en limietafstemming. Relatie met capabilities Flexruimte modelleren, sturingsafspraken vastleggen, device-integratie ondersteunen. Relatie met rollen C-EMS, EMS, operator, aggregator, asset owner. Relatie met afspraken Semantisch: S2-profiel; technisch: S2-interfaceafspraak.",
+      "summary": "Beschrijving Model voor het beschrijven van flexruimte, operationele beperkingen en afspraken tussen energiebeheersystemen. Oorsprong EFI/S2, met name flexruimte-, energieafspraak- en device-afstemmingsmodellen. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadium sturen en limietafstemming. Relatie met capabilities Flexruimte modelleren, sturingsafspraken vastleggen, device-integratie ondersteunen. Relatie met rollen C-EMS, EMS, operator, aggregator, asset owner. Relatie met afspraken Semantisch: S2-profiel; technisch: S2-interfaceafspraak.",
+      "kind": "ArchiMate_DataObject"
+    },
+    {
+      "Object_ID": 7275,
+      "Name": "SAREF en SAREF4ENER ontologie",
+      "Object_Type": "Class",
+      "Stereotype": "ArchiMate_DataObject",
+      "Note": "<b>Beschrijving</b>\r\nOntologie voor apparaten, functies, metingen en energiegerelateerde device-semantiek.\r\n\r\n<b>Oorsprong</b>\r\nSAREF, SAREF4ENER en Data-X.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nInformatie beschikbaar krijgen en delen; Energiesysteem sturen; stadia device-informatie en meetdata koppelen.\r\n\r\n<b>Relatie met capabilities</b>\r\nIoT-semantiek vastleggen, device-data integreren, meetwaarden interpreteren.\r\n\r\n<b>Relatie met rollen</b>\r\nC-EMS leverancier, device provider, asset owner, gegevensafnemer.\r\n\r\n<b>Relatie met afspraken</b>\r\nSemantisch: device- en meetdataprofiel; technisch: ontologieprofiel.",
+      "Package_ID": 274,
+      "PackageName": "Modellen",
+      "ea_guid": "{7FF91DC5-4567-550E-9A3E-F33007262BCD}",
+      "note_clean": "Beschrijving Ontologie voor apparaten, functies, metingen en energiegerelateerde device-semantiek. Oorsprong SAREF, SAREF4ENER en Data-X. Relatie met referentieketen en stadium Informatie beschikbaar krijgen en delen; Energiesysteem sturen; stadia device-informatie en meetdata koppelen. Relatie met capabilities IoT-semantiek vastleggen, device-data integreren, meetwaarden interpreteren. Relatie met rollen C-EMS leverancier, device provider, asset owner, gegevensafnemer. Relatie met afspraken Semantisch: device- en meetdataprofiel; technisch: ontologieprofiel.",
+      "summary": "Beschrijving Ontologie voor apparaten, functies, metingen en energiegerelateerde device-semantiek. Oorsprong SAREF, SAREF4ENER en Data-X. Relatie met referentieketen en stadium Informatie beschikbaar krijgen en delen; Energiesysteem sturen; stadia device-informatie en meetdata koppelen. Relatie met capabilities IoT-semantiek vastleggen, device-data integreren, meetwaarden interpreteren. Relatie met rollen C-EMS leverancier, device provider, asset owner, gegevensafnemer. Relatie met afspraken Semantisch: device- en meetdataprofiel; technisch: ontologieprofiel.",
+      "kind": "ArchiMate_DataObject"
+    },
+    {
+      "Object_ID": 7253,
+      "Name": "Semantiek en gegevensprofielen",
+      "Object_Type": "Class",
+      "Stereotype": "ArchiMate_BusinessObject",
+      "Note": "<b>Beschrijving</b>\r\nCluster van modelbouwblokken voor semantiek en gegevensprofielen.\r\n\r\n<b>Oorsprong</b>\r\nNEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility, SGAM, USEF, LEAP, MSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nMeerdere referentieketens afhankelijk van toepassingscontext.\r\n\r\n<b>Relatie met capabilities</b>\r\nKoppelt concrete bouwblokken aan generieke capabilities zonder de catalogus tot capabilitylijst te reduceren.\r\n\r\n<b>Relatie met rollen</b>\r\nGenerieke NEDRA-informatierollen en relevante stelselrollen.\r\n\r\n<b>Relatie met afspraken</b>\r\nGeeft invulling aan organisatorische, semantische en technische afspraakeisen.",
+      "Package_ID": 274,
+      "PackageName": "Modellen",
+      "ea_guid": "{B9278204-497A-569C-8C4C-F73D08DA225B}",
+      "note_clean": "Beschrijving Cluster van modelbouwblokken voor semantiek en gegevensprofielen. Oorsprong NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility, SGAM, USEF, LEAP, MSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR. Relatie met referentieketen en stadium Meerdere referentieketens afhankelijk van toepassingscontext. Relatie met capabilities Koppelt concrete bouwblokken aan generieke capabilities zonder de catalogus tot capabilitylijst te reduceren. Relatie met rollen Generieke NEDRA-informatierollen en relevante stelselrollen. Relatie met afspraken Geeft invulling aan organisatorische, semantische en technische afspraakeisen.",
+      "summary": "Beschrijving Cluster van modelbouwblokken voor semantiek en gegevensprofielen. Oorsprong NEDRA-clustering op basis van de achterliggende frameworks en modellen: NBility, SGAM, USEF, LEAP, MSRA, GAIA-X, OMEGA-X, Data-X, SAREF, EFI/S2 en OpenADR. Relatie met referentieketen en stadium Meerdere referentieketens afhankelijk van toepassingscontext. Relatie met capabilities Koppelt concrete bouwblokken aan generieke capabilities zonder de catalogus tot capabilitylijst te reduceren. Relatie met rollen Generieke NEDRA-informatierollen en relevante stelselrollen. Relatie met afspraken Geeft invulling aan organisatorische, semantische en technische afspraakeisen.",
+      "kind": "ArchiMate_BusinessObject"
+    },
+    {
+      "Object_ID": 7229,
+      "Name": "USEF Aggregator Implementation Models",
+      "Object_Type": "Class",
+      "Stereotype": "ArchiMate_BusinessObject",
+      "Note": "<b>Beschrijving</b>\r\nModelset voor positionering van aggregator, supplier en BRP bij flexibiliteitsactivatie en Transfer of Energy.\r\n\r\n<b>Oorsprong</b>\r\nUSEF-framework, met name flexibiliteitsproces, marktrollen en uitwisselingsmodellen.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nEnergie transporteren, gebruiken en uitwisselen; stadium marktinteractie en verrekening.\r\n\r\n<b>Relatie met capabilities</b>\r\nRolmodellen toepassen, marktprocessen inrichten, settlement borgen.\r\n\r\n<b>Relatie met rollen</b>\r\nAggregator, leverancier, BRP, ISR, MDR.\r\n\r\n<b>Relatie met afspraken</b>\r\nOrganisatorisch: rolverdeling en verantwoordelijkheden; semantisch: marktrolprofiel.",
+      "Package_ID": 274,
+      "PackageName": "Modellen",
+      "ea_guid": "{8B1F4FB0-A006-5B85-A116-947416CEB659}",
+      "note_clean": "Beschrijving Modelset voor positionering van aggregator, supplier en BRP bij flexibiliteitsactivatie en Transfer of Energy. Oorsprong USEF-framework, met name flexibiliteitsproces, marktrollen en uitwisselingsmodellen. Relatie met referentieketen en stadium Energie transporteren, gebruiken en uitwisselen; stadium marktinteractie en verrekening. Relatie met capabilities Rolmodellen toepassen, marktprocessen inrichten, settlement borgen. Relatie met rollen Aggregator, leverancier, BRP, ISR, MDR. Relatie met afspraken Organisatorisch: rolverdeling en verantwoordelijkheden; semantisch: marktrolprofiel.",
+      "summary": "Beschrijving Modelset voor positionering van aggregator, supplier en BRP bij flexibiliteitsactivatie en Transfer of Energy. Oorsprong USEF-framework, met name flexibiliteitsproces, marktrollen en uitwisselingsmodellen. Relatie met referentieketen en stadium Energie transporteren, gebruiken en uitwisselen; stadium marktinteractie en verrekening. Relatie met capabilities Rolmodellen toepassen, marktprocessen inrichten, settlement borgen. Relatie met rollen Aggregator, leverancier, BRP, ISR, MDR. Relatie met afspraken Organisatorisch: rolverdeling en verantwoordelijkheden; semantisch: marktrolprofiel.",
+      "kind": "ArchiMate_BusinessObject"
+    },
+    {
+      "Object_ID": 7228,
+      "Name": "USEF FlexOptions, FlexOffers en FlexOrders",
+      "Object_Type": "Class",
+      "Stereotype": "ArchiMate_DataObject",
+      "Note": "<b>Beschrijving</b>\r\nGegevensmodellen voor flexibiliteitsopties, aanbiedingen, orders en activatieafspraken.\r\n\r\n<b>Oorsprong</b>\r\nUSEF-framework, met name flexibiliteitsberichten, flexibiliteitsproducten en marktprocesmodellen.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nEnergiesysteem sturen en inpassen; stadia flexibiliteit vragen, aanbieden en activeren.\r\n\r\n<b>Relatie met capabilities</b>\r\nFlexibiliteitsproducten modelleren, marktinteractie ondersteunen.\r\n\r\n<b>Relatie met rollen</b>\r\nAggregator, DSO, TSO, BRP, BSP, CRO.\r\n\r\n<b>Relatie met afspraken</b>\r\nSemantisch: flexibiliteitsproductprofiel; organisatorisch: flexcontract.",
+      "Package_ID": 274,
+      "PackageName": "Modellen",
+      "ea_guid": "{701E4EE7-BC3D-5A1F-B954-C6790097D2DA}",
+      "note_clean": "Beschrijving Gegevensmodellen voor flexibiliteitsopties, aanbiedingen, orders en activatieafspraken. Oorsprong USEF-framework, met name flexibiliteitsberichten, flexibiliteitsproducten en marktprocesmodellen. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadia flexibiliteit vragen, aanbieden en activeren. Relatie met capabilities Flexibiliteitsproducten modelleren, marktinteractie ondersteunen. Relatie met rollen Aggregator, DSO, TSO, BRP, BSP, CRO. Relatie met afspraken Semantisch: flexibiliteitsproductprofiel; organisatorisch: flexcontract.",
+      "summary": "Beschrijving Gegevensmodellen voor flexibiliteitsopties, aanbiedingen, orders en activatieafspraken. Oorsprong USEF-framework, met name flexibiliteitsberichten, flexibiliteitsproducten en marktprocesmodellen. Relatie met referentieketen en stadium Energiesysteem sturen en inpassen; stadia flexibiliteit vragen, aanbieden en activeren. Relatie met capabilities Flexibiliteitsproducten modelleren, marktinteractie ondersteunen. Relatie met rollen Aggregator, DSO, TSO, BRP, BSP, CRO. Relatie met afspraken Semantisch: flexibiliteitsproductprofiel; organisatorisch: flexcontract.",
+      "kind": "ArchiMate_DataObject"
+    },
+    {
+      "Object_ID": 7295,
+      "Name": "Verifiable Credential en DID-identiteitsmodel",
+      "Object_Type": "Class",
+      "Stereotype": "ArchiMate_DataObject",
+      "Note": "<b>Beschrijving</b>\r\nModel voor verifieerbare claims, decentrale identifiers en digitale attributen voor deelnemers en diensten.\r\n\r\n<b>Oorsprong</b>\r\nGAIA-X, met name identity, trust, policy en dataspace-specificaties.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nInformatie beschikbaar krijgen en delen; stadium identiteit en vertrouwen organiseren.\r\n\r\n<b>Relatie met capabilities</b>\r\nIdentiteit valideren, claims beheren, toelating en certificering ondersteunen.\r\n\r\n<b>Relatie met rollen</b>\r\nIdentity provider, deelnemer, GUE, dataruimtebeheerder.\r\n\r\n<b>Relatie met afspraken</b>\r\nOrganisatorisch: erkenning/toelating; technisch: credentialprofiel.",
+      "Package_ID": 274,
+      "PackageName": "Modellen",
+      "ea_guid": "{64C6C04F-C55C-5BA3-83A0-387B74F0613A}",
+      "note_clean": "Beschrijving Model voor verifieerbare claims, decentrale identifiers en digitale attributen voor deelnemers en diensten. Oorsprong GAIA-X, met name identity, trust, policy en dataspace-specificaties. Relatie met referentieketen en stadium Informatie beschikbaar krijgen en delen; stadium identiteit en vertrouwen organiseren. Relatie met capabilities Identiteit valideren, claims beheren, toelating en certificering ondersteunen. Relatie met rollen Identity provider, deelnemer, GUE, dataruimtebeheerder. Relatie met afspraken Organisatorisch: erkenning/toelating; technisch: credentialprofiel.",
+      "summary": "Beschrijving Model voor verifieerbare claims, decentrale identifiers en digitale attributen voor deelnemers en diensten. Oorsprong GAIA-X, met name identity, trust, policy en dataspace-specificaties. Relatie met referentieketen en stadium Informatie beschikbaar krijgen en delen; stadium identiteit en vertrouwen organiseren. Relatie met capabilities Identiteit valideren, claims beheren, toelating en certificering ondersteunen. Relatie met rollen Identity provider, deelnemer, GUE, dataruimtebeheerder. Relatie met afspraken Organisatorisch: erkenning/toelating; technisch: credentialprofiel.",
+      "kind": "ArchiMate_DataObject"
+    },
+    {
+      "Object_ID": 7258,
+      "Name": "W3C SSN, Time en OM-profielen",
+      "Object_Type": "Class",
+      "Stereotype": "ArchiMate_DataObject",
+      "Note": "<b>Beschrijving</b>\r\nProfielen voor sensoren, observaties, tijdstempels, intervallen en eenheden zoals kWh en Watt.\r\n\r\n<b>Oorsprong</b>\r\nSAREF en SAREF4ENER, met name IoT-, energie- en apparaatsemantiek.\r\n\r\n<b>Relatie met referentieketen en stadium</b>\r\nInformatie beschikbaar krijgen en delen; stadia meetdata, sensordata en tijdreeksen.\r\n\r\n<b>Relatie met capabilities</b>\r\nSensorinformatie interpreteren, tijdreeksen modelleren, eenheden uniformeren.\r\n\r\n<b>Relatie met rollen</b>\r\nC-EMS leverancier, device provider, meetverantwoordelijke, gegevensafnemer.\r\n\r\n<b>Relatie met afspraken</b>\r\nSemantisch: sensor-, tijd- en eenhedenprofiel.",
+      "Package_ID": 274,
+      "PackageName": "Modellen",
+      "ea_guid": "{BAD6BE0D-102F-5945-86A0-C37D22B2D516}",
+      "note_clean": "Beschrijving Profielen voor sensoren, observaties, tijdstempels, intervallen en eenheden zoals kWh en Watt. Oorsprong SAREF en SAREF4ENER, met name IoT-, energie- en apparaatsemantiek. Relatie met referentieketen en stadium Informatie beschikbaar krijgen en delen; stadia meetdata, sensordata en tijdreeksen. Relatie met capabilities Sensorinformatie interpreteren, tijdreeksen modelleren, eenheden uniformeren. Relatie met rollen C-EMS leverancier, device provider, meetverantwoordelijke, gegevensafnemer. Relatie met afspraken Semantisch: sensor-, tijd- en eenhedenprofiel.",
+      "summary": "Beschrijving Profielen voor sensoren, observaties, tijdstempels, intervallen en eenheden zoals kWh en Watt. Oorsprong SAREF en SAREF4ENER, met name IoT-, energie- en apparaatsemantiek. Relatie met referentieketen en stadium Informatie beschikbaar krijgen en delen; stadia meetdata, sensordata en tijdreeksen. Relatie met capabilities Sensorinformatie interpreteren, tijdreeksen modelleren, eenheden uniformeren. Relatie met rollen C-EMS leverancier, device provider, meetverantwoordelijke, gegevensafnemer. Relatie met afspraken Semantisch: sensor-, tijd- en eenhedenprofiel.",
+      "kind": "ArchiMate_DataObject"
+    }
+  ]
+}
